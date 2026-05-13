@@ -4,13 +4,19 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Termálfürdők Térkép - Budapest, Pest, Heves, Bács-Kiskun</title>
+    <title>Gyógyfürdők Térkép - Magyarország</title>
 
     <!-- Leaflet CSS -->
     <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
         integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="" />
-    <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css">
-    <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.Default.css">
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.5.3/MarkerCluster.css"
+        integrity="sha512-mQ77VzAakzdpWdgfL/lM1ksNy89uFgibRQANsNneSTMD/bj0Y/8+94XMwYhnbzx8eki2hrbPpDm0vD0CiT2lcg=="
+        crossorigin="anonymous">
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.5.3/MarkerCluster.Default.css"
+        integrity="sha512-6ZCLMiYwTeli2rVh3XAPxy3YoR5fVxGdH/pz+KMCzRY2M65Emgkw00Yqmhh8qLGeYQ3LbVZGdmOX9KUjSKr0TA=="
+        crossorigin="anonymous">
 
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -20,7 +26,10 @@
         rel="stylesheet">
 
     <!-- Font Awesome -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+        integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw=="
+        crossorigin="anonymous">
 
     <!-- Custom CSS -->
     <link rel="stylesheet" href="css/style.css">
@@ -31,19 +40,38 @@
         <!-- Sidebar -->
         <div class="sidebar">
             <header class="header">
-                <h1>Termálfürdők <span class="highlight">Térkép</span></h1>
-                <p>Budapest, Pest, Heves és Bács-Kiskun megye kincsei</p>
+                <h1>Gyógyfürdők <span class="highlight">Térkép</span></h1>
+                <p>Magyarországi gyógyfürdők kereshető térképe</p>
             </header>
 
             <div class="controls">
                 <div class="control-group">
-                    <label>Megyék:</label>
-                    <div class="county-filters" id="county-filters">
-                        <button class="chip active" data-county="Budapest">Budapest</button>
-                        <button class="chip active" data-county="Pest">Pest</button>
-                        <button class="chip active" data-county="Heves">Heves</button>
-                        <button class="chip active" data-county="Bács-Kiskun">Bács-Kiskun</button>
+                    <label for="search-input">Keresés:</label>
+                    <div class="input-wrapper search-wrapper">
+                        <input type="text" id="search-input" placeholder="Név, település, megye vagy javallat">
+                        <button id="clear-search-btn" title="Keresés törlése"><i class="fa-solid fa-xmark" aria-hidden="true"></i></button>
                     </div>
+                </div>
+
+                <div class="control-group county-group" id="county-group">
+                    <label for="indication-select">Javallat:</label>
+                    <select id="indication-select">
+                        <option value="all">Összes javallat</option>
+                    </select>
+                </div>
+
+                <div class="control-group">
+                    <div class="filter-heading">
+                        <label>Megyék:</label>
+                        <button type="button" class="county-toggle" id="toggle-counties" aria-expanded="true">
+                            Megyék elrejtése
+                        </button>
+                        <div class="filter-actions">
+                            <button type="button" id="select-all-counties">Mind</button>
+                            <button type="button" id="clear-counties">Törlés</button>
+                        </div>
+                    </div>
+                    <div class="county-filters" id="county-filters"></div>
                 </div>
                 <div class="control-group">
                     <label>Rendezés:</label>
@@ -60,7 +88,7 @@
                     <div class="input-wrapper">
                         <input type="text" id="user-address" placeholder="Pl. Budapest, Deák tér">
                         <button id="calc-distance-btn" title="Távolság számítása"><i
-                                class="fa-solid fa-location-arrow"></i></button>
+                                class="fa-solid fa-location-arrow" aria-hidden="true"></i></button>
                     </div>
                     <small id="geo-status"></small>
                 </div>
@@ -78,10 +106,11 @@
     <!-- Leaflet JS -->
     <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
         integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
-    <script src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.5.3/leaflet.markercluster.js"
+        integrity="sha512-OFs3W4DIZ5ZkrDhBFtsCP6JXtMEDGmhl0QPlmWYBJay40TT1n3gt2Xuw8Pf/iezgW9CdabjkNChRqozl/YADmg=="
+        crossorigin="anonymous"></script>
 
     <!-- App Data and Logic -->
-    <script src="js/data.js"></script>
     <script src="js/app.js"></script>
 </body>
 

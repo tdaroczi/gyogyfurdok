@@ -1,0 +1,87 @@
+Megye,Település,Gyógyfürdő Neve,Cím,Koordináták,Kémiai Összetétel (Gyógyvíz),Fő Orvosi Javallatok,Belépőjegy (HUF)*,Google Értékelés
+Bács-Kiskun,Kalocsa,Kalocsa Csajda-Uszoda és Gyógyfürdő,"6300 Kalocsa, Csajda u. 1.",N46.529890 E18.979870,Nátrium-kloridos,Mozgásszervi panaszok,2500 Ft,4.3
+Bács-Kiskun,Kecskemét,Kecskeméti Fürdő,"6000 Kecskemét, Csabay Géza krt. 5.",N46.902200 E19.679600,Nátrium-kloridos, hidrogén-karbonátos,Mozgásszervi betegségek,4900 Ft,4.4
+Bács-Kiskun,Kiskunfélegyháza,Kórház-Rendelőintézet Gyógyfürdő,"6100 Kiskunfélegyháza, Kossuth Lajos u. 1.",N46.717600 E19.846800,Nátrium-kloridos, hidrogén-karbonátos,Orvosi rehabilitáció,N/A,N/A
+Bács-Kiskun,Kiskunhalas,Halasthermál Gyógyfürdő,"6400 Kiskunhalas, Szegedi út 35.",N46.209600 E19.489000,Nátrium-kloridos, hidrogén-karbonátos, jódos,Mozgásszervi panaszok,3500 Ft,4.3
+Bács-Kiskun,Kiskunmajsa,Jonathermál Gyógy- és Élményfürdő,"6120 Kiskunmajsa, Kőkút 2.",N46.495000 E19.746000,Nátrium-kloridos, hidrogén-karbonátos, jódos,"Mozgásszervi, nőgyógyászati",4500 Ft,4.4
+Bács-Kiskun,Tiszakécske,Barack Thermal Resort,"6060 Tiszakécske, Rózsabarack tér 2.",N46.924000 E20.090000,Nátrium-kloridos, hidrogén-karbonátos, jódos,"Mozgásszervi, reumatikus",5900 Ft,4.5
+Baranya,Pécs,"Hullám Uszoda, Strand- és Gyógyfürdő","7633 Pécs, Szántó Kovács János u. 1.",N46.069000 E18.205000,Nátrium-kloridos, hidrogén-karbonátos,Mozgásszervi rehabilitáció,3500 Ft,4.3
+Baranya,Pécs,Éva Gyógyház,"7633 Pécs, Éva u. 1.",N46.069000 E18.205000,Nátrium-kloridos, hidrogén-karbonátos,Mozgásszervi panaszok,N/A,N/A
+Baranya,Pécsvárad,Baráthegyi Gyógyház Gyógyfürdő,"7720 Pécsvárad, Baráthegyi u. 1.",N46.160000 E18.410000,Nátrium-hidrogén-karbonátos,Általános rekreáció,N/A,N/A
+Baranya,Harkány,Harkányi Gyógy- és Strandfürdő,"7815 Harkány, Bajcsy-Zsilinszky u. 2.",N45.860000 E18.240000,"Kénes [szulfidion, (Na,Ca)(Cl,HCO3)]","Bőrgyógyászati (psoriasis), reuma",6900 Ft,4.5
+Baranya,Harkány,Termál Rehabilitációs Centrum,"7815 Harkány, Zsigmondy sétány 1.",N45.860000 E18.240000,Kénes,Klinikai rehabilitáció,N/A,N/A
+Baranya,Szigetvár,Szigetvári Gyógyfürdő,"7900 Szigetvár, Tinódi Lantos Sebestyén u. 17.",N46.040000 E17.800000,Nátrium-kloridos, hidrogén-karbonátos,Mozgásszervi betegségek,3800 Ft,4.3
+Békés,Békéscsaba,Árpád Gyógy- és Strandfürdő,"5600 Békéscsaba, Árpád sor 3.",N46.670000 E21.090000,NaHCO3 (Árpád I. és II.),"Mozgásszervi, emésztőszervi",3900 Ft,4.4
+Békés,Gyula,Gyulai Várfürdő,"5700 Gyula, Várkert u. 2.",N46.640000 E21.280000,Nátrium-hidrogén-karbonátos,"Mozgásszervi, emésztőrendszeri",5200 Ft,4.7
+Békés,Gyomaendrőd,Liget Gyógyfürdő,"5500 Gyomaendrőd, Erzsébet liget 1.",N46.930000 E20.820000,NaHCO3,"Mozgásszervi, nőgyógyászati",3500 Ft,4.4
+Békés,Orosháza,Gyopárosfürdő Gyógy- és Élményfürdő,"5904 Orosháza, Fasor u. 3.",N46.568333 E20.648333,Alkáli-hidrogénkarbonátos, jódos,Mozgásszervi betegségek,4900 Ft,4.5
+Békés,Szarvas,Szent Klára Gyógyfürdő,"5540 Szarvas, Erzsébet liget 1.",N46.860556 E20.540833,Alkáli-hidrogénkarbonátos, kloridos, fluoridos,"Nőgyógyászati, ízületi",3900 Ft,4.4
+Békés,Békés,Békési Gyógyászati Központ,"5630 Békés, Jantyik Mátyás u. 23.",N46.780833 E21.1325,NaHCO3,Klinikai rehabilitáció,3000 Ft,4.3
+Borsod-A.-Z.,Mezőkövesd,Zsóry Gyógy- és Strandfürdő,"3400 Mezőkövesd, Napfürdő út 2.",N47.809167 E20.589167,Kénes, magas ásványianyag,"Bőrbetegségek, reumatológia",4900 Ft,4.4
+Borsod-A.-Z.,Miskolctapolca,Barlang és Gyógyfürdő (Ellipsum),"3519 Miskolctapolca, Pazár István sétány 1.",N48.077778 E20.768056,Karsztvíz (egyedi mikroklíma),"Légzőszervi, mozgásszervi",6900 Ft,4.4
+Borsod-A.-Z.,Tiszaújváros,Gyógyfürdő Tiszaújváros,"3580 Tiszaújváros, Termál krt. 1.",N47.925278 E21.048056,Alkáli-kloridos, hidrogénkarbonátos, jódos, brómos,"Nőgyógyászati, urológiai",4500 Ft,4.4
+Borsod-A.-Z.,Bogács,Bogácsi Gyógy- és Strandfürdő,"3412 Bogács, Fürdő út 1.",N47.886111 E20.536111,(Ca, Mg)HCO3 vagy (Na, Ca)HCO3,Mozgásszervi degenerációk,3800 Ft,4.3
+Budapest I.,Budapest,Rudas Gyógyfürdő és Uszoda,"1013 Budapest, Döbrentei tér 9.",N47.490833 E19.050833,(Na,Ca,Mg)(Cl,SO4,HCO3), szulfátos,"Mozgásszervi, mentális kimerültség",9 800 - 13 800 Ft,4.5
+Budapest I.,Budapest,Rácz Gyógyfürdő,"1013 Budapest, Hadnagy u. 8-10.",N47.488611 E19.049722,(Na,Ca,Mg)(Cl,SO4,HCO3),(Jelenleg nem üzemel),N/A,4.3
+Budapest II.,Budapest,Szt. Lukács Gyógyfürdő,"1023 Budapest, Frankel Leó út 25-29.",N47.514167 E19.039722,(Na,Ca,Mg)(SO4,HCO3),Mozgásszervi rehabilitáció,4900 Ft,4.4
+Budapest II.,Budapest,Király Gyógyfürdő,"1027 Budapest, Fő u. 84.",N47.508889 E19.035833,Ca-Mg-hidrogénkarbonátos, szulfátos,Mozgásszervi panaszok,4900 Ft,4.3
+Budapest IX.,Budapest,Dandár Gyógyfürdő,"1095 Budapest, Dandár u. 3.",N47.478611 E19.070278,Na-Ca-Mg-hidrogénkarbonátos, szulfátos,Ízületi kopások,4900 Ft,4.3
+Budapest XI.,Budapest,Gellért Gyógyfürdő,"1118 Budapest, Kelenhegyi út 4.",N47.484722 E19.054722,(Na,Ca,Mg)(Cl,SO4,HCO3),"Gerincbetegségek, arthrosis",11 000 - 13 500 Ft,4.4
+Budapest XIV.,Budapest,Széchenyi Gyógyfürdő,"1146 Budapest, Állatkerti krt. 9-11.",N47.518611 E19.083056,Ca-Mg-hidrogénkarbonátos, szulfátos,Mozgásszervi betegségek,11 000 - 13 500 Ft,4.5
+Budapest XIV.,Budapest,Paskál Gyógy- és Strandfürdő,"1141 Budapest, Egressy út 178.",N47.514722 E19.124167,(Na,Ca,Mg)(Cl,SO4,HCO3),Általános mozgásszervi panaszok,4900 Ft,4.3
+Csongrád-Cs.,Csongrád,Városi Gyógy- és Strandfürdő,"6600 Csongrád, Dob u. 1.",N46.704000 E20.149000,NaHCO3,"Emésztőszervi, mozgásszervi",3200 Ft,4.3
+Csongrád-Cs.,Makó,Hagymatikum Gyógyfürdő,"6900 Makó, Makovecz tér 6.",N46.218000 E20.470000,Nátrium-hidrogén-karbonátos,Nőgyógyászati gyulladások,5500 Ft,4.6
+Csongrád-Cs.,Mórahalom,Szent Erzsébet Gyógyfürdő,"6782 Mórahalom, Szent László park 4.",N46.210000 E19.900000,NaHCO3 (Szent László kút),"Gerincbetegségek, ízületek",Változó,4.7
+Csongrád-Cs.,Szeged,Anna Gyógy-Termál és Élményfürdő,"6720 Szeged, Tisza Lajos krt. 24.",N46.250000 E20.140000,Nátrium-hidrogén-karbonátos, jódos, brómos, metabórsavas,Reumatológiai rehabilitáció,4000 Ft,4.5
+Csongrád-Cs.,Szeged,Napfényfürdő Aquapolis,"6726 Szeged, Torontál tér 1.",N46.240000 E20.150000,NaHCO3,Ortopédiai utókezelés,Változó,4.6
+Csongrád-Cs.,Szentes,Szentesi Gyógyfürdő,"6600 Szentes, Csallóközi út 1.",N46.670000 E20.260000,Nátrium-hidrogén-karbonátos, kloridos,Mozgásszervi betegségek,3200 Ft,4.4
+Csongrád-Cs.,Algyő,Borbála Gyógyfürdő,"6750 Algyő, Sport u. 1.",N46.320000 E20.190000,NaHCO3,Mozgásszervi prevenció,3200 Ft,4.4
+Fejér,Agárd,Agárdi Termál és Gyógyfürdő,"2484 Agárd, Fürdő u. 1.",N47.190000 E18.600000,Nátrium-hidrogén-karbonátos, kloridos, fluoridos,"Mozgásszervi, nőgyógyászati",Változó,4.3
+Győr-M.-S.,Sopron-Balf,Balfi Gyógyfürdőkórház,"9494 Sopron-Balf, Fürdő sor 1.",N47.640000 E16.650000,"Kénes, szénsavas","Érszűkület, keringési problémák",2800 Ft,4.2
+Győr-M.-S.,Győr,RQ Vízi Élménypark (Rába-Quelle),"9025 Győr, Fürdő tér 3.",N47.680000 E17.640000,"Na(Cl, HCO3)",Mozgásszervi panaszok,7500 Ft,4.5
+Győr-M.-S.,Mosonmagyaróvár,Flexum Thermal Spa,"9200 Mosonmagyaróvár, Kígyó u. 1.",N47.870000 E17.270000,"Na(Cl, HCO3)","Légzőszervi, mozgásszervi, nőgyógy.",Változó,4.5
+Győr-M.-S.,Lipót,Termál és Élményfürdő Lipót,"9233 Lipót, Fő u. 130.",N47.850000 E17.400000,"NaHCO3, fluoridos (K-7 kút)","Mozgásszervi, ízületi panaszok",Változó,4.6
+Hajdú-Bihar,Debrecen,Aquaticum Spa / Debreceni Gyógyfürdő,"4032 Debrecen, Nagyerdei Park 1.",N47.560000 E21.620000,"Na(Cl, HCO3), bánki kút: NaHCO3","Mozgásszervi, nőgyógyászati",Változó,4.5
+Hajdú-Bihar,Hajdúszoboszló,Hungarospa Gyógyfürdő,"4200 Hajdúszoboszló, Szent István park",N47.453300 E21.398300,"Na(Cl, HCO3) vagy NaHCO3, jódos, kénes","Keringési, nőgyógy., dermatológiai",Változó,4.6
+Hajdú-Bihar,Hajdúszoboszló,Hotel Béke Gyógyszálló,"4200 Hajdúszoboszló, Hajós Alfréd u. 1-3.",N47.450000 E21.400000,"Na(Cl, HCO3)",Klinikai reumatológia,4500 Ft,4.5
+Hajdú-Bihar,Püspökladány,Püspökladányi Gyógyfürdő,4150 Püspökladány, Rákóczi u. 1.,N47.323500 E21.120500,Alkalikus-hidrogénkarbonátos, kloridos, jódos, brómos,Mozgásszervi degenerációk,3800 Ft,4.3
+Hajdú-Bihar,Balmazújváros,"Kamilla Gyógy-, Termál- és Strandfürdő",4060 Balmazújváros, Sport tér 2.,N47.618600 E21.355000,Na(Cl, HCO3),Mozgásszervi panaszok,3800 Ft,4.5
+Hajdú-Bihar,Hajdúnánás,Hajdúnánási Gyógyfürdő,"4080 Hajdúnánás, Fürdő utca 7.",N47.864000 E21.422000,Nátrium-kloridos [NaCl],"Mozgásszervi, reumatológiai",3800 Ft,4.4
+Hajdú-Bihar,Kaba,Városi Gyógyfürdő,"4183 Kaba, Rákóczi Ferenc u. 1.",N47.348000 E21.260000,"Na(Cl, HCO3) vagy NaCl",Mozgásszervi betegségek,1 000 Ft,4.3
+Hajdú-Bihar,Nádudvar,Nádudvari Gyógyfürdő,4181 Nádudvar, Fő út 133.,N47.389000 E21.200000,Nátrium-kloridos, hidrogén-karbonátos, jódos, brómos,Mozgásszervi rehabilitáció,3200 Ft,4.3
+Hajdú-Bihar,Hajdúböszörmény,Bocskai Strand- és Gyógyfürdő,4220 Hajdúböszörmény, Radnóti Miklós u. 1.,N47.662000 E21.160000,Na(Cl, HCO3),Mozgásszervi betegségek,3800 Ft,4.4
+Heves,Demjén,Demjéni Thermal Spa,3395 Demjén, Fürdő út 1.,N47.838000 E20.300000,Ca(HCO3),"Csontritkulás, ízületi kopás",4900 Ft,4.5
+Heves,Eger,Városi / Egri Termálfürdő,"3300 Eger, Frank Tivadar u. 5.",N47.900000 E20.370000,Radonos (28°C) és Kénes (37°C),"Neurológiai, mozgásszervi, anyagcsere",4200 Ft,4.4
+Heves,Egerszalók,Saliris Resort SPA Gyógyfürdő,"3394 Egerszalók, Forrás u. 6.",N47.868000 E20.300000,"Kénes, ásványi anyagokban gazdag","Mozgásszervi, keringési, ekcéma",9 700 - 10 800 Ft,4.5
+Heves,Mátraderecske,Széndioxid Gyógygázfürdő (Mofetta),3246 Mátraderecske, Szabadság út 100.,N47.980000 E20.080000,Szén-dioxid gáz,"Érszűkület, keringési elégtelenség",2800 Ft,4.7
+Heves,Parádfürdő,Állami Gyógyfürdő Kórház,3244 Parádfürdő, Kossuth Lajos út 200.,N47.920000 E20.000000,Kénes, vasas, szénsavas,"Orvosi rehabilitáció (keringés, légzés)",N/A,4.4
+Heves,Bükkszék,Bükkszék Gyógy- és Strandfürdő,"3335 Bükkszék, Fürdő út 10.",N47.880000 E20.150000,"Na(Cl, HCO3) (Salvus víz)","Emésztőszervi, hurutos panaszok",3200 Ft,4.3
+J.-N.-Szolnok,Szolnok,Tisza Szálló Gyógyfürdője,5000 Szolnok, Verseghy park 2.,N47.130000 E20.190000,Alkalikus-hidrogénkarbonátos, kloridos, jódos, brómos,"Mozgásszervi, ízületi panaszok",3200 Ft,4.3
+J.-N.-Szolnok,Cserkeszőlő,Cserkeszőlő Gyógy- és Strandfürdő,5465 Cserkeszőlő, Fürdő utca 2.,N46.850000 E20.200000,NaHCO3 vagy Na(Cl, HCO3),Mozgásszervi betegségek,4200 Ft,4.4
+J.-N.-Szolnok,Kisújszállás,Kumánia Gyógy- és Standfürdő,5310 Kisújszállás, Széchenyi út 52.,N47.210000 E20.750000,Alkalikus-hidrogénkarbonátos, kloridos, jódos, brómos,Ortopédiai utókezelés,4200 Ft,4.5
+J.-N.-Szolnok,Karcag,Akácliget Gyógy- és Strandfürdő,"5300 Karcag, Fürdő út 3.",N47.319361 E20.785083,Na(Cl, HCO3),Mozgásszervi betegségek,3500 Ft,4.4
+J.-N.-Szolnok,Tiszafüred,Tiszafüredi Gyógyfürdő,"5350 Tiszafüred, Hősök tere 1.",N47.625333 E20.760111,Na(Cl, HCO3),Ízületi gyulladások (inaktív szakasz),2500 Ft,4.2
+J.-N.-Szolnok,Berekfürdő,Berekfürdői Gyógyfürdő,"5309 Berekfürdő, Fürdő utca 1.",N47.350833 E20.763333,"Na(Cl, HCO3) és NaHCO3","Mozgásszervi, nőgyógyászati",3500 Ft,4.4
+K.-Esztergom,Komárom,Brigetio Gyógyfürdő,"2900 Komárom, Táncsics utca 34-36.",N47.749167 E18.120833,Na(Cl, HCO3),Mozgásszervi panaszok,4900 Ft,4.3
+K.-Esztergom,Esztergom,Aquasziget,"2500 Esztergom, Prímás-sziget 1.",N47.795833 E18.739167,Na(Cl, HCO3),Általános rekreáció,5900 Ft,4.6
+Pest,Cegléd,Ceglédi Gyógy- és Strandfürdő,"2700 Cegléd, Fürdő út 27-29.",N47.190556 E19.795833,"Na(Cl, HCO3) (Cegléd Kincse)",Mozgásszervi betegségek,4900 Ft,4.5
+Pest,Visegrád,Thermal Hotel Lepence Spa,"2025 Visegrád, Lepence-völgy",N47.778056 E18.970833,Na(Cl, HCO3),Mozgásszervi prevenció,Változó,4.7
+Pest,Abony,Abonyi Termál- és Strandfürdő,"2740 Abony, Kálvin János u. 1.",N47.180833 E20.005833,NaHCO3,Általános rekreáció,2500 Ft,4.2
+Somogy,Barcs,Barcsi Gyógyfürdő,"7570 Barcs, Bajcsy-Zsilinszky utca 6.",N46.681188 E17.419167,NaHCO3,Mozgásszervi rehabilitáció,3900 Ft,4.3
+Somogy,Csokonyavisonta,Csokonyavisontai Gyógyfürdő,"7555 Csokonyavisonta, Fürdő utca 1.",N46.240833 E17.550833,NaHCO3 (Pannónia Kincse),"Nőgyógyászati, ízületi panaszok",3500 Ft,4.3
+Somogy,Igal,Igali Gyógyfürdő,"7275 Igal, Rákóczi tér 30.",N46.390833 E17.980833,"Na(Cl, HCO3)","Mozgásszervi, keringési zavarok",4500 Ft,4.5
+Somogy,Kaposvár,Kaposvári Gyógyfürdő,"7400 Kaposvár, Csík Ferenc sétány 1.",N46.358333 E17.780833,"Na(Cl, HCO3)",Ízületi kopás (arthrosis),3900 Ft,4.5
+Somogy,Nagyatád,Nagyatádi Termál- és Gyógyfürdő,"7500 Nagyatád, Széchenyi tér 2.",N46.228333 E17.360833,NaHCO3 (Atád Gyöngye),Mozgásszervi betegségek,3500 Ft,4.5
+Szabolcs-Sz.-B.,Kisvárda,Kisvárdai Várfürdő,"4600 Kisvárda, Vár utca 2.",N48.225833 E22.080833,Na(Cl, HCO3),Mozgásszervi panaszok,3500 Ft,4.3
+Szabolcs-Sz.-B.,Nyíregyháza,Aquarius Élményfürdő,"4431 Nyíregyháza, Fürdőház tér 2.",N47.988333 E21.720833,Na(Cl, HCO3),Mozgásszervi rehabilitáció,6500 Ft,4.7
+Tolna,Dombóvár,Gunarasi Gyógyfürdő,"7400 Dombóvár, Gunaras, Tópart utca 1.",N46.388889 E18.125000,Nátrium-hidrogén-karbonátos, kloridos, fluoridos,4900 Ft,4.3
+Tolna,Dunaföldvár,Dunaföldvári Gyógyfürdő,"7020 Dunaföldvár, Rákóczi u. 10.",N46.800556 E18.927778,Nátrium-hidrogén-karbonátos, kloridos, fluoridos,"Nőgyógyászati, ízületi",3500 Ft,4.2
+Vas,Bükfürdő,Bükfürdő Thermal & Spa,"9740 Bükfürdő, Termál krt. 2.",N47.380600 E16.787800,"Na(Cl, HCO3) vagy NaHCO3","Mozgásszervi, neurológiai, emésztő",Változó,4.6
+Vas,Celldömölk,Vulkán Gyógy- és Élményfürdő,"9500 Celldömölk, Sport u. 8.",N47.250000 E17.141667,NaHCO3 (Cell-4 kút),"Mozgásszervi, anyagcsere (köszvény)",4500 Ft,4.5
+Vas,Sárvár,Sárvári Gyógy- és Wellnessfürdő,"9600 Sárvár, Vadkert u. 1.",N47.250000 E16.933333,"Alkáliföldfémes, kloridos, jódos","Mozgásszervi, nőgyógy., dermatológiai",Változó,4.6
+Vas,Szentgotthárd,St. Gotthard Spa & Wellness,"9970 Szentgotthárd, Füzesi út 3.",N46.950000 E16.275000,Nátrium-hidrogén-karbonátos, kloridos,"Általános mozgásszervi, rekreáció",Változó,4.6
+Veszprém,Pápa,Várkertfürdő,"8500 Pápa, Várkert u. 5.",N47.333333 E17.466667,Nátrium-hidrogén-karbonátos, kloridos, fluoridos,"Neurológiai (Parkinson), emésztő",Változó,4.4
+Zala,Hévíz,Hévízi Tófürdő,"8380 Hévíz, Dr. Schulhof V. stny.",N46.788889 E17.188889,"(Ca, Mg)HCO3, kénes, radonos","Mozgásszervi, endokrinológiai, bőr",Változó,4.5
+Zala,Lenti,Lenti Termálfürdő (Szent György),"8960 Lenti, Táncsics M. u. 2/A.",N46.625000 E16.533333,Nátrium-hidrogén-karbonátos,Mozgásszervi rehabilitáció,Változó,4.7
+Zala,Zalakaros,Zalakarosi Fürdő (Gránit),"8749 Zalakaros, Termál út 4.",N46.550000 E17.116667,Magas ásványianyag-tartalmú,"Neurológiai, keringési, urológiai",Változó,4.6
+Zala,Kehidakustány,Kehida Termál Gyógyfürdő,"8784 Kehidakustány, Kossuth u. 62.",N46.850000 E17.100000,"(Ca, Mg)HCO3 (radonmentes)","Mozgásszervi, bőrbetegségek",Változó,4.6

@@ -1,5 +1,5 @@
 const state = {
-    baths: [...bathData],
+    baths: [],
     filteredBaths: [],
     userLocation: null,
     map: null,
@@ -8,18 +8,78 @@ const state = {
     activeId: null,
     userMarker: null,
     highlightMarker: null,
-    activeCounties: new Set(["Budapest", "Pest", "Heves", "Bács-Kiskun"]),
+    activeCounties: new Set(),
+    allCounties: [],
+    searchQuery: "",
+    indicationFilter: "all",
+    countiesExpanded: true,
     sortCriteria: "default"
 };
 
 const HUNGARY_CENTER = [47.2, 19.5];
 const DEFAULT_ZOOM = 7;
+const MOBILE_QUERY = '(max-width: 768px)';
+const INDICATION_CATEGORIES = [
+    { value: "musculoskeletal", label: "Mozgásszervi", keywords: ["mozgásszerv", "arthrosis", "ízület", "reuma", "ortopéd", "gerinc", "csontritkulás"] },
+    { value: "gynecology", label: "Nőgyógyászati", keywords: ["nőgyógy"] },
+    { value: "skin", label: "Bőrgyógyászati", keywords: ["bőr", "psoriasis", "ekcéma", "dermatológ"] },
+    { value: "respiratory", label: "Légzőszervi", keywords: ["légző", "légzés", "hurutos"] },
+    { value: "circulatory", label: "Keringési", keywords: ["kering", "érszűkület", "szív"] },
+    { value: "digestive", label: "Emésztőszervi", keywords: ["emésztő", "anyagcsere", "köszvény"] },
+    { value: "neurology", label: "Neurológiai", keywords: ["neurológ", "parkinson"] },
+    { value: "rehabilitation", label: "Rehabilitáció", keywords: ["rehabilitáció", "utókezelés", "orvosi"] },
+    { value: "recreation", label: "Rekreáció", keywords: ["rekreáció", "prevenció", "mentális"] }
+];
 
-document.addEventListener('DOMContentLoaded', () => {
+function escapeHtml(value) {
+    return String(value ?? '')
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&#039;');
+}
+
+document.addEventListener('DOMContentLoaded', async () => {
+    await loadBathData();
     initMap();
+    renderCountyFilters();
+    renderIndicationFilter();
     applyFiltersAndRender();
     setupEventListeners();
 });
+
+async function loadBathData() {
+    const response = await fetch('data/baths.json');
+    if (!response.ok) throw new Error(`Nem sikerült betölteni az adatokat: ${response.status}`);
+    state.baths = await response.json();
+    state.allCounties = [...new Set(state.baths.map(bath => bath.county))].sort((a, b) => a.localeCompare(b, 'hu'));
+    state.activeCounties = new Set(state.allCounties);
+    state.countiesExpanded = !window.matchMedia(MOBILE_QUERY).matches;
+}
+
+function renderCountyFilters() {
+    const countyFilters = document.getElementById('county-filters');
+    countyFilters.innerHTML = '';
+    [...state.activeCounties].forEach(county => {
+        const button = document.createElement('button');
+        button.className = 'chip active';
+        button.dataset.county = county;
+        button.textContent = county;
+        countyFilters.appendChild(button);
+    });
+    updateCountyPanel();
+}
+
+function renderIndicationFilter() {
+    const indicationSelect = document.getElementById('indication-select');
+    INDICATION_CATEGORIES.forEach(category => {
+        const option = document.createElement('option');
+        option.value = category.value;
+        option.textContent = category.label;
+        indicationSelect.appendChild(option);
+    });
+}
 
 function initMap() {
     state.map = L.map('map').setView(HUNGARY_CENTER, DEFAULT_ZOOM);
@@ -60,35 +120,40 @@ function fitMapToMarkers() {
 }
 
 function createPopupContent(bath) {
-    const status = getOpenStatus(bath.hours, bath.closedNote);
+    const status = getOpenStatus(bath.openingHours || bath.hours, bath.closedNote, bath.status);
     const indicationsHtml = bath.indications && bath.indications.length > 0
-        ? `<div class="popup-row" style="flex-wrap:wrap;"><i class="fa-solid fa-heart-pulse"></i> ${bath.indications.join(', ')}</div>`
+        ? `<div class="popup-row" style="flex-wrap:wrap;"><i class="fa-solid fa-heart-pulse" aria-hidden="true"></i> ${bath.indications.map(escapeHtml).join(', ')}</div>`
+        : '';
+    const waterHtml = bath.waterComposition
+        ? `<div class="popup-row" style="flex-wrap:wrap;"><i class="fa-solid fa-flask" aria-hidden="true"></i> ${escapeHtml(bath.waterComposition)}</div>`
         : '';
     const closedHtml = bath.closedNote
-        ? `<div class="popup-row"><i class="fa-solid fa-triangle-exclamation"></i> ${bath.closedNote}</div>`
+        ? `<div class="popup-row"><i class="fa-solid fa-triangle-exclamation" aria-hidden="true"></i> ${escapeHtml(bath.closedNote)}</div>`
         : '';
     return `
         <div class="popup-content">
             <div style="display:flex; justify-content:space-between; align-items:start; margin-bottom:0.5rem; border-bottom:1px solid #eee; padding-bottom:0.5rem;">
-                <h3 style="margin:0; border:none; padding:0;">${bath.name}</h3>
+                <h3 style="margin:0; border:none; padding:0;">${escapeHtml(bath.name)}</h3>
                 <span class="status-badge ${status.className}">
-                    <span class="status-dot"></span>${status.text}
+                    <span class="status-dot"></span>${escapeHtml(status.text)}
                 </span>
             </div>
-            <div class="popup-row"><i class="fa-solid fa-map-pin"></i> ${bath.address}</div>
-            <div class="popup-row"><i class="fa-solid fa-clock"></i> ${bath.hours}</div>
-            <div class="popup-row"><i class="fa-solid fa-money-bill-wave"></i> ${bath.price.toLocaleString()} Ft</div>
-            <div class="popup-row"><i class="fa-solid fa-star"></i> ${bath.rating}/5</div>
+            <div class="popup-row"><i class="fa-solid fa-map-pin" aria-hidden="true"></i> ${escapeHtml(bath.address)}</div>
+            <div class="popup-row"><i class="fa-solid fa-location-dot" aria-hidden="true"></i> ${escapeHtml(bath.county)}</div>
+            <div class="popup-row"><i class="fa-solid fa-clock" aria-hidden="true"></i> ${escapeHtml(bath.openingHours || bath.hours || 'Nyitvatartás ellenőrzés alatt')}</div>
+            <div class="popup-row"><i class="fa-solid fa-money-bill-wave" aria-hidden="true"></i> ${escapeHtml(formatPrice(bath))}</div>
+            <div class="popup-row"><i class="fa-solid fa-star" aria-hidden="true"></i> ${escapeHtml(formatRating(bath))}</div>
             ${closedHtml}
+            ${waterHtml}
             ${indicationsHtml}
-            ${bath.distance ? `<div class="popup-row"><i class="fa-solid fa-route"></i> ${bath.distance.toFixed(1)} km</div>` : ''}
+            ${bath.distance ? `<div class="popup-row"><i class="fa-solid fa-route" aria-hidden="true"></i> ${bath.distance.toFixed(1)} km</div>` : ''}
             
             <div class="action-buttons">
-                <a href="https://www.google.com/search?hl=hu&q=${encodeURIComponent(bath.name + ' vélemények')}" target="_blank" class="btn-action" title="Google Vélemények">
-                    <i class="fa-brands fa-google"></i>
+                <a href="https://www.google.com/search?hl=hu&q=${encodeURIComponent(bath.name + ' vélemények')}" target="_blank" rel="noopener noreferrer" class="btn-action" title="Google Vélemények">
+                    <i class="fa-brands fa-google" aria-hidden="true"></i>
                 </a>
-                <a href="https://www.google.com/maps/dir/?api=1&destination=${bath.lat},${bath.lon}" target="_blank" class="btn-action" title="Útvonaltervezés">
-                    <i class="fa-solid fa-diamond-turn-right"></i>
+                <a href="https://www.google.com/maps/dir/?api=1&destination=${bath.lat},${bath.lon}" target="_blank" rel="noopener noreferrer" class="btn-action" title="Útvonaltervezés">
+                    <i class="fa-solid fa-diamond-turn-right" aria-hidden="true"></i>
                 </a>
             </div>
         </div>
@@ -98,38 +163,52 @@ function createPopupContent(bath) {
 function renderList(baths) {
     const listContainer = document.getElementById('bath-list');
     listContainer.innerHTML = '';
+    if (baths.length === 0) {
+        listContainer.innerHTML = `
+            <div class="empty-state">
+                <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+                <h3>Nincs találat</h3>
+                <p>Próbálj másik keresést, javallatot vagy megyeszűrőt.</p>
+            </div>
+        `;
+        return;
+    }
     baths.forEach(bath => {
-        const status = getOpenStatus(bath.hours, bath.closedNote);
+        const status = getOpenStatus(bath.openingHours || bath.hours, bath.closedNote, bath.status);
         const indicationsText = bath.indications && bath.indications.length > 0
-            ? bath.indications.slice(0, 3).join(', ') + (bath.indications.length > 3 ? '...' : '')
+            ? bath.indications.slice(0, 3).map(escapeHtml).join(', ') + (bath.indications.length > 3 ? '...' : '')
             : '';
         const closedText = bath.closedNote
-            ? `<p class="closed-note"><i class="fa-solid fa-triangle-exclamation" style="color:var(--accent);margin-right:0.35rem;"></i>${bath.closedNote}</p>`
+            ? `<p class="closed-note"><i class="fa-solid fa-triangle-exclamation" style="color:var(--accent);margin-right:0.35rem;" aria-hidden="true"></i>${escapeHtml(bath.closedNote)}</p>`
+            : '';
+        const descriptionText = bath.description && bath.description !== bath.closedNote
+            ? `<p class="description">${escapeHtml(bath.description)}</p>`
             : '';
         const card = document.createElement('div');
         card.className = `bath-card ${state.activeId === bath.id ? 'active' : ''}`;
         card.dataset.id = bath.id;
         card.innerHTML = `
             <div style="display:flex; justify-content:space-between; align-items:start;">
-                <h3>${bath.name}</h3>
+                <h3>${escapeHtml(bath.name)}</h3>
                 <span class="status-badge ${status.className}">
-                    <span class="status-dot"></span>${status.text}
+                    <span class="status-dot"></span>${escapeHtml(status.text)}
                 </span>
             </div>
             <div class="meta">
-                <div class="bath-tag price-tag"><i class="fa-solid fa-tag"></i> ${bath.price.toLocaleString()} Ft</div>
-                <div class="bath-tag rating-tag"><i class="fa-solid fa-star"></i> ${bath.rating}</div>
-                ${bath.distance ? `<div class="bath-tag"><i class="fa-solid fa-route"></i> ${bath.distance.toFixed(1)} km</div>` : ''}
+                <div class="bath-tag"><i class="fa-solid fa-location-dot" aria-hidden="true"></i> ${escapeHtml(bath.county)}</div>
+                <div class="bath-tag price-tag"><i class="fa-solid fa-tag" aria-hidden="true"></i> ${escapeHtml(formatPrice(bath))}</div>
+                <div class="bath-tag rating-tag"><i class="fa-solid fa-star" aria-hidden="true"></i> ${escapeHtml(formatRating(bath))}</div>
+                ${bath.distance ? `<div class="bath-tag"><i class="fa-solid fa-route" aria-hidden="true"></i> ${bath.distance.toFixed(1)} km</div>` : ''}
             </div>
-            ${indicationsText ? `<p class="indications"><i class="fa-solid fa-heart-pulse" style="color:var(--secondary);margin-right:0.3rem;"></i>${indicationsText}</p>` : ''}
+            ${indicationsText ? `<p class="indications"><i class="fa-solid fa-heart-pulse" style="color:var(--secondary);margin-right:0.3rem;" aria-hidden="true"></i>${indicationsText}</p>` : ''}
             ${closedText}
-            <p class="description">${bath.description}</p>
+            ${descriptionText}
             <div class="action-buttons" onclick="event.stopPropagation()">
-                <a href="https://www.google.com/search?hl=hu&q=${encodeURIComponent(bath.name + ' vélemények')}" target="_blank" class="btn-action">
-                    <i class="fa-brands fa-google"></i> Vélemények
+                <a href="https://www.google.com/search?hl=hu&q=${encodeURIComponent(bath.name + ' vélemények')}" target="_blank" rel="noopener noreferrer" class="btn-action">
+                    <i class="fa-brands fa-google" aria-hidden="true"></i> Vélemények
                 </a>
-                <a href="https://www.google.com/maps/dir/?api=1&destination=${bath.lat},${bath.lon}" target="_blank" class="btn-action">
-                     <i class="fa-solid fa-diamond-turn-right"></i> Odavezet
+                <a href="https://www.google.com/maps/dir/?api=1&destination=${bath.lat},${bath.lon}" target="_blank" rel="noopener noreferrer" class="btn-action">
+                     <i class="fa-solid fa-diamond-turn-right" aria-hidden="true"></i> Odavezet
                 </a>
             </div>
         `;
@@ -178,11 +257,34 @@ function zoomToBath(id) {
 }
 
 function setupEventListeners() {
+    const searchInput = document.getElementById('search-input');
+    const clearSearchBtn = document.getElementById('clear-search-btn');
+    const indicationSelect = document.getElementById('indication-select');
     const sortSelect = document.getElementById('sort-select');
     const distanceGroup = document.getElementById('distance-group');
     const calcDistanceBtn = document.getElementById('calc-distance-btn');
     const addressInput = document.getElementById('user-address');
     const countyFilters = document.getElementById('county-filters');
+    const selectAllCounties = document.getElementById('select-all-counties');
+    const clearCounties = document.getElementById('clear-counties');
+    const toggleCounties = document.getElementById('toggle-counties');
+
+    searchInput.addEventListener('input', (e) => {
+        state.searchQuery = e.target.value.trim().toLowerCase();
+        applyFiltersAndRender();
+    });
+
+    clearSearchBtn.addEventListener('click', () => {
+        searchInput.value = '';
+        state.searchQuery = '';
+        applyFiltersAndRender();
+        searchInput.focus();
+    });
+
+    indicationSelect.addEventListener('change', (e) => {
+        state.indicationFilter = e.target.value;
+        applyFiltersAndRender();
+    });
 
     sortSelect.addEventListener('change', (e) => {
         state.sortCriteria = e.target.value;
@@ -213,6 +315,31 @@ function setupEventListeners() {
             target.classList.add('active');
         }
         applyFiltersAndRender();
+        updateCountyPanel();
+    });
+
+    selectAllCounties.addEventListener('click', () => {
+        state.activeCounties = new Set(state.allCounties);
+        document.querySelectorAll('.chip[data-county]').forEach(chip => chip.classList.add('active'));
+        applyFiltersAndRender();
+        updateCountyPanel();
+    });
+
+    clearCounties.addEventListener('click', () => {
+        state.activeCounties.clear();
+        document.querySelectorAll('.chip[data-county]').forEach(chip => chip.classList.remove('active'));
+        applyFiltersAndRender();
+        updateCountyPanel();
+    });
+
+    toggleCounties.addEventListener('click', () => {
+        state.countiesExpanded = !state.countiesExpanded;
+        updateCountyPanel();
+    });
+
+    window.matchMedia(MOBILE_QUERY).addEventListener('change', (event) => {
+        state.countiesExpanded = !event.matches;
+        updateCountyPanel();
     });
 
     // NEW: Scroll Indicator Logic
@@ -234,8 +361,36 @@ function setupEventListeners() {
     setTimeout(checkScroll, 100);
 }
 
+function updateCountyPanel() {
+    const countyFilters = document.getElementById('county-filters');
+    const toggleCounties = document.getElementById('toggle-counties');
+    const countyGroup = document.getElementById('county-group');
+    const selectAllCounties = document.getElementById('select-all-counties');
+    const clearCounties = document.getElementById('clear-counties');
+    if (!countyFilters || !toggleCounties) return;
+
+    const isMobile = window.matchMedia(MOBILE_QUERY).matches;
+    countyFilters.classList.toggle('collapsed', isMobile && !state.countiesExpanded);
+    countyGroup?.classList.toggle('counties-collapsed', isMobile && !state.countiesExpanded);
+    if (selectAllCounties && clearCounties) {
+        const hideBulkActions = isMobile && !state.countiesExpanded;
+        selectAllCounties.hidden = hideBulkActions;
+        clearCounties.hidden = hideBulkActions;
+    }
+    toggleCounties.setAttribute('aria-expanded', String(state.countiesExpanded));
+
+    const selectedCount = state.activeCounties.size;
+    const totalCount = state.allCounties.length;
+    const actionText = state.countiesExpanded ? 'elrejtése' : 'mutatása';
+    toggleCounties.textContent = `Megyék ${actionText} (${selectedCount}/${totalCount})`;
+}
+
 function applyFiltersAndRender() {
-    const filtered = state.baths.filter(bath => state.activeCounties.has(bath.county));
+    const filtered = state.baths.filter(bath => {
+        return state.activeCounties.has(bath.county)
+            && matchesSearch(bath)
+            && matchesIndication(bath);
+    });
     state.filteredBaths = applySort(filtered, state.sortCriteria);
     renderList(state.filteredBaths);
     updateListSummary(state.filteredBaths.length, state.baths.length);
@@ -251,15 +406,53 @@ function applyFiltersAndRender() {
     }
 }
 
+function matchesSearch(bath) {
+    if (!state.searchQuery) return true;
+    const haystack = [
+        bath.name,
+        bath.settlement,
+        bath.county,
+        bath.address,
+        bath.waterComposition,
+        bath.medicalIndications,
+        bath.description
+    ].join(' ').toLowerCase();
+    return haystack.includes(state.searchQuery);
+}
+
+function matchesIndication(bath) {
+    if (state.indicationFilter === 'all') return true;
+    const category = INDICATION_CATEGORIES.find(item => item.value === state.indicationFilter);
+    if (!category) return true;
+    const haystack = [
+        bath.medicalIndications,
+        bath.description,
+        ...(bath.indications || [])
+    ].join(' ').toLowerCase();
+    return category.keywords.some(keyword => haystack.includes(keyword.toLowerCase()));
+}
+
 function applySort(baths, criteria) {
     const sorted = [...baths];
-    if (criteria === 'price-asc') sorted.sort((a, b) => a.price - b.price);
-    else if (criteria === 'price-desc') sorted.sort((a, b) => b.price - a.price);
-    else if (criteria === 'rating-desc') sorted.sort((a, b) => b.rating - a.rating);
+    if (criteria === 'price-asc') sorted.sort((a, b) => (a.price ?? Infinity) - (b.price ?? Infinity));
+    else if (criteria === 'price-desc') sorted.sort((a, b) => (b.price ?? -Infinity) - (a.price ?? -Infinity));
+    else if (criteria === 'rating-desc') sorted.sort((a, b) => (b.rating ?? -Infinity) - (a.rating ?? -Infinity));
     else if (criteria === 'distance-asc' && state.userLocation) {
         sorted.sort((a, b) => (a.distance || Infinity) - (b.distance || Infinity));
     }
     return sorted;
+}
+
+function formatPrice(bath) {
+    if (bath.priceLabel) return bath.priceLabel;
+    if (typeof bath.price === 'number') return `${bath.price.toLocaleString('hu-HU')} Ft`;
+    return 'N/A';
+}
+
+function formatRating(bath) {
+    if (bath.ratingLabel) return bath.ratingLabel === 'N/A' ? 'N/A' : `${bath.ratingLabel}/5`;
+    if (typeof bath.rating === 'number') return `${bath.rating.toFixed(1)}/5`;
+    return 'N/A';
 }
 
 function updateListSummary(visibleCount, totalCount) {
@@ -267,7 +460,11 @@ function updateListSummary(visibleCount, totalCount) {
     if (!el) return;
     const countyCount = state.activeCounties.size;
     const countiesText = countyCount === 0 ? 'nincs kiválasztva' : `${countyCount} megye`;
-    el.textContent = `${visibleCount} / ${totalCount} fürdő · ${countiesText}`;
+    const indication = INDICATION_CATEGORIES.find(item => item.value === state.indicationFilter)?.label;
+    const filters = [countiesText];
+    if (state.searchQuery) filters.push(`keresés: "${state.searchQuery}"`);
+    if (indication) filters.push(indication);
+    el.textContent = `${visibleCount} / ${totalCount} fürdő · ${filters.join(' · ')}`;
 }
 
 async function calculateDistancesAndSort() {
@@ -303,7 +500,7 @@ async function calculateDistancesAndSort() {
                 state.userMarker = L.marker([lat, lon], {
                     icon: L.divIcon({
                         className: 'user-marker',
-                        html: '<i class="fa-solid fa-house-user" style="color: #ef4444; font-size: 24px;"></i>',
+                        html: '<i class="fa-solid fa-house-user" style="color: #ef4444; font-size: 24px;" aria-hidden="true"></i>',
                         iconSize: [24, 24],
                         iconAnchor: [12, 12]
                     })
@@ -342,11 +539,11 @@ function calculateHaversine(lat1, lon1, lat2, lon2) {
 }
 
 // --- NEW: Open Status Logic with comma support ---
-function getOpenStatus(hoursString, closedNote) {
+function getOpenStatus(hoursString, closedNote, status = 'unknown') {
     // Example: "07:00 - 19:00" OR "06:00 - 12:00, 15:00 - 21:00"
     // Or day-specific: "Hétfő: ZÁRVA; Kedd: 10:00 - 20:00; ..."
-    if (closedNote) return { isOpen: false, text: 'Zárva', className: 'status-closed' };
-    if (!hoursString) return { isOpen: false, text: 'Ismeretlen', className: 'status-closed' };
+    if (closedNote || status === 'closed' || status === 'temporarily_closed') return { isOpen: false, text: 'Zárva', className: 'status-closed' };
+    if (!hoursString) return { isOpen: false, text: 'Ellenőrzés alatt', className: 'status-unknown' };
 
     const now = new Date();
     const currentHour = now.getHours();

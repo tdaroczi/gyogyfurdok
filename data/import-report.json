@@ -1,0 +1,70 @@
+{
+  "generatedAt": "2026-05-13T19:07:10.284Z",
+  "source": "data/furdok_kesz.csv",
+  "header": [
+    "Megye",
+    "Település",
+    "Gyógyfürdő Neve",
+    "Cím",
+    "Koordináták",
+    "Kémiai Összetétel (Gyógyvíz)",
+    "Fő Orvosi Javallatok",
+    "Belépőjegy (HUF)*",
+    "Google Értékelés"
+  ],
+  "totalRows": 86,
+  "importedRows": 86,
+  "counties": {
+    "Bács-Kiskun": 6,
+    "Baranya": 6,
+    "Békés": 6,
+    "Borsod-Abaúj-Zemplén": 4,
+    "Budapest": 8,
+    "Csongrád-Csanád": 7,
+    "Fejér": 1,
+    "Győr-Moson-Sopron": 4,
+    "Hajdú-Bihar": 9,
+    "Heves": 6,
+    "Jász-Nagykun-Szolnok": 6,
+    "Komárom-Esztergom": 2,
+    "Pest": 3,
+    "Somogy": 5,
+    "Szabolcs-Szatmár-Bereg": 2,
+    "Tolna": 2,
+    "Vas": 4,
+    "Veszprém": 1,
+    "Zala": 4
+  },
+  "missing": {
+    "price": 22,
+    "rating": 4,
+    "medicalIndications": 2,
+    "openingHours": 86,
+    "website": 86,
+    "phone": 86
+  },
+  "warnings": [
+    {
+      "line": 25,
+      "type": "status_note_in_medical_indications",
+      "name": "Rácz Gyógyfürdő",
+      "value": "(Jelenleg nem üzemel)"
+    },
+    {
+      "line": 25,
+      "type": "missing_medical_indications",
+      "name": "Rácz Gyógyfürdő"
+    },
+    {
+      "line": 77,
+      "type": "water_composition_reclassified",
+      "name": "Gunarasi Gyógyfürdő",
+      "value": "fluoridos"
+    },
+    {
+      "line": 77,
+      "type": "missing_medical_indications",
+      "name": "Gunarasi Gyógyfürdő"
+    }
+  ]
+}

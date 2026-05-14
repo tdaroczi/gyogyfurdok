@@ -236,6 +236,125 @@ const MANUAL_OVERRIDES = new Map([
         ],
         lastVerified: "2026-05-14"
     }],
+    ["rudas-gyogyfurdo-es-uszoda", {
+        address: "1013 Budapest, Döbrentei tér 9.",
+        lat: 47.4890665,
+        lon: 19.0478,
+        phone: "+36 20 321 4568",
+        website: "https://www.rudasfurdo.hu",
+        openingHours: "Hétfő: 06:00 - 22:00; Kedd: 06:00 - 20:00; Szerda: 06:00 - 20:00; Csütörtök: 06:00 - 20:00; Péntek: 06:00 - 20:00; Szombat: 06:00 - 20:00; Vasárnap: 06:00 - 20:00",
+        addressVerified: true,
+        coordinatesVerified: true,
+        sourceUrls: [
+            "https://www.rudasfurdo.hu/elerhetosegek",
+            "https://www.rudasfurdo.hu/nyitvatartas",
+            "https://www.openstreetmap.org/search?query=Rudas%20Gy%C3%B3gyf%C3%BCrd%C5%91%20D%C3%B6brentei%20t%C3%A9r%209"
+        ],
+        lastVerified: "2026-05-14"
+    }],
+    ["szt-lukacs-gyogyfurdo", {
+        name: "Szent Lukács Gyógyfürdő és Uszoda",
+        address: "1023 Budapest, Frankel Leó út 25-29.",
+        lat: 47.5180127,
+        lon: 19.0370568,
+        phone: "+36 1 326 1695",
+        website: "https://www.lukacsfurdo.hu",
+        openingHours: "Hétfő: 07:00 - 19:00; Kedd: 07:00 - 22:00; Szerda: 07:00 - 19:00; Csütörtök: 07:00 - 19:00; Péntek: 07:00 - 19:00; Szombat: 07:00 - 19:00; Vasárnap: 07:00 - 19:00",
+        addressVerified: true,
+        coordinatesVerified: true,
+        sourceUrls: [
+            "https://www.lukacsfurdo.hu/elerhetosegek",
+            "https://www.lukacsfurdo.hu/nyitvatartas",
+            "https://www.openstreetmap.org/search?query=Szent%20Luk%C3%A1cs%20Gy%C3%B3gyf%C3%BCrd%C5%91%20Frankel%20Le%C3%B3%20%C3%BAt%2025-29"
+        ],
+        lastVerified: "2026-05-14"
+    }],
+    ["kiraly-gyogyfurdo", {
+        name: "Király fürdő",
+        address: "1027 Budapest, Fő u. 84.",
+        lat: 47.5106781,
+        lon: 19.0378653,
+        phone: "+36 1 202 3688",
+        website: "https://www.kiralyfurdo.hu",
+        status: "temporarily_closed",
+        closedNote: "Jelenleg zárva tart.",
+        openingHours: "",
+        addressVerified: true,
+        coordinatesVerified: true,
+        statusVerified: true,
+        sourceUrls: [
+            "https://www.kiralyfurdo.hu",
+            "https://www.openstreetmap.org/search?query=Kir%C3%A1ly%20Gy%C3%B3gyf%C3%BCrd%C5%91%20F%C5%91%20utca%2084"
+        ],
+        lastVerified: "2026-05-14"
+    }],
+    ["dandar-gyogyfurdo", {
+        address: "1095 Budapest, Dandár u. 3.",
+        lat: 47.4763779,
+        lon: 19.0711041,
+        phone: "+36 1 215 7084",
+        website: "https://www.dandarfurdo.hu",
+        openingHours: "Hétfő: 09:00 - 19:00; Kedd: 09:00 - 19:00; Szerda: 09:00 - 19:00; Csütörtök: 09:00 - 22:00; Péntek: 09:00 - 19:00; Szombat: 09:00 - 19:00; Vasárnap: 09:00 - 19:00",
+        addressVerified: true,
+        coordinatesVerified: true,
+        sourceUrls: [
+            "https://www.dandarfurdo.hu/elerhetosegek",
+            "https://www.dandarfurdo.hu/nyitvatartas",
+            "https://www.openstreetmap.org/search?query=Dand%C3%A1r%20Gy%C3%B3gyf%C3%BCrd%C5%91%20Dand%C3%A1r%20utca%203"
+        ],
+        lastVerified: "2026-05-14"
+    }],
+    ["gellert-gyogyfurdo", {
+        name: "Szent Gellért Gyógyfürdő és Uszoda",
+        address: "1114 Budapest, Kelenhegyi út 2.",
+        lat: 47.4838163,
+        lon: 19.0509525,
+        website: "https://www.gellertfurdo.hu",
+        status: "temporarily_closed",
+        closedNote: "Felújítás miatt zárva. Várható nyitás 2028-ban.",
+        openingHours: "",
+        addressVerified: true,
+        coordinatesVerified: true,
+        statusVerified: true,
+        sourceUrls: [
+            "https://www.gellertfurdo.hu/elerhetosegek",
+            "https://www.openstreetmap.org/search?query=Gell%C3%A9rt%20Gy%C3%B3gyf%C3%BCrd%C5%91%20Kelenhegyi%20%C3%BAt%202"
+        ],
+        lastVerified: "2026-05-14"
+    }],
+    ["szechenyi-gyogyfurdo", {
+        name: "Széchenyi Gyógyfürdő és Uszoda",
+        address: "1146 Budapest, Állatkerti krt. 9-11.",
+        lat: 47.5184354,
+        lon: 19.0825223,
+        phone: "+36 20 435 0051",
+        website: "https://www.szechenyifurdo.hu",
+        openingHours: "Hétfő: 07:00 - 20:00; Kedd: 07:00 - 20:00; Szerda: 07:00 - 20:00; Csütörtök: 07:00 - 20:00; Péntek: 07:00 - 22:00; Szombat: 08:00 - 20:00; Vasárnap: 08:00 - 20:00",
+        addressVerified: true,
+        coordinatesVerified: true,
+        sourceUrls: [
+            "https://www.szechenyifurdo.hu/elerhetoseg",
+            "https://www.szechenyifurdo.hu/nyitvatartas",
+            "https://www.openstreetmap.org/search?query=Sz%C3%A9chenyi%20Gy%C3%B3gyf%C3%BCrd%C5%91%20%C3%81llatkerti%20k%C3%B6r%C3%BAt%209-11"
+        ],
+        lastVerified: "2026-05-14"
+    }],
+    ["paskal-gyogy-es-strandfurdo", {
+        address: "1141 Budapest, Egressy út 178/f.",
+        lat: 47.521663,
+        lon: 19.1269768,
+        phone: "+36 1 252 6944",
+        website: "https://www.paskalfurdo.hu",
+        openingHours: "Hétfő: 09:00 - 20:00; Kedd: 09:00 - 20:00; Szerda: 09:00 - 20:00; Csütörtök: 09:00 - 20:00; Péntek: 09:00 - 20:00; Szombat: 08:00 - 20:00; Vasárnap: 08:00 - 22:00",
+        addressVerified: true,
+        coordinatesVerified: true,
+        sourceUrls: [
+            "https://www.paskalfurdo.hu/elerhetosegek",
+            "https://www.paskalfurdo.hu/nyitvatartas",
+            "https://www.openstreetmap.org/search?query=Pask%C3%A1l%20Gy%C3%B3gy-%20%C3%A9s%20Strandf%C3%BCrd%C5%91%20Egressy%20%C3%BAt%20178"
+        ],
+        lastVerified: "2026-05-14"
+    }],
     ["hullam-uszoda-strand-es-gyogyfurdo", {
         name: "Hullámfürdő",
         address: "7623 Pécs, Szendrey Júlia u. 7.",

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-05-14T09:24:50.274Z",
+  "generatedAt": "2026-05-14T09:38:22.038Z",
   "source": "data/furdok_kesz.csv",
   "header": [
     "Megye",
@@ -39,17 +39,17 @@
     "price": 22,
     "rating": 4,
     "medicalIndications": 2,
-    "openingHours": 86,
-    "website": 65,
-    "phone": 65
+    "openingHours": 81,
+    "website": 58,
+    "phone": 59
   },
   "quality": {
-    "verifiedLocation": 20,
-    "importedUnverified": 66,
-    "addressVerified": 23,
-    "coordinatesVerified": 20,
-    "statusVerified": 2,
-    "reviewQueue": 86
+    "verifiedLocation": 27,
+    "importedUnverified": 59,
+    "addressVerified": 30,
+    "coordinatesVerified": 27,
+    "statusVerified": 4,
+    "reviewQueue": 80
   },
   "duplicateCoordinates": {},
   "reviewQueue": [
@@ -58,111 +58,6 @@
       "name": "Szigetvári Gyógyfürdő",
       "settlement": "Szigetvár",
       "county": "Baranya",
-      "dataQuality": "imported_unverified",
-      "needsReview": [
-        "address",
-        "coordinates",
-        "website",
-        "phone",
-        "openingHours"
-      ],
-      "lastVerified": ""
-    },
-    {
-      "id": "dandar-gyogyfurdo",
-      "name": "Dandár Gyógyfürdő",
-      "settlement": "Budapest",
-      "county": "Budapest",
-      "dataQuality": "imported_unverified",
-      "needsReview": [
-        "address",
-        "coordinates",
-        "website",
-        "phone",
-        "openingHours"
-      ],
-      "lastVerified": ""
-    },
-    {
-      "id": "gellert-gyogyfurdo",
-      "name": "Gellért Gyógyfürdő",
-      "settlement": "Budapest",
-      "county": "Budapest",
-      "dataQuality": "imported_unverified",
-      "needsReview": [
-        "address",
-        "coordinates",
-        "website",
-        "phone",
-        "openingHours"
-      ],
-      "lastVerified": ""
-    },
-    {
-      "id": "kiraly-gyogyfurdo",
-      "name": "Király Gyógyfürdő",
-      "settlement": "Budapest",
-      "county": "Budapest",
-      "dataQuality": "imported_unverified",
-      "needsReview": [
-        "address",
-        "coordinates",
-        "website",
-        "phone",
-        "openingHours"
-      ],
-      "lastVerified": ""
-    },
-    {
-      "id": "paskal-gyogy-es-strandfurdo",
-      "name": "Paskál Gyógy- és Strandfürdő",
-      "settlement": "Budapest",
-      "county": "Budapest",
-      "dataQuality": "imported_unverified",
-      "needsReview": [
-        "address",
-        "coordinates",
-        "website",
-        "phone",
-        "openingHours"
-      ],
-      "lastVerified": ""
-    },
-    {
-      "id": "rudas-gyogyfurdo-es-uszoda",
-      "name": "Rudas Gyógyfürdő és Uszoda",
-      "settlement": "Budapest",
-      "county": "Budapest",
-      "dataQuality": "imported_unverified",
-      "needsReview": [
-        "address",
-        "coordinates",
-        "website",
-        "phone",
-        "openingHours"
-      ],
-      "lastVerified": ""
-    },
-    {
-      "id": "szechenyi-gyogyfurdo",
-      "name": "Széchenyi Gyógyfürdő",
-      "settlement": "Budapest",
-      "county": "Budapest",
-      "dataQuality": "imported_unverified",
-      "needsReview": [
-        "address",
-        "coordinates",
-        "website",
-        "phone",
-        "openingHours"
-      ],
-      "lastVerified": ""
-    },
-    {
-      "id": "szt-lukacs-gyogyfurdo",
-      "name": "Szt. Lukács Gyógyfürdő",
-      "settlement": "Budapest",
-      "county": "Budapest",
       "dataQuality": "imported_unverified",
       "needsReview": [
         "address",
@@ -1263,6 +1158,17 @@
       "dataQuality": "verified_location",
       "needsReview": [
         "openingHours"
+      ],
+      "lastVerified": "2026-05-14"
+    },
+    {
+      "id": "gellert-gyogyfurdo",
+      "name": "Szent Gellért Gyógyfürdő és Uszoda",
+      "settlement": "Budapest",
+      "county": "Budapest",
+      "dataQuality": "verified_location",
+      "needsReview": [
+        "phone"
       ],
       "lastVerified": "2026-05-14"
     }

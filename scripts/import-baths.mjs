@@ -405,6 +405,101 @@ const MANUAL_OVERRIDES = new Map([
         ],
         lastVerified: "2026-05-14"
     }],
+    ["tisza-szallo-gyogyfurdoje", {
+        name: "Tisza Szálló és Gyógyfürdő",
+        address: "5000 Szolnok, Verseghy park 2.",
+        lat: 47.1718252,
+        lon: 20.1969529,
+        status: "temporarily_closed",
+        closedNote: "Jelenleg zárva tart.",
+        openingHours: "",
+        coordinatesVerified: true,
+        statusVerified: true,
+        sourceUrls: [
+            "https://szol24.hu/2026/03/27/ma-kezdodik-a-tisza-szallo-arverese/",
+            "https://www.openstreetmap.org/search?query=Tisza%20Sz%C3%A1ll%C3%B3%20Szolnok"
+        ],
+        lastVerified: "2026-05-14"
+    }],
+    ["cserkeszolo-gyogy-es-strandfurdo", {
+        name: "Cserkeszőlő Fürdő és Gyógyászati Központ",
+        address: "5465 Cserkeszőlő, Fürdő utca 25.",
+        lat: 46.8657347,
+        lon: 20.2033577,
+        phone: "+36 56 568 455",
+        website: "https://cserkeszolo.hu/furdo-es-gyogyaszati-kozpont",
+        openingHours: "Hétfő: 08:00 - 20:00; Kedd: 08:00 - 20:00; Szerda: 08:00 - 20:00; Csütörtök: 08:00 - 20:00; Péntek: 08:00 - 20:00; Szombat: 08:00 - 20:00; Vasárnap: 08:00 - 20:00",
+        addressVerified: true,
+        coordinatesVerified: true,
+        sourceUrls: [
+            "https://cserkeszolo.hu/furdo-es-gyogyaszati-kozpont",
+            "https://cserkeszolo.hu/furdo/strandfurdo",
+            "https://www.openstreetmap.org/search?query=Cserkesz%C5%91l%C5%91%20gy%C3%B3gyf%C3%BCrd%C5%91"
+        ],
+        lastVerified: "2026-05-14"
+    }],
+    ["kumania-gyogy-es-standfurdo", {
+        name: "Kumánia Gyógy- és Strandfürdő",
+        address: "5310 Kisújszállás, Rákóczi u. 8-12.",
+        lat: 47.2211267,
+        lon: 20.7554576,
+        phone: "+36 59 887 711",
+        website: "https://kumania.hu",
+        openingHours: "Hétfő: 08:00 - 18:00; Kedd: 08:00 - 18:00; Szerda: 08:00 - 18:00; Csütörtök: 08:00 - 18:00; Péntek: 08:00 - 20:00; Szombat: 08:00 - 20:00; Vasárnap: 08:00 - 18:00",
+        addressVerified: true,
+        coordinatesVerified: true,
+        sourceUrls: [
+            "https://kumania.hu/kapcsolat",
+            "https://www.openstreetmap.org/search?query=Kum%C3%A1nia%20Kis%C3%BAjsz%C3%A1ll%C3%A1s"
+        ],
+        lastVerified: "2026-05-14"
+    }],
+    ["akacliget-gyogy-es-strandfurdo", {
+        address: "5300 Karcag, Fürdő u. 3.",
+        lat: 47.3222992,
+        lon: 20.9094257,
+        phone: "+36 59 312 353",
+        website: "https://akacligetfurdo.hu",
+        openingHours: "Hétfő: 06:00 - 20:00; Kedd: 06:00 - 20:00; Szerda: 06:00 - 20:00; Csütörtök: 06:00 - 20:00; Péntek: 06:00 - 20:00; Szombat: 06:00 - 20:00; Vasárnap: 06:00 - 20:00",
+        addressVerified: true,
+        coordinatesVerified: true,
+        sourceUrls: [
+            "https://akacligetfurdo.hu",
+            "https://www.openstreetmap.org/search?query=Ak%C3%A1cliget%20Karcag"
+        ],
+        lastVerified: "2026-05-14"
+    }],
+    ["tiszafuredi-gyogyfurdo", {
+        name: "Tiszafüredi Thermal Strand- és Gyógyfürdő",
+        address: "5350 Tiszafüred, Poroszlói út 2.",
+        lat: 47.626383,
+        lon: 20.7526579,
+        website: "https://www.furdoszovetseg.hu/furdo/tiszafuredi-thermal-strand-es-gyogyfurdo/",
+        addressVerified: true,
+        coordinatesVerified: false,
+        sourceUrls: [
+            "https://www.furdoszovetseg.hu/furdo/tiszafuredi-thermal-strand-es-gyogyfurdo/",
+            "https://www.openstreetmap.org/search?query=5350%20Tiszaf%C3%BCred%20Poroszl%C3%B3i%20%C3%BAt%202"
+        ],
+        lastVerified: "2026-05-14"
+    }],
+    ["berekfurdoi-gyogyfurdo", {
+        name: "Berekfürdői Gyógy- és Strandfürdő",
+        address: "5309 Berekfürdő, Berek tér 11.",
+        lat: 47.3867154,
+        lon: 20.8407985,
+        phone: "+36 59 319 302",
+        website: "https://furdo.berekfurdo.hu",
+        openingHours: "Hétfő: 08:00 - 20:00; Kedd: 08:00 - 20:00; Szerda: 08:00 - 20:00; Csütörtök: 08:00 - 20:00; Péntek: 08:00 - 20:00; Szombat: 08:00 - 20:00; Vasárnap: 08:00 - 20:00",
+        addressVerified: true,
+        coordinatesVerified: true,
+        sourceUrls: [
+            "https://furdo.berekfurdo.hu/kapcsolat/",
+            "https://furdo.berekfurdo.hu/nyitvatartas/",
+            "https://www.openstreetmap.org/search?query=Berekf%C3%BCrd%C5%91i%20Gy%C3%B3gy-%20%C3%A9s%20Strandf%C3%BCrd%C5%91%20Berek%20t%C3%A9r%2011"
+        ],
+        lastVerified: "2026-05-14"
+    }],
     ["hullam-uszoda-strand-es-gyogyfurdo", {
         name: "Hullámfürdő",
         address: "7623 Pécs, Szendrey Júlia u. 7.",

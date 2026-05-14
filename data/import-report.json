@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-05-14T09:52:44.738Z",
+  "generatedAt": "2026-05-14T10:11:47.048Z",
   "source": "data/furdok_kesz.csv",
   "header": [
     "Megye",
@@ -39,17 +39,17 @@
     "price": 22,
     "rating": 4,
     "medicalIndications": 2,
-    "openingHours": 79,
-    "website": 55,
-    "phone": 57
+    "openingHours": 75,
+    "website": 50,
+    "phone": 53
   },
   "quality": {
-    "verifiedLocation": 29,
-    "importedUnverified": 57,
-    "addressVerified": 33,
-    "coordinatesVerified": 29,
-    "statusVerified": 5,
-    "reviewQueue": 78
+    "verifiedLocation": 33,
+    "importedUnverified": 53,
+    "addressVerified": 38,
+    "coordinatesVerified": 34,
+    "statusVerified": 6,
+    "reviewQueue": 74
   },
   "duplicateCoordinates": {},
   "reviewQueue": [
@@ -459,96 +459,6 @@
       "lastVerified": ""
     },
     {
-      "id": "berekfurdoi-gyogyfurdo",
-      "name": "Berekfürdői Gyógyfürdő",
-      "settlement": "Berekfürdő",
-      "county": "Jász-Nagykun-Szolnok",
-      "dataQuality": "imported_unverified",
-      "needsReview": [
-        "address",
-        "coordinates",
-        "website",
-        "phone",
-        "openingHours"
-      ],
-      "lastVerified": ""
-    },
-    {
-      "id": "cserkeszolo-gyogy-es-strandfurdo",
-      "name": "Cserkeszőlő Gyógy- és Strandfürdő",
-      "settlement": "Cserkeszőlő",
-      "county": "Jász-Nagykun-Szolnok",
-      "dataQuality": "imported_unverified",
-      "needsReview": [
-        "address",
-        "coordinates",
-        "website",
-        "phone",
-        "openingHours"
-      ],
-      "lastVerified": ""
-    },
-    {
-      "id": "akacliget-gyogy-es-strandfurdo",
-      "name": "Akácliget Gyógy- és Strandfürdő",
-      "settlement": "Karcag",
-      "county": "Jász-Nagykun-Szolnok",
-      "dataQuality": "imported_unverified",
-      "needsReview": [
-        "address",
-        "coordinates",
-        "website",
-        "phone",
-        "openingHours"
-      ],
-      "lastVerified": ""
-    },
-    {
-      "id": "kumania-gyogy-es-standfurdo",
-      "name": "Kumánia Gyógy- és Standfürdő",
-      "settlement": "Kisújszállás",
-      "county": "Jász-Nagykun-Szolnok",
-      "dataQuality": "imported_unverified",
-      "needsReview": [
-        "address",
-        "coordinates",
-        "website",
-        "phone",
-        "openingHours"
-      ],
-      "lastVerified": ""
-    },
-    {
-      "id": "tisza-szallo-gyogyfurdoje",
-      "name": "Tisza Szálló Gyógyfürdője",
-      "settlement": "Szolnok",
-      "county": "Jász-Nagykun-Szolnok",
-      "dataQuality": "imported_unverified",
-      "needsReview": [
-        "address",
-        "coordinates",
-        "website",
-        "phone",
-        "openingHours"
-      ],
-      "lastVerified": ""
-    },
-    {
-      "id": "tiszafuredi-gyogyfurdo",
-      "name": "Tiszafüredi Gyógyfürdő",
-      "settlement": "Tiszafüred",
-      "county": "Jász-Nagykun-Szolnok",
-      "dataQuality": "imported_unverified",
-      "needsReview": [
-        "address",
-        "coordinates",
-        "website",
-        "phone",
-        "openingHours"
-      ],
-      "lastVerified": ""
-    },
-    {
       "id": "aquasziget",
       "name": "Aquasziget",
       "settlement": "Esztergom",
@@ -873,6 +783,32 @@
         "openingHours",
         "price",
         "rating"
+      ],
+      "lastVerified": "2026-05-14"
+    },
+    {
+      "id": "tisza-szallo-gyogyfurdoje",
+      "name": "Tisza Szálló és Gyógyfürdő",
+      "settlement": "Szolnok",
+      "county": "Jász-Nagykun-Szolnok",
+      "dataQuality": "imported_unverified",
+      "needsReview": [
+        "address",
+        "website",
+        "phone"
+      ],
+      "lastVerified": "2026-05-14"
+    },
+    {
+      "id": "tiszafuredi-gyogyfurdo",
+      "name": "Tiszafüredi Thermal Strand- és Gyógyfürdő",
+      "settlement": "Tiszafüred",
+      "county": "Jász-Nagykun-Szolnok",
+      "dataQuality": "imported_unverified",
+      "needsReview": [
+        "coordinates",
+        "phone",
+        "openingHours"
       ],
       "lastVerified": "2026-05-14"
     },

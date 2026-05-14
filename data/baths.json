@@ -1866,13 +1866,13 @@
   },
   {
     "id": "aquaticum-spa-debreceni-gyogyfurdo",
-    "name": "Aquaticum Spa / Debreceni Gyógyfürdő",
+    "name": "Aquaticum Debrecen Termálfürdő",
     "settlement": "Debrecen",
     "county": "Hajdú-Bihar",
     "sourceCounty": "Hajdú-Bihar",
-    "address": "4032 Debrecen, Nagyerdei Park 1.",
-    "lat": 47.56,
-    "lon": 21.62,
+    "address": "4032 Debrecen, Nagyerdei park 1.",
+    "lat": 47.5522379,
+    "lon": 21.6297831,
     "price": null,
     "priceLabel": "Változó",
     "priceMin": null,
@@ -1889,39 +1889,43 @@
       "nőgyógyászati"
     ],
     "description": "Na(Cl, HCO3), bánki kút: NaHCO3 gyógyvíz, fő javallat: Mozgásszervi, nőgyógyászati.",
-    "website": "",
+    "website": "https://www.aquaticum.hu",
     "phone": "",
-    "sourceUrls": [],
-    "lastVerified": "",
-    "addressVerified": false,
-    "coordinatesVerified": false,
+    "sourceUrls": [
+      "https://www.aquaticum.hu/hu/termalfurdo",
+      "https://www.openstreetmap.org/search?query=Aquaticum%20Debrecen%20Nagyerdei%20park%201"
+    ],
+    "lastVerified": "2026-05-14",
+    "addressVerified": true,
+    "coordinatesVerified": true,
     "statusVerified": false,
-    "dataQuality": "imported_unverified",
-    "verifiedFields": [],
-    "needsReview": [
+    "dataQuality": "verified_location",
+    "verifiedFields": [
       "address",
       "coordinates",
-      "website",
+      "website"
+    ],
+    "needsReview": [
       "phone",
       "openingHours"
     ]
   },
   {
     "id": "hungarospa-gyogyfurdo",
-    "name": "Hungarospa Gyógyfürdő",
+    "name": "Hungarospa Hajdúszoboszló Gyógyfürdő",
     "settlement": "Hajdúszoboszló",
     "county": "Hajdú-Bihar",
     "sourceCounty": "Hajdú-Bihar",
-    "address": "4200 Hajdúszoboszló, Szent István park",
-    "lat": 47.4533,
-    "lon": 21.3983,
+    "address": "4200 Hajdúszoboszló, Szent István park 1-3.",
+    "lat": 47.4537994,
+    "lon": 21.3967645,
     "price": null,
     "priceLabel": "Változó",
     "priceMin": null,
     "priceMax": null,
     "rating": 4.6,
     "ratingLabel": "4.6",
-    "openingHours": "",
+    "openingHours": "Hétfő: 07:00 - 19:00; Kedd: 07:00 - 19:00; Szerda: 07:00 - 19:00; Csütörtök: 07:00 - 19:00; Péntek: 07:00 - 19:00; Szombat: 07:00 - 19:00; Vasárnap: 07:00 - 19:00",
     "status": "unknown",
     "closedNote": "",
     "waterComposition": "Na(Cl, HCO3) vagy NaHCO3, jódos, kénes",
@@ -1932,32 +1936,36 @@
       "dermatológiai"
     ],
     "description": "Na(Cl, HCO3) vagy NaHCO3, jódos, kénes gyógyvíz, fő javallat: Keringési, nőgyógy., dermatológiai.",
-    "website": "",
-    "phone": "",
-    "sourceUrls": [],
-    "lastVerified": "",
-    "addressVerified": false,
-    "coordinatesVerified": false,
+    "website": "https://www.hungarospa.hu/gyogyfurdo",
+    "phone": "+36 52 558 558",
+    "sourceUrls": [
+      "https://www.hungarospa.hu/kapcsolat",
+      "https://www.hungarospa.hu/gyogyfurdo",
+      "https://www.openstreetmap.org/search?query=Hungarospa%20Hajd%C3%BAszoboszl%C3%B3"
+    ],
+    "lastVerified": "2026-05-14",
+    "addressVerified": true,
+    "coordinatesVerified": true,
     "statusVerified": false,
-    "dataQuality": "imported_unverified",
-    "verifiedFields": [],
-    "needsReview": [
+    "dataQuality": "verified_location",
+    "verifiedFields": [
       "address",
       "coordinates",
       "website",
       "phone",
       "openingHours"
-    ]
+    ],
+    "needsReview": []
   },
   {
     "id": "hotel-beke-gyogyszallo",
-    "name": "Hotel Béke Gyógyszálló",
+    "name": "Hunguest Hotel Béke Gyógyászat",
     "settlement": "Hajdúszoboszló",
     "county": "Hajdú-Bihar",
     "sourceCounty": "Hajdú-Bihar",
-    "address": "4200 Hajdúszoboszló, Hajós Alfréd u. 1-3.",
-    "lat": 47.45,
-    "lon": 21.4,
+    "address": "4200 Hajdúszoboszló, Mátyás király sétány 10.",
+    "lat": 47.4528751,
+    "lon": 21.4040928,
     "price": 4500,
     "priceLabel": "4500 Ft",
     "priceMin": 4500,
@@ -1973,39 +1981,43 @@
       "Klinikai reumatológia"
     ],
     "description": "Na(Cl, HCO3) gyógyvíz, fő javallat: Klinikai reumatológia.",
-    "website": "",
-    "phone": "",
-    "sourceUrls": [],
-    "lastVerified": "",
-    "addressVerified": false,
-    "coordinatesVerified": false,
+    "website": "https://www.hunguesthotels.hu/hu/hotel/hajduszoboszlo/hunguest_hotel_beke/",
+    "phone": "+36 52 273 274",
+    "sourceUrls": [
+      "https://www.hunguesthotels.hu/hu/hotel/hajduszoboszlo/hunguest_hotel_beke/",
+      "https://www.openstreetmap.org/search?query=Hotel%20B%C3%A9ke%20Hajd%C3%BAszoboszl%C3%B3%20M%C3%A1ty%C3%A1s%20kir%C3%A1ly%20s%C3%A9t%C3%A1ny%2010"
+    ],
+    "lastVerified": "2026-05-14",
+    "addressVerified": true,
+    "coordinatesVerified": true,
     "statusVerified": false,
-    "dataQuality": "imported_unverified",
-    "verifiedFields": [],
-    "needsReview": [
+    "dataQuality": "verified_location",
+    "verifiedFields": [
       "address",
       "coordinates",
       "website",
-      "phone",
+      "phone"
+    ],
+    "needsReview": [
       "openingHours"
     ]
   },
   {
     "id": "puspokladanyi-gyogyfurdo",
-    "name": "Püspökladányi Gyógyfürdő",
+    "name": "Sárrét Kincse Püspökladányi Gyógy- és Strandfürdő",
     "settlement": "Püspökladány",
     "county": "Hajdú-Bihar",
     "sourceCounty": "Hajdú-Bihar",
-    "address": "4150 Püspökladány, Rákóczi u. 1.",
-    "lat": 47.3235,
-    "lon": 21.1205,
+    "address": "4150 Püspökladány, Petőfi u. 62.",
+    "lat": 47.3203569,
+    "lon": 21.1016424,
     "price": 3800,
     "priceLabel": "3800 Ft",
     "priceMin": 3800,
     "priceMax": 3800,
     "rating": 4.3,
     "ratingLabel": "4.3",
-    "openingHours": "",
+    "openingHours": "Hétfő: 08:00 - 18:00; Kedd: 08:00 - 18:00; Szerda: 08:00 - 18:00; Csütörtök: 08:00 - 18:00; Péntek: 08:00 - 19:00; Szombat: 10:00 - 19:00; Vasárnap: 10:00 - 19:00",
     "status": "unknown",
     "closedNote": "",
     "waterComposition": "Alkalikus-hidrogénkarbonátos, kloridos, jódos, brómos",
@@ -2014,32 +2026,36 @@
       "Mozgásszervi degenerációk"
     ],
     "description": "Alkalikus-hidrogénkarbonátos, kloridos, jódos, brómos gyógyvíz, fő javallat: Mozgásszervi degenerációk.",
-    "website": "",
-    "phone": "",
-    "sourceUrls": [],
-    "lastVerified": "",
-    "addressVerified": false,
-    "coordinatesVerified": false,
+    "website": "https://sarretkincse.hu",
+    "phone": "+36 54 450 946",
+    "sourceUrls": [
+      "https://www.sarretkincse.hu/kapcsolat",
+      "https://www.sarretkincse.hu/nyitvatartas",
+      "https://www.openstreetmap.org/search?query=P%C3%BCsp%C3%B6klad%C3%A1nyi%20Gy%C3%B3gyf%C3%BCrd%C5%91"
+    ],
+    "lastVerified": "2026-05-14",
+    "addressVerified": true,
+    "coordinatesVerified": true,
     "statusVerified": false,
-    "dataQuality": "imported_unverified",
-    "verifiedFields": [],
-    "needsReview": [
+    "dataQuality": "verified_location",
+    "verifiedFields": [
       "address",
       "coordinates",
       "website",
       "phone",
       "openingHours"
-    ]
+    ],
+    "needsReview": []
   },
   {
     "id": "kamilla-gyogy-termal-es-strandfurdo",
-    "name": "Kamilla Gyógy-, Termál- és Strandfürdő",
+    "name": "Kamilla Gyógyfürdő Balmazújváros",
     "settlement": "Balmazújváros",
     "county": "Hajdú-Bihar",
     "sourceCounty": "Hajdú-Bihar",
-    "address": "4060 Balmazújváros, Sport tér 2.",
-    "lat": 47.6186,
-    "lon": 21.355,
+    "address": "4060 Balmazújváros, Kastélykert u. 1-3.",
+    "lat": 47.6127489,
+    "lon": 21.3460109,
     "price": 3800,
     "priceLabel": "3800 Ft",
     "priceMin": 3800,
@@ -2055,20 +2071,24 @@
       "Mozgásszervi panaszok"
     ],
     "description": "Na(Cl, HCO3) gyógyvíz, fő javallat: Mozgásszervi panaszok.",
-    "website": "",
-    "phone": "",
-    "sourceUrls": [],
-    "lastVerified": "",
-    "addressVerified": false,
-    "coordinatesVerified": false,
+    "website": "https://kamillafurdo.hu",
+    "phone": "+36 52 821 400",
+    "sourceUrls": [
+      "https://kamillafurdo.hu",
+      "https://www.openstreetmap.org/search?query=Kamilla%20Gy%C3%B3gyf%C3%BCrd%C5%91%20Balmaz%C3%BAjv%C3%A1ros%20Kast%C3%A9lykert%20utca%201-3"
+    ],
+    "lastVerified": "2026-05-14",
+    "addressVerified": true,
+    "coordinatesVerified": true,
     "statusVerified": false,
-    "dataQuality": "imported_unverified",
-    "verifiedFields": [],
-    "needsReview": [
+    "dataQuality": "verified_location",
+    "verifiedFields": [
       "address",
       "coordinates",
       "website",
-      "phone",
+      "phone"
+    ],
+    "needsReview": [
       "openingHours"
     ]
   },
@@ -2078,9 +2098,9 @@
     "settlement": "Hajdúnánás",
     "county": "Hajdú-Bihar",
     "sourceCounty": "Hajdú-Bihar",
-    "address": "4080 Hajdúnánás, Fürdő utca 7.",
-    "lat": 47.864,
-    "lon": 21.422,
+    "address": "4080 Hajdúnánás, Fürdő u. 7.",
+    "lat": 47.8331385,
+    "lon": 21.415538,
     "price": 3800,
     "priceLabel": "3800 Ft",
     "priceMin": 3800,
@@ -2097,39 +2117,43 @@
       "reumatológiai"
     ],
     "description": "Nátrium-kloridos [NaCl] gyógyvíz, fő javallat: Mozgásszervi, reumatológiai.",
-    "website": "",
-    "phone": "",
-    "sourceUrls": [],
-    "lastVerified": "",
-    "addressVerified": false,
-    "coordinatesVerified": false,
+    "website": "https://www.nanasfurdo.hu",
+    "phone": "+36 30 503 0244",
+    "sourceUrls": [
+      "https://www.nanasfurdo.hu",
+      "https://www.openstreetmap.org/search?query=Hajd%C3%BAn%C3%A1n%C3%A1s%20Gy%C3%B3gyf%C3%BCrd%C5%91"
+    ],
+    "lastVerified": "2026-05-14",
+    "addressVerified": true,
+    "coordinatesVerified": true,
     "statusVerified": false,
-    "dataQuality": "imported_unverified",
-    "verifiedFields": [],
-    "needsReview": [
+    "dataQuality": "verified_location",
+    "verifiedFields": [
       "address",
       "coordinates",
       "website",
-      "phone",
+      "phone"
+    ],
+    "needsReview": [
       "openingHours"
     ]
   },
   {
     "id": "varosi-gyogyfurdo",
-    "name": "Városi Gyógyfürdő",
+    "name": "Kabai Városi Gyógyfürdő",
     "settlement": "Kaba",
     "county": "Hajdú-Bihar",
     "sourceCounty": "Hajdú-Bihar",
-    "address": "4183 Kaba, Rákóczi Ferenc u. 1.",
-    "lat": 47.348,
-    "lon": 21.26,
+    "address": "4183 Kaba, Rákóczi u. 65.",
+    "lat": 47.35498,
+    "lon": 21.275524,
     "price": 1000,
     "priceLabel": "1 000 Ft",
     "priceMin": 1000,
     "priceMax": 1000,
     "rating": 4.3,
     "ratingLabel": "4.3",
-    "openingHours": "",
+    "openingHours": "Hétfő: zárva; Kedd: 12:00 - 19:00; Szerda: 12:00 - 19:00; Csütörtök: 12:00 - 19:00; Péntek: 12:00 - 19:00; Szombat: 12:00 - 19:00; Vasárnap: 12:00 - 19:00",
     "status": "unknown",
     "closedNote": "",
     "waterComposition": "Na(Cl, HCO3) vagy NaCl",
@@ -2138,32 +2162,36 @@
       "Mozgásszervi betegségek"
     ],
     "description": "Na(Cl, HCO3) vagy NaCl gyógyvíz, fő javallat: Mozgásszervi betegségek.",
-    "website": "",
-    "phone": "",
-    "sourceUrls": [],
-    "lastVerified": "",
-    "addressVerified": false,
-    "coordinatesVerified": false,
+    "website": "https://kaba.hu/gyogyfurdo/",
+    "phone": "+36 54 460 546",
+    "sourceUrls": [
+      "https://kaba.hu/gyogyfurdo/",
+      "https://kirandulastervezo.hu/latnivalo/kaba/varosi-gyogyfurdo",
+      "https://kaba.cylex.hu/ceg-info/kabai-v%C3%A1rosi-strand-%C3%A9s-gy%C3%B3gyf%C3%BCrd%C5%91-1113085.html"
+    ],
+    "lastVerified": "2026-05-14",
+    "addressVerified": true,
+    "coordinatesVerified": true,
     "statusVerified": false,
-    "dataQuality": "imported_unverified",
-    "verifiedFields": [],
-    "needsReview": [
+    "dataQuality": "verified_location",
+    "verifiedFields": [
       "address",
       "coordinates",
       "website",
       "phone",
       "openingHours"
-    ]
+    ],
+    "needsReview": []
   },
   {
     "id": "nadudvari-gyogyfurdo",
-    "name": "Nádudvari Gyógyfürdő",
+    "name": "Nádudvari Termál- és Gyógyfürdő",
     "settlement": "Nádudvar",
     "county": "Hajdú-Bihar",
     "sourceCounty": "Hajdú-Bihar",
-    "address": "4181 Nádudvar, Fő út 133.",
-    "lat": 47.389,
-    "lon": 21.2,
+    "address": "4181 Nádudvar, Ady Endre u. 2-4.",
+    "lat": 47.429967,
+    "lon": 21.160473,
     "price": 3200,
     "priceLabel": "3200 Ft",
     "priceMin": 3200,
@@ -2179,20 +2207,25 @@
       "Mozgásszervi rehabilitáció"
     ],
     "description": "Nátrium-kloridos, hidrogén-karbonátos, jódos, brómos gyógyvíz, fő javallat: Mozgásszervi rehabilitáció.",
-    "website": "",
-    "phone": "",
-    "sourceUrls": [],
-    "lastVerified": "",
-    "addressVerified": false,
-    "coordinatesVerified": false,
+    "website": "https://tvgnadudvar.hu/letesitmenyek/gyogyfurdo/",
+    "phone": "+36 54 527 095",
+    "sourceUrls": [
+      "https://tvgnadudvar.hu/letesitmenyek/gyogyfurdo/",
+      "https://kirandulastervezo.hu/latnivalo/nadudvar/nadudvari-termal-es-strandfurdo",
+      "https://www.eletetazeveknek.hu/partnereink/sport-szabadido/nadudvari-termal-es-gyogyfurdo"
+    ],
+    "lastVerified": "2026-05-14",
+    "addressVerified": true,
+    "coordinatesVerified": true,
     "statusVerified": false,
-    "dataQuality": "imported_unverified",
-    "verifiedFields": [],
-    "needsReview": [
+    "dataQuality": "verified_location",
+    "verifiedFields": [
       "address",
       "coordinates",
       "website",
-      "phone",
+      "phone"
+    ],
+    "needsReview": [
       "openingHours"
     ]
   },
@@ -2202,16 +2235,16 @@
     "settlement": "Hajdúböszörmény",
     "county": "Hajdú-Bihar",
     "sourceCounty": "Hajdú-Bihar",
-    "address": "4220 Hajdúböszörmény, Radnóti Miklós u. 1.",
-    "lat": 47.662,
-    "lon": 21.16,
+    "address": "4220 Hajdúböszörmény, Uzsok tér 1.",
+    "lat": 47.6823243,
+    "lon": 21.500858,
     "price": 3800,
     "priceLabel": "3800 Ft",
     "priceMin": 3800,
     "priceMax": 3800,
     "rating": 4.4,
     "ratingLabel": "4.4",
-    "openingHours": "",
+    "openingHours": "Hétfő: 09:00 - 20:00; Kedd: 09:00 - 20:00; Szerda: 09:00 - 20:00; Csütörtök: 09:00 - 20:00; Péntek: 09:00 - 20:00; Szombat: 09:00 - 20:00; Vasárnap: 09:00 - 20:00",
     "status": "unknown",
     "closedNote": "",
     "waterComposition": "Na(Cl, HCO3)",
@@ -2220,22 +2253,26 @@
       "Mozgásszervi betegségek"
     ],
     "description": "Na(Cl, HCO3) gyógyvíz, fő javallat: Mozgásszervi betegségek.",
-    "website": "",
-    "phone": "",
-    "sourceUrls": [],
-    "lastVerified": "",
-    "addressVerified": false,
-    "coordinatesVerified": false,
+    "website": "https://bocskaitermal.hu",
+    "phone": "+36 52 219 555",
+    "sourceUrls": [
+      "https://bocskaitermal.hu/furdo/kapcsolat",
+      "https://bocskaitermal.hu/termalfurdo/gyogyfurdo-nyitva/",
+      "https://www.openstreetmap.org/search?query=Bocskai%20Strand%20Hajd%C3%BAb%C3%B6sz%C3%B6rm%C3%A9ny"
+    ],
+    "lastVerified": "2026-05-14",
+    "addressVerified": true,
+    "coordinatesVerified": true,
     "statusVerified": false,
-    "dataQuality": "imported_unverified",
-    "verifiedFields": [],
-    "needsReview": [
+    "dataQuality": "verified_location",
+    "verifiedFields": [
       "address",
       "coordinates",
       "website",
       "phone",
       "openingHours"
-    ]
+    ],
+    "needsReview": []
   },
   {
     "id": "demjeni-thermal-spa",

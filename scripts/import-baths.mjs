@@ -500,6 +500,149 @@ const MANUAL_OVERRIDES = new Map([
         ],
         lastVerified: "2026-05-14"
     }],
+    ["aquaticum-spa-debreceni-gyogyfurdo", {
+        name: "Aquaticum Debrecen Termálfürdő",
+        address: "4032 Debrecen, Nagyerdei park 1.",
+        lat: 47.5522379,
+        lon: 21.6297831,
+        website: "https://www.aquaticum.hu",
+        addressVerified: true,
+        coordinatesVerified: true,
+        sourceUrls: [
+            "https://www.aquaticum.hu/hu/termalfurdo",
+            "https://www.openstreetmap.org/search?query=Aquaticum%20Debrecen%20Nagyerdei%20park%201"
+        ],
+        lastVerified: "2026-05-14"
+    }],
+    ["hungarospa-gyogyfurdo", {
+        name: "Hungarospa Hajdúszoboszló Gyógyfürdő",
+        address: "4200 Hajdúszoboszló, Szent István park 1-3.",
+        lat: 47.4537994,
+        lon: 21.3967645,
+        phone: "+36 52 558 558",
+        website: "https://www.hungarospa.hu/gyogyfurdo",
+        openingHours: "Hétfő: 07:00 - 19:00; Kedd: 07:00 - 19:00; Szerda: 07:00 - 19:00; Csütörtök: 07:00 - 19:00; Péntek: 07:00 - 19:00; Szombat: 07:00 - 19:00; Vasárnap: 07:00 - 19:00",
+        addressVerified: true,
+        coordinatesVerified: true,
+        sourceUrls: [
+            "https://www.hungarospa.hu/kapcsolat",
+            "https://www.hungarospa.hu/gyogyfurdo",
+            "https://www.openstreetmap.org/search?query=Hungarospa%20Hajd%C3%BAszoboszl%C3%B3"
+        ],
+        lastVerified: "2026-05-14"
+    }],
+    ["hotel-beke-gyogyszallo", {
+        name: "Hunguest Hotel Béke Gyógyászat",
+        address: "4200 Hajdúszoboszló, Mátyás király sétány 10.",
+        lat: 47.4528751,
+        lon: 21.4040928,
+        phone: "+36 52 273 274",
+        website: "https://www.hunguesthotels.hu/hu/hotel/hajduszoboszlo/hunguest_hotel_beke/",
+        addressVerified: true,
+        coordinatesVerified: true,
+        sourceUrls: [
+            "https://www.hunguesthotels.hu/hu/hotel/hajduszoboszlo/hunguest_hotel_beke/",
+            "https://www.openstreetmap.org/search?query=Hotel%20B%C3%A9ke%20Hajd%C3%BAszoboszl%C3%B3%20M%C3%A1ty%C3%A1s%20kir%C3%A1ly%20s%C3%A9t%C3%A1ny%2010"
+        ],
+        lastVerified: "2026-05-14"
+    }],
+    ["puspokladanyi-gyogyfurdo", {
+        name: "Sárrét Kincse Püspökladányi Gyógy- és Strandfürdő",
+        address: "4150 Püspökladány, Petőfi u. 62.",
+        lat: 47.3203569,
+        lon: 21.1016424,
+        phone: "+36 54 450 946",
+        website: "https://sarretkincse.hu",
+        openingHours: "Hétfő: 08:00 - 18:00; Kedd: 08:00 - 18:00; Szerda: 08:00 - 18:00; Csütörtök: 08:00 - 18:00; Péntek: 08:00 - 19:00; Szombat: 10:00 - 19:00; Vasárnap: 10:00 - 19:00",
+        addressVerified: true,
+        coordinatesVerified: true,
+        sourceUrls: [
+            "https://www.sarretkincse.hu/kapcsolat",
+            "https://www.sarretkincse.hu/nyitvatartas",
+            "https://www.openstreetmap.org/search?query=P%C3%BCsp%C3%B6klad%C3%A1nyi%20Gy%C3%B3gyf%C3%BCrd%C5%91"
+        ],
+        lastVerified: "2026-05-14"
+    }],
+    ["kamilla-gyogy-termal-es-strandfurdo", {
+        name: "Kamilla Gyógyfürdő Balmazújváros",
+        address: "4060 Balmazújváros, Kastélykert u. 1-3.",
+        lat: 47.6127489,
+        lon: 21.3460109,
+        phone: "+36 52 821 400",
+        website: "https://kamillafurdo.hu",
+        addressVerified: true,
+        coordinatesVerified: true,
+        sourceUrls: [
+            "https://kamillafurdo.hu",
+            "https://www.openstreetmap.org/search?query=Kamilla%20Gy%C3%B3gyf%C3%BCrd%C5%91%20Balmaz%C3%BAjv%C3%A1ros%20Kast%C3%A9lykert%20utca%201-3"
+        ],
+        lastVerified: "2026-05-14"
+    }],
+    ["hajdunanasi-gyogyfurdo", {
+        name: "Hajdúnánási Gyógyfürdő",
+        address: "4080 Hajdúnánás, Fürdő u. 7.",
+        lat: 47.8331385,
+        lon: 21.415538,
+        phone: "+36 30 503 0244",
+        website: "https://www.nanasfurdo.hu",
+        addressVerified: true,
+        coordinatesVerified: true,
+        sourceUrls: [
+            "https://www.nanasfurdo.hu",
+            "https://www.openstreetmap.org/search?query=Hajd%C3%BAn%C3%A1n%C3%A1s%20Gy%C3%B3gyf%C3%BCrd%C5%91"
+        ],
+        lastVerified: "2026-05-14"
+    }],
+    ["varosi-gyogyfurdo", {
+        name: "Kabai Városi Gyógyfürdő",
+        address: "4183 Kaba, Rákóczi u. 65.",
+        lat: 47.35498,
+        lon: 21.275524,
+        phone: "+36 54 460 546",
+        website: "https://kaba.hu/gyogyfurdo/",
+        openingHours: "Hétfő: zárva; Kedd: 12:00 - 19:00; Szerda: 12:00 - 19:00; Csütörtök: 12:00 - 19:00; Péntek: 12:00 - 19:00; Szombat: 12:00 - 19:00; Vasárnap: 12:00 - 19:00",
+        addressVerified: true,
+        coordinatesVerified: true,
+        sourceUrls: [
+            "https://kaba.hu/gyogyfurdo/",
+            "https://kirandulastervezo.hu/latnivalo/kaba/varosi-gyogyfurdo",
+            "https://kaba.cylex.hu/ceg-info/kabai-v%C3%A1rosi-strand-%C3%A9s-gy%C3%B3gyf%C3%BCrd%C5%91-1113085.html"
+        ],
+        lastVerified: "2026-05-14"
+    }],
+    ["nadudvari-gyogyfurdo", {
+        name: "Nádudvari Termál- és Gyógyfürdő",
+        address: "4181 Nádudvar, Ady Endre u. 2-4.",
+        lat: 47.429967,
+        lon: 21.160473,
+        phone: "+36 54 527 095",
+        website: "https://tvgnadudvar.hu/letesitmenyek/gyogyfurdo/",
+        addressVerified: true,
+        coordinatesVerified: true,
+        sourceUrls: [
+            "https://tvgnadudvar.hu/letesitmenyek/gyogyfurdo/",
+            "https://kirandulastervezo.hu/latnivalo/nadudvar/nadudvari-termal-es-strandfurdo",
+            "https://www.eletetazeveknek.hu/partnereink/sport-szabadido/nadudvari-termal-es-gyogyfurdo"
+        ],
+        lastVerified: "2026-05-14"
+    }],
+    ["bocskai-strand-es-gyogyfurdo", {
+        name: "Bocskai Strand- és Gyógyfürdő",
+        address: "4220 Hajdúböszörmény, Uzsok tér 1.",
+        lat: 47.6823243,
+        lon: 21.500858,
+        phone: "+36 52 219 555",
+        website: "https://bocskaitermal.hu",
+        openingHours: "Hétfő: 09:00 - 20:00; Kedd: 09:00 - 20:00; Szerda: 09:00 - 20:00; Csütörtök: 09:00 - 20:00; Péntek: 09:00 - 20:00; Szombat: 09:00 - 20:00; Vasárnap: 09:00 - 20:00",
+        addressVerified: true,
+        coordinatesVerified: true,
+        sourceUrls: [
+            "https://bocskaitermal.hu/furdo/kapcsolat",
+            "https://bocskaitermal.hu/termalfurdo/gyogyfurdo-nyitva/",
+            "https://www.openstreetmap.org/search?query=Bocskai%20Strand%20Hajd%C3%BAb%C3%B6sz%C3%B6rm%C3%A9ny"
+        ],
+        lastVerified: "2026-05-14"
+    }],
     ["hullam-uszoda-strand-es-gyogyfurdo", {
         name: "Hullámfürdő",
         address: "7623 Pécs, Szendrey Júlia u. 7.",

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-05-14T10:11:47.048Z",
+  "generatedAt": "2026-05-14T15:17:08.182Z",
   "source": "data/furdok_kesz.csv",
   "header": [
     "Megye",
@@ -39,17 +39,17 @@
     "price": 22,
     "rating": 4,
     "medicalIndications": 2,
-    "openingHours": 75,
-    "website": 50,
-    "phone": 53
+    "openingHours": 71,
+    "website": 41,
+    "phone": 45
   },
   "quality": {
-    "verifiedLocation": 33,
-    "importedUnverified": 53,
-    "addressVerified": 38,
-    "coordinatesVerified": 34,
+    "verifiedLocation": 42,
+    "importedUnverified": 44,
+    "addressVerified": 47,
+    "coordinatesVerified": 43,
     "statusVerified": 6,
-    "reviewQueue": 74
+    "reviewQueue": 70
   },
   "duplicateCoordinates": {},
   "reviewQueue": [
@@ -238,141 +238,6 @@
       "name": "Balfi Gyógyfürdőkórház",
       "settlement": "Sopron-Balf",
       "county": "Győr-Moson-Sopron",
-      "dataQuality": "imported_unverified",
-      "needsReview": [
-        "address",
-        "coordinates",
-        "website",
-        "phone",
-        "openingHours"
-      ],
-      "lastVerified": ""
-    },
-    {
-      "id": "kamilla-gyogy-termal-es-strandfurdo",
-      "name": "Kamilla Gyógy-, Termál- és Strandfürdő",
-      "settlement": "Balmazújváros",
-      "county": "Hajdú-Bihar",
-      "dataQuality": "imported_unverified",
-      "needsReview": [
-        "address",
-        "coordinates",
-        "website",
-        "phone",
-        "openingHours"
-      ],
-      "lastVerified": ""
-    },
-    {
-      "id": "aquaticum-spa-debreceni-gyogyfurdo",
-      "name": "Aquaticum Spa / Debreceni Gyógyfürdő",
-      "settlement": "Debrecen",
-      "county": "Hajdú-Bihar",
-      "dataQuality": "imported_unverified",
-      "needsReview": [
-        "address",
-        "coordinates",
-        "website",
-        "phone",
-        "openingHours"
-      ],
-      "lastVerified": ""
-    },
-    {
-      "id": "bocskai-strand-es-gyogyfurdo",
-      "name": "Bocskai Strand- és Gyógyfürdő",
-      "settlement": "Hajdúböszörmény",
-      "county": "Hajdú-Bihar",
-      "dataQuality": "imported_unverified",
-      "needsReview": [
-        "address",
-        "coordinates",
-        "website",
-        "phone",
-        "openingHours"
-      ],
-      "lastVerified": ""
-    },
-    {
-      "id": "hajdunanasi-gyogyfurdo",
-      "name": "Hajdúnánási Gyógyfürdő",
-      "settlement": "Hajdúnánás",
-      "county": "Hajdú-Bihar",
-      "dataQuality": "imported_unverified",
-      "needsReview": [
-        "address",
-        "coordinates",
-        "website",
-        "phone",
-        "openingHours"
-      ],
-      "lastVerified": ""
-    },
-    {
-      "id": "hotel-beke-gyogyszallo",
-      "name": "Hotel Béke Gyógyszálló",
-      "settlement": "Hajdúszoboszló",
-      "county": "Hajdú-Bihar",
-      "dataQuality": "imported_unverified",
-      "needsReview": [
-        "address",
-        "coordinates",
-        "website",
-        "phone",
-        "openingHours"
-      ],
-      "lastVerified": ""
-    },
-    {
-      "id": "hungarospa-gyogyfurdo",
-      "name": "Hungarospa Gyógyfürdő",
-      "settlement": "Hajdúszoboszló",
-      "county": "Hajdú-Bihar",
-      "dataQuality": "imported_unverified",
-      "needsReview": [
-        "address",
-        "coordinates",
-        "website",
-        "phone",
-        "openingHours"
-      ],
-      "lastVerified": ""
-    },
-    {
-      "id": "varosi-gyogyfurdo",
-      "name": "Városi Gyógyfürdő",
-      "settlement": "Kaba",
-      "county": "Hajdú-Bihar",
-      "dataQuality": "imported_unverified",
-      "needsReview": [
-        "address",
-        "coordinates",
-        "website",
-        "phone",
-        "openingHours"
-      ],
-      "lastVerified": ""
-    },
-    {
-      "id": "nadudvari-gyogyfurdo",
-      "name": "Nádudvari Gyógyfürdő",
-      "settlement": "Nádudvar",
-      "county": "Hajdú-Bihar",
-      "dataQuality": "imported_unverified",
-      "needsReview": [
-        "address",
-        "coordinates",
-        "website",
-        "phone",
-        "openingHours"
-      ],
-      "lastVerified": ""
-    },
-    {
-      "id": "puspokladanyi-gyogyfurdo",
-      "name": "Püspökladányi Gyógyfürdő",
-      "settlement": "Püspökladány",
-      "county": "Hajdú-Bihar",
       "dataQuality": "imported_unverified",
       "needsReview": [
         "address",
@@ -877,6 +742,18 @@
       "lastVerified": "2026-05-14"
     },
     {
+      "id": "aquaticum-spa-debreceni-gyogyfurdo",
+      "name": "Aquaticum Debrecen Termálfürdő",
+      "settlement": "Debrecen",
+      "county": "Hajdú-Bihar",
+      "dataQuality": "verified_location",
+      "needsReview": [
+        "phone",
+        "openingHours"
+      ],
+      "lastVerified": "2026-05-14"
+    },
+    {
       "id": "allami-gyogyfurdo-korhaz",
       "name": "Parádfürdői Állami Kórház",
       "settlement": "Parádfürdő",
@@ -1072,6 +949,50 @@
       "dataQuality": "verified_location",
       "needsReview": [
         "phone"
+      ],
+      "lastVerified": "2026-05-14"
+    },
+    {
+      "id": "kamilla-gyogy-termal-es-strandfurdo",
+      "name": "Kamilla Gyógyfürdő Balmazújváros",
+      "settlement": "Balmazújváros",
+      "county": "Hajdú-Bihar",
+      "dataQuality": "verified_location",
+      "needsReview": [
+        "openingHours"
+      ],
+      "lastVerified": "2026-05-14"
+    },
+    {
+      "id": "hajdunanasi-gyogyfurdo",
+      "name": "Hajdúnánási Gyógyfürdő",
+      "settlement": "Hajdúnánás",
+      "county": "Hajdú-Bihar",
+      "dataQuality": "verified_location",
+      "needsReview": [
+        "openingHours"
+      ],
+      "lastVerified": "2026-05-14"
+    },
+    {
+      "id": "hotel-beke-gyogyszallo",
+      "name": "Hunguest Hotel Béke Gyógyászat",
+      "settlement": "Hajdúszoboszló",
+      "county": "Hajdú-Bihar",
+      "dataQuality": "verified_location",
+      "needsReview": [
+        "openingHours"
+      ],
+      "lastVerified": "2026-05-14"
+    },
+    {
+      "id": "nadudvari-gyogyfurdo",
+      "name": "Nádudvari Termál- és Gyógyfürdő",
+      "settlement": "Nádudvar",
+      "county": "Hajdú-Bihar",
+      "dataQuality": "verified_location",
+      "needsReview": [
+        "openingHours"
       ],
       "lastVerified": "2026-05-14"
     }

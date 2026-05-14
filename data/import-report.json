@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-05-14T08:03:57.440Z",
+  "generatedAt": "2026-05-14T08:47:06.422Z",
   "source": "data/furdok_kesz.csv",
   "header": [
     "Megye",
@@ -40,68 +40,19 @@
     "rating": 4,
     "medicalIndications": 2,
     "openingHours": 86,
-    "website": 77,
-    "phone": 77
+    "website": 75,
+    "phone": 75
   },
   "quality": {
-    "verifiedLocation": 8,
-    "importedUnverified": 78,
-    "addressVerified": 10,
-    "coordinatesVerified": 8,
+    "verifiedLocation": 10,
+    "importedUnverified": 76,
+    "addressVerified": 13,
+    "coordinatesVerified": 10,
     "statusVerified": 2,
     "reviewQueue": 86
   },
   "duplicateCoordinates": {},
   "reviewQueue": [
-    {
-      "id": "barathegyi-gyogyhaz-gyogyfurdo",
-      "name": "Baráthegyi Gyógyház Gyógyfürdő",
-      "settlement": "Pécsvárad",
-      "county": "Baranya",
-      "dataQuality": "imported_unverified",
-      "needsReview": [
-        "address",
-        "coordinates",
-        "website",
-        "phone",
-        "openingHours",
-        "price",
-        "rating"
-      ],
-      "lastVerified": ""
-    },
-    {
-      "id": "racz-gyogyfurdo",
-      "name": "Rácz Gyógyfürdő",
-      "settlement": "Budapest",
-      "county": "Budapest",
-      "dataQuality": "imported_unverified",
-      "needsReview": [
-        "address",
-        "coordinates",
-        "website",
-        "phone",
-        "openingHours",
-        "price"
-      ],
-      "lastVerified": ""
-    },
-    {
-      "id": "allami-gyogyfurdo-korhaz",
-      "name": "Állami Gyógyfürdő Kórház",
-      "settlement": "Parádfürdő",
-      "county": "Heves",
-      "dataQuality": "imported_unverified",
-      "needsReview": [
-        "address",
-        "coordinates",
-        "website",
-        "phone",
-        "openingHours",
-        "price"
-      ],
-      "lastVerified": ""
-    },
     {
       "id": "szigetvari-gyogyfurdo",
       "name": "Szigetvári Gyógyfürdő",
@@ -1212,14 +1163,27 @@
       "lastVerified": "2026-05-14"
     },
     {
+      "id": "barathegyi-gyogyhaz-gyogyfurdo",
+      "name": "Baráthegyi Gyógyház Gyógyfürdő",
+      "settlement": "Pécsvárad",
+      "county": "Baranya",
+      "dataQuality": "imported_unverified",
+      "needsReview": [
+        "coordinates",
+        "openingHours",
+        "price",
+        "rating"
+      ],
+      "lastVerified": "2026-05-14"
+    },
+    {
       "id": "kalocsa-csajda-uszoda-es-gyogyfurdo",
       "name": "Kalocsa Csajda-Uszoda és Gyógyfürdő",
       "settlement": "Kalocsa",
       "county": "Bács-Kiskun",
       "dataQuality": "imported_unverified",
       "needsReview": [
-        "coordinates",
-        "openingHours"
+        "coordinates"
       ],
       "lastVerified": "2026-05-14"
     },
@@ -1248,6 +1212,31 @@
         "openingHours",
         "price",
         "rating"
+      ],
+      "lastVerified": "2026-05-14"
+    },
+    {
+      "id": "racz-gyogyfurdo",
+      "name": "Rác fürdő",
+      "settlement": "Budapest",
+      "county": "Budapest",
+      "dataQuality": "verified_location",
+      "needsReview": [
+        "website",
+        "phone",
+        "price"
+      ],
+      "lastVerified": "2026-05-14"
+    },
+    {
+      "id": "allami-gyogyfurdo-korhaz",
+      "name": "Parádfürdői Állami Kórház",
+      "settlement": "Parádfürdő",
+      "county": "Heves",
+      "dataQuality": "verified_location",
+      "needsReview": [
+        "openingHours",
+        "price"
       ],
       "lastVerified": "2026-05-14"
     },

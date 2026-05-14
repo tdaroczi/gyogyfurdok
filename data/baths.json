@@ -38,11 +38,11 @@
       "address",
       "status",
       "website",
-      "phone"
+      "phone",
+      "openingStatus"
     ],
     "needsReview": [
-      "coordinates",
-      "openingHours"
+      "coordinates"
     ]
   },
   {
@@ -371,9 +371,9 @@
     "settlement": "Pécsvárad",
     "county": "Baranya",
     "sourceCounty": "Baranya",
-    "address": "7720 Pécsvárad, Baráthegyi u. 1.",
-    "lat": 46.16,
-    "lon": 18.41,
+    "address": "7720 Pécsvárad, Várkert köz 10.",
+    "lat": 46.1577064,
+    "lon": 18.4127332,
     "price": null,
     "priceLabel": "N/A",
     "priceMin": null,
@@ -389,20 +389,25 @@
       "Általános rekreáció"
     ],
     "description": "Nátrium-hidrogén-karbonátos gyógyvíz, fő javallat: Általános rekreáció.",
-    "website": "",
-    "phone": "",
-    "sourceUrls": [],
-    "lastVerified": "",
-    "addressVerified": false,
+    "website": "https://barathegyigyogyhaz.hu",
+    "phone": "+36 72 465 545",
+    "sourceUrls": [
+      "https://barathegyigyogyhaz.hu/contact/",
+      "https://barathegyigyogyhaz.hu/gyogyhaz/",
+      "https://www.openstreetmap.org/search?query=7720%20P%C3%A9csv%C3%A1rad%20V%C3%A1rkert%20k%C3%B6z%2010"
+    ],
+    "lastVerified": "2026-05-14",
+    "addressVerified": true,
     "coordinatesVerified": false,
     "statusVerified": false,
     "dataQuality": "imported_unverified",
-    "verifiedFields": [],
-    "needsReview": [
+    "verifiedFields": [
       "address",
-      "coordinates",
       "website",
-      "phone",
+      "phone"
+    ],
+    "needsReview": [
+      "coordinates",
       "openingHours",
       "price",
       "rating"
@@ -1003,13 +1008,13 @@
   },
   {
     "id": "racz-gyogyfurdo",
-    "name": "Rácz Gyógyfürdő",
+    "name": "Rác fürdő",
     "settlement": "Budapest",
     "county": "Budapest",
     "sourceCounty": "Budapest I.",
     "address": "1013 Budapest, Hadnagy u. 8-10.",
-    "lat": 47.488611,
-    "lon": 19.049722,
+    "lat": 47.4905615,
+    "lon": 19.0433271,
     "price": null,
     "priceLabel": "N/A",
     "priceMin": null,
@@ -1025,21 +1030,24 @@
     "description": "Jelenleg nem üzemel.",
     "website": "",
     "phone": "",
-    "sourceUrls": [],
-    "lastVerified": "",
-    "addressVerified": false,
-    "coordinatesVerified": false,
-    "statusVerified": true,
-    "dataQuality": "imported_unverified",
-    "verifiedFields": [
-      "status"
+    "sourceUrls": [
+      "https://www.budapestinfo.eu/furdozes/koer_utcai_uszoda",
+      "https://www.openstreetmap.org/search?query=R%C3%A1c%20f%C3%BCrd%C5%91%20Budapest%20Hadnagy%20utca%208-10"
     ],
-    "needsReview": [
+    "lastVerified": "2026-05-14",
+    "addressVerified": true,
+    "coordinatesVerified": true,
+    "statusVerified": true,
+    "dataQuality": "verified_location",
+    "verifiedFields": [
       "address",
       "coordinates",
+      "status",
+      "openingStatus"
+    ],
+    "needsReview": [
       "website",
       "phone",
-      "openingHours",
       "price"
     ]
   },
@@ -2334,13 +2342,13 @@
   },
   {
     "id": "allami-gyogyfurdo-korhaz",
-    "name": "Állami Gyógyfürdő Kórház",
+    "name": "Parádfürdői Állami Kórház",
     "settlement": "Parádfürdő",
     "county": "Heves",
     "sourceCounty": "Heves",
-    "address": "3244 Parádfürdő, Kossuth Lajos út 200.",
-    "lat": 47.92,
-    "lon": 20,
+    "address": "3244 Parádfürdő, Kossuth Lajos út 221.",
+    "lat": 47.9262559,
+    "lon": 20.0597328,
     "price": null,
     "priceLabel": "N/A",
     "priceMin": null,
@@ -2357,20 +2365,24 @@
       "légzés)"
     ],
     "description": "Kénes, vasas, szénsavas gyógyvíz, fő javallat: Orvosi rehabilitáció (keringés, légzés).",
-    "website": "",
-    "phone": "",
-    "sourceUrls": [],
-    "lastVerified": "",
-    "addressVerified": false,
-    "coordinatesVerified": false,
+    "website": "https://www.paradfurdo.hu",
+    "phone": "+36 36 544 800",
+    "sourceUrls": [
+      "https://www.paradfurdo.hu",
+      "https://www.openstreetmap.org/search?query=Par%C3%A1df%C3%BCrd%C5%91i%20%C3%81llami%20K%C3%B3rh%C3%A1z%20Kossuth%20Lajos%20%C3%BAt%20221"
+    ],
+    "lastVerified": "2026-05-14",
+    "addressVerified": true,
+    "coordinatesVerified": true,
     "statusVerified": false,
-    "dataQuality": "imported_unverified",
-    "verifiedFields": [],
-    "needsReview": [
+    "dataQuality": "verified_location",
+    "verifiedFields": [
       "address",
       "coordinates",
       "website",
-      "phone",
+      "phone"
+    ],
+    "needsReview": [
       "openingHours",
       "price"
     ]

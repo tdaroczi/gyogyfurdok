@@ -120,6 +120,21 @@ const MANUAL_OVERRIDES = new Map([
         ],
         lastVerified: "2026-05-14"
     }],
+    ["barathegyi-gyogyhaz-gyogyfurdo", {
+        address: "7720 Pécsvárad, Várkert köz 10.",
+        lat: 46.1577064,
+        lon: 18.4127332,
+        phone: "+36 72 465 545",
+        website: "https://barathegyigyogyhaz.hu",
+        addressVerified: true,
+        coordinatesVerified: false,
+        sourceUrls: [
+            "https://barathegyigyogyhaz.hu/contact/",
+            "https://barathegyigyogyhaz.hu/gyogyhaz/",
+            "https://www.openstreetmap.org/search?query=7720%20P%C3%A9csv%C3%A1rad%20V%C3%A1rkert%20k%C3%B6z%2010"
+        ],
+        lastVerified: "2026-05-14"
+    }],
     ["harkanyi-gyogy-es-strandfurdo", {
         name: "Harkányi Gyógy- és Strandfürdő",
         address: "7815 Harkány, Kossuth Lajos u. 7.",
@@ -166,13 +181,39 @@ const MANUAL_OVERRIDES = new Map([
         lastVerified: "2026-05-14"
     }],
     ["racz-gyogyfurdo", {
+        name: "Rác fürdő",
+        address: "1013 Budapest, Hadnagy u. 8-10.",
+        lat: 47.4905615,
+        lon: 19.0433271,
         status: "closed",
         closedNote: "Jelenleg nem üzemel.",
         openingHours: "",
+        addressVerified: true,
+        coordinatesVerified: true,
         statusVerified: true,
         medicalIndications: "",
         indications: [],
-        description: "Jelenleg nem üzemel."
+        description: "Jelenleg nem üzemel.",
+        sourceUrls: [
+            "https://www.budapestinfo.eu/furdozes/koer_utcai_uszoda",
+            "https://www.openstreetmap.org/search?query=R%C3%A1c%20f%C3%BCrd%C5%91%20Budapest%20Hadnagy%20utca%208-10"
+        ],
+        lastVerified: "2026-05-14"
+    }],
+    ["allami-gyogyfurdo-korhaz", {
+        name: "Parádfürdői Állami Kórház",
+        address: "3244 Parádfürdő, Kossuth Lajos út 221.",
+        lat: 47.9262559,
+        lon: 20.0597328,
+        phone: "+36 36 544 800",
+        website: "https://www.paradfurdo.hu",
+        addressVerified: true,
+        coordinatesVerified: true,
+        sourceUrls: [
+            "https://www.paradfurdo.hu",
+            "https://www.openstreetmap.org/search?query=Par%C3%A1df%C3%BCrd%C5%91i%20%C3%81llami%20K%C3%B3rh%C3%A1z%20Kossuth%20Lajos%20%C3%BAt%20221"
+        ],
+        lastVerified: "2026-05-14"
     }]
 ]);
 
@@ -295,8 +336,13 @@ function buildQuality(bath) {
     if (hasKnownValue(bath.phone)) verifiedFields.push("phone");
     else needsReview.push("phone");
 
-    if (hasKnownValue(bath.openingHours)) verifiedFields.push("openingHours");
-    else needsReview.push("openingHours");
+    if (hasKnownValue(bath.openingHours)) {
+        verifiedFields.push("openingHours");
+    } else if (bath.statusVerified && (bath.status === "closed" || bath.status === "temporarily_closed")) {
+        verifiedFields.push("openingStatus");
+    } else {
+        needsReview.push("openingHours");
+    }
 
     if (!hasKnownValue(bath.priceLabel)) needsReview.push("price");
     if (bath.rating === null) needsReview.push("rating");

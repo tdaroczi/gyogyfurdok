@@ -760,6 +760,88 @@ const MANUAL_OVERRIDES = new Map([
         ],
         lastVerified: "2026-05-14"
     }],
+    ["demjeni-thermal-spa", {
+        name: "Demjéni Piramis-Fürdő és Üdülőpark",
+        address: "3395 Demjén, Tölgyfa u.",
+        lat: 47.8412813,
+        lon: 20.331803,
+        phone: "+36 70 943 5855",
+        website: "https://piramispihenopark.hu",
+        openingHours: "Hétfő: 10:00 - 20:00; Kedd: 10:00 - 20:00; Szerda: 10:00 - 20:00; Csütörtök: 10:00 - 20:00; Péntek: 10:00 - 20:00; Szombat: 10:00 - 20:00; Vasárnap: 10:00 - 20:00",
+        addressVerified: true,
+        coordinatesVerified: true,
+        sourceUrls: [
+            "https://piramispihenopark.hu",
+            "https://www.openstreetmap.org/search?query=Demj%C3%A9n%20T%C3%B6lgyfa%20utca%201"
+        ],
+        lastVerified: "2026-05-14"
+    }],
+    ["varosi-egri-termalfurdo", {
+        name: "Egri Termál- és Strandfürdő",
+        address: "3300 Eger, Petőfi tér 7.",
+        lat: 47.8986382,
+        lon: 20.3808831,
+        phone: "+36 36 510 558",
+        website: "https://termalfurdo.egertermal.hu",
+        openingHours: "Hétfő: 09:00 - 19:00; Kedd: 09:00 - 19:00; Szerda: 09:00 - 19:00; Csütörtök: 09:00 - 19:00; Péntek: 09:00 - 19:00; Szombat: 09:00 - 19:00; Vasárnap: 09:00 - 19:00",
+        addressVerified: true,
+        coordinatesVerified: true,
+        sourceUrls: [
+            "https://termalfurdo.egertermal.hu",
+            "https://termalfurdo.egertermal.hu/nyitvatartas",
+            "https://www.openstreetmap.org/search?query=Eger%20Pet%C5%91fi%20t%C3%A9r%207"
+        ],
+        lastVerified: "2026-05-14"
+    }],
+    ["saliris-resort-spa-gyogyfurdo", {
+        name: "Saliris Resort Gyógy és Wellness Fürdő",
+        address: "3394 Egerszalók, Forrás u. 6.",
+        lat: 47.8540082,
+        lon: 20.3356255,
+        phone: "+36 36 688 600",
+        website: "https://www.hunguesthotels.hu/hu/hotel/egerszalok/hunguest_saliris/hunguest_saliris/",
+        addressVerified: true,
+        coordinatesVerified: true,
+        sourceUrls: [
+            "https://www.hunguesthotels.hu/hu/hotel/egerszalok/hunguest_saliris/hunguest_saliris/",
+            "https://www.openstreetmap.org/search?query=Saliris%20Resort%20Spa%20Conference%20Hotel"
+        ],
+        lastVerified: "2026-05-14"
+    }],
+    ["szendioxid-gyogygazfurdo-mofetta", {
+        name: "Mátraderecskei Széndioxid Gyógygázfürdő",
+        address: "3246 Mátraderecske, Mátyás király u. 19/A.",
+        lat: 47.9518079,
+        lon: 20.0866224,
+        phone: "+36 36 576 200",
+        website: "https://www.mofetta.info",
+        openingHours: "Hétfő: 07:00 - 16:00; Kedd: 07:00 - 16:00; Szerda: 07:00 - 16:00; Csütörtök: 07:00 - 16:00; Péntek: 07:00 - 16:00; Szombat: 07:00 - 13:00; Vasárnap: 07:00 - 10:00",
+        addressVerified: true,
+        coordinatesVerified: true,
+        sourceUrls: [
+            "https://matraderecske.hu/mofetta/",
+            "https://www.mofetta.info",
+            "https://www.openstreetmap.org/search?query=M%C3%A1traderecske%20M%C3%A1ty%C3%A1s%20Kir%C3%A1ly%20utca%2019%2Fa"
+        ],
+        lastVerified: "2026-05-14"
+    }],
+    ["bukkszek-gyogy-es-strandfurdo", {
+        name: "Bükkszéki Gyógy- és Strandfürdő",
+        address: "3335 Bükkszék, Fürdő út 10.",
+        lat: 47.9944647,
+        lon: 20.1746903,
+        phone: "+36 30 500 3437",
+        website: "https://bukkszekfurdo.hu",
+        openingHours: "Hétfő: 09:00 - 19:00; Kedd: 09:00 - 19:00; Szerda: 09:00 - 19:00; Csütörtök: 09:00 - 19:00; Péntek: 09:00 - 22:00; Szombat: 09:00 - 22:00; Vasárnap: 09:00 - 19:00",
+        addressVerified: true,
+        coordinatesVerified: true,
+        sourceUrls: [
+            "https://bukkszekfurdo.hu",
+            "https://bukkszekfurdo.hu/furdohaz-nyitvatartas",
+            "https://www.openstreetmap.org/search?query=B%C3%BCkksz%C3%A9k%20F%C3%BCrd%C5%91%20%C3%BAt%2010"
+        ],
+        lastVerified: "2026-05-14"
+    }],
     ["hullam-uszoda-strand-es-gyogyfurdo", {
         name: "Hullámfürdő",
         address: "7623 Pécs, Szendrey Júlia u. 7.",

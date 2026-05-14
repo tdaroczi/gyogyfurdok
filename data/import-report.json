@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-05-14T15:33:26.570Z",
+  "generatedAt": "2026-05-14T15:54:03.138Z",
   "source": "data/furdok_kesz.csv",
   "header": [
     "Megye",
@@ -39,17 +39,17 @@
     "price": 22,
     "rating": 4,
     "medicalIndications": 2,
-    "openingHours": 65,
-    "website": 34,
-    "phone": 38
+    "openingHours": 61,
+    "website": 29,
+    "phone": 33
   },
   "quality": {
-    "verifiedLocation": 49,
-    "importedUnverified": 37,
-    "addressVerified": 54,
-    "coordinatesVerified": 50,
+    "verifiedLocation": 54,
+    "importedUnverified": 32,
+    "addressVerified": 59,
+    "coordinatesVerified": 55,
     "statusVerified": 6,
-    "reviewQueue": 64
+    "reviewQueue": 60
   },
   "duplicateCoordinates": {},
   "reviewQueue": [
@@ -133,81 +133,6 @@
       "name": "Balfi Gyógyfürdőkórház",
       "settlement": "Sopron-Balf",
       "county": "Győr-Moson-Sopron",
-      "dataQuality": "imported_unverified",
-      "needsReview": [
-        "address",
-        "coordinates",
-        "website",
-        "phone",
-        "openingHours"
-      ],
-      "lastVerified": ""
-    },
-    {
-      "id": "bukkszek-gyogy-es-strandfurdo",
-      "name": "Bükkszék Gyógy- és Strandfürdő",
-      "settlement": "Bükkszék",
-      "county": "Heves",
-      "dataQuality": "imported_unverified",
-      "needsReview": [
-        "address",
-        "coordinates",
-        "website",
-        "phone",
-        "openingHours"
-      ],
-      "lastVerified": ""
-    },
-    {
-      "id": "demjeni-thermal-spa",
-      "name": "Demjéni Thermal Spa",
-      "settlement": "Demjén",
-      "county": "Heves",
-      "dataQuality": "imported_unverified",
-      "needsReview": [
-        "address",
-        "coordinates",
-        "website",
-        "phone",
-        "openingHours"
-      ],
-      "lastVerified": ""
-    },
-    {
-      "id": "varosi-egri-termalfurdo",
-      "name": "Városi / Egri Termálfürdő",
-      "settlement": "Eger",
-      "county": "Heves",
-      "dataQuality": "imported_unverified",
-      "needsReview": [
-        "address",
-        "coordinates",
-        "website",
-        "phone",
-        "openingHours"
-      ],
-      "lastVerified": ""
-    },
-    {
-      "id": "saliris-resort-spa-gyogyfurdo",
-      "name": "Saliris Resort SPA Gyógyfürdő",
-      "settlement": "Egerszalók",
-      "county": "Heves",
-      "dataQuality": "imported_unverified",
-      "needsReview": [
-        "address",
-        "coordinates",
-        "website",
-        "phone",
-        "openingHours"
-      ],
-      "lastVerified": ""
-    },
-    {
-      "id": "szendioxid-gyogygazfurdo-mofetta",
-      "name": "Széndioxid Gyógygázfürdő (Mofetta)",
-      "settlement": "Mátraderecske",
-      "county": "Heves",
       "dataQuality": "imported_unverified",
       "needsReview": [
         "address",
@@ -896,6 +821,17 @@
       "name": "Nádudvari Termál- és Gyógyfürdő",
       "settlement": "Nádudvar",
       "county": "Hajdú-Bihar",
+      "dataQuality": "verified_location",
+      "needsReview": [
+        "openingHours"
+      ],
+      "lastVerified": "2026-05-14"
+    },
+    {
+      "id": "saliris-resort-spa-gyogyfurdo",
+      "name": "Saliris Resort Gyógy és Wellness Fürdő",
+      "settlement": "Egerszalók",
+      "county": "Heves",
       "dataQuality": "verified_location",
       "needsReview": [
         "openingHours"

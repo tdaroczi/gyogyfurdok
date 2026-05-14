@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-05-14T06:52:55.146Z",
+  "generatedAt": "2026-05-14T08:03:57.440Z",
   "source": "data/furdok_kesz.csv",
   "header": [
     "Megye",
@@ -40,14 +40,14 @@
     "rating": 4,
     "medicalIndications": 2,
     "openingHours": 86,
-    "website": 82,
-    "phone": 82
+    "website": 77,
+    "phone": 77
   },
   "quality": {
-    "verifiedLocation": 4,
-    "importedUnverified": 82,
-    "addressVerified": 5,
-    "coordinatesVerified": 4,
+    "verifiedLocation": 8,
+    "importedUnverified": 78,
+    "addressVerified": 10,
+    "coordinatesVerified": 8,
     "statusVerified": 2,
     "reviewQueue": 86
   },
@@ -99,81 +99,6 @@
         "phone",
         "openingHours",
         "price"
-      ],
-      "lastVerified": ""
-    },
-    {
-      "id": "kalocsa-csajda-uszoda-es-gyogyfurdo",
-      "name": "Kalocsa Csajda-Uszoda és Gyógyfürdő",
-      "settlement": "Kalocsa",
-      "county": "Bács-Kiskun",
-      "dataQuality": "imported_unverified",
-      "needsReview": [
-        "address",
-        "coordinates",
-        "website",
-        "phone",
-        "openingHours"
-      ],
-      "lastVerified": ""
-    },
-    {
-      "id": "kecskemeti-furdo",
-      "name": "Kecskeméti Fürdő",
-      "settlement": "Kecskemét",
-      "county": "Bács-Kiskun",
-      "dataQuality": "imported_unverified",
-      "needsReview": [
-        "address",
-        "coordinates",
-        "website",
-        "phone",
-        "openingHours"
-      ],
-      "lastVerified": ""
-    },
-    {
-      "id": "halasthermal-gyogyfurdo",
-      "name": "Halasthermál Gyógyfürdő",
-      "settlement": "Kiskunhalas",
-      "county": "Bács-Kiskun",
-      "dataQuality": "imported_unverified",
-      "needsReview": [
-        "address",
-        "coordinates",
-        "website",
-        "phone",
-        "openingHours"
-      ],
-      "lastVerified": ""
-    },
-    {
-      "id": "jonathermal-gyogy-es-elmenyfurdo",
-      "name": "Jonathermál Gyógy- és Élményfürdő",
-      "settlement": "Kiskunmajsa",
-      "county": "Bács-Kiskun",
-      "dataQuality": "imported_unverified",
-      "needsReview": [
-        "address",
-        "coordinates",
-        "website",
-        "phone",
-        "openingHours"
-      ],
-      "lastVerified": ""
-    },
-    {
-      "id": "barack-thermal-resort",
-      "name": "Barack Thermal Resort",
-      "settlement": "Tiszakécske",
-      "county": "Bács-Kiskun",
-      "dataQuality": "imported_unverified",
-      "needsReview": [
-        "address",
-        "coordinates",
-        "website",
-        "phone",
-        "openingHours"
       ],
       "lastVerified": ""
     },
@@ -1287,6 +1212,18 @@
       "lastVerified": "2026-05-14"
     },
     {
+      "id": "kalocsa-csajda-uszoda-es-gyogyfurdo",
+      "name": "Kalocsa Csajda-Uszoda és Gyógyfürdő",
+      "settlement": "Kalocsa",
+      "county": "Bács-Kiskun",
+      "dataQuality": "imported_unverified",
+      "needsReview": [
+        "coordinates",
+        "openingHours"
+      ],
+      "lastVerified": "2026-05-14"
+    },
+    {
       "id": "eva-gyogyhaz",
       "name": "Érted-Veled Baranyában Alapítvány Éva Gyógyház",
       "settlement": "Pécs",
@@ -1311,6 +1248,50 @@
         "openingHours",
         "price",
         "rating"
+      ],
+      "lastVerified": "2026-05-14"
+    },
+    {
+      "id": "kecskemeti-furdo",
+      "name": "Kecskeméti Fürdő",
+      "settlement": "Kecskemét",
+      "county": "Bács-Kiskun",
+      "dataQuality": "verified_location",
+      "needsReview": [
+        "openingHours"
+      ],
+      "lastVerified": "2026-05-14"
+    },
+    {
+      "id": "halasthermal-gyogyfurdo",
+      "name": "Kiskunhalasi Termál Gyógyfürdő és Strand",
+      "settlement": "Kiskunhalas",
+      "county": "Bács-Kiskun",
+      "dataQuality": "verified_location",
+      "needsReview": [
+        "openingHours"
+      ],
+      "lastVerified": "2026-05-14"
+    },
+    {
+      "id": "jonathermal-gyogy-es-elmenyfurdo",
+      "name": "Jonathermál Gyógy- és Élményfürdő",
+      "settlement": "Kiskunmajsa",
+      "county": "Bács-Kiskun",
+      "dataQuality": "verified_location",
+      "needsReview": [
+        "openingHours"
+      ],
+      "lastVerified": "2026-05-14"
+    },
+    {
+      "id": "barack-thermal-resort",
+      "name": "Barack Thermal Resort",
+      "settlement": "Tiszakécske",
+      "county": "Bács-Kiskun",
+      "dataQuality": "verified_location",
+      "needsReview": [
+        "openingHours"
       ],
       "lastVerified": "2026-05-14"
     },

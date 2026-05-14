@@ -23,22 +23,25 @@
       "Mozgásszervi panaszok"
     ],
     "description": "Nátrium-kloridos gyógyvíz, fő javallat: Mozgásszervi panaszok.",
-    "website": "",
-    "phone": "",
-    "sourceUrls": [],
-    "lastVerified": "",
-    "addressVerified": false,
+    "website": "https://www.kalocsavagyon.hu/termekeink-szolgaltatasaink/uszoda",
+    "phone": "+36 78 461 075",
+    "sourceUrls": [
+      "https://www.kalocsavagyon.hu/termekeink-szolgaltatasaink/uszoda",
+      "https://www.kalocsavagyon.hu/csajda-gyogyfurdo-energetikai-fejlesztese/"
+    ],
+    "lastVerified": "2026-05-14",
+    "addressVerified": true,
     "coordinatesVerified": false,
     "statusVerified": true,
     "dataQuality": "imported_unverified",
     "verifiedFields": [
-      "status"
+      "address",
+      "status",
+      "website",
+      "phone"
     ],
     "needsReview": [
-      "address",
       "coordinates",
-      "website",
-      "phone",
       "openingHours"
     ]
   },
@@ -49,8 +52,8 @@
     "county": "Bács-Kiskun",
     "sourceCounty": "Bács-Kiskun",
     "address": "6000 Kecskemét, Csabay Géza krt. 5.",
-    "lat": 46.9022,
-    "lon": 19.6796,
+    "lat": 46.9015642,
+    "lon": 19.6658157,
     "price": 4900,
     "priceLabel": "4900 Ft",
     "priceMin": 4900,
@@ -66,20 +69,24 @@
       "Mozgásszervi betegségek"
     ],
     "description": "Nátrium-kloridos, hidrogén-karbonátos gyógyvíz, fő javallat: Mozgásszervi betegségek.",
-    "website": "",
-    "phone": "",
-    "sourceUrls": [],
-    "lastVerified": "",
-    "addressVerified": false,
-    "coordinatesVerified": false,
+    "website": "https://kecskemetifurdo.hu",
+    "phone": "+36 76 500 320",
+    "sourceUrls": [
+      "https://kecskemetifurdo.hu/strand/strand-kapcsolat/",
+      "https://www.openstreetmap.org/search?query=Kecskem%C3%A9ti%20F%C3%BCrd%C5%91%20Csabay%20G%C3%A9za%20k%C3%B6r%C3%BAt%205"
+    ],
+    "lastVerified": "2026-05-14",
+    "addressVerified": true,
+    "coordinatesVerified": true,
     "statusVerified": false,
-    "dataQuality": "imported_unverified",
-    "verifiedFields": [],
-    "needsReview": [
+    "dataQuality": "verified_location",
+    "verifiedFields": [
       "address",
       "coordinates",
       "website",
-      "phone",
+      "phone"
+    ],
+    "needsReview": [
       "openingHours"
     ]
   },
@@ -131,13 +138,13 @@
   },
   {
     "id": "halasthermal-gyogyfurdo",
-    "name": "Halasthermál Gyógyfürdő",
+    "name": "Kiskunhalasi Termál Gyógyfürdő és Strand",
     "settlement": "Kiskunhalas",
     "county": "Bács-Kiskun",
     "sourceCounty": "Bács-Kiskun",
-    "address": "6400 Kiskunhalas, Szegedi út 35.",
-    "lat": 46.2096,
-    "lon": 19.489,
+    "address": "6400 Kiskunhalas, Nagy Szeder István u. 1.",
+    "lat": 46.4313406,
+    "lon": 19.4700605,
     "price": 3500,
     "priceLabel": "3500 Ft",
     "priceMin": 3500,
@@ -153,20 +160,24 @@
       "Mozgásszervi panaszok"
     ],
     "description": "Nátrium-kloridos, hidrogén-karbonátos, jódos gyógyvíz, fő javallat: Mozgásszervi panaszok.",
-    "website": "",
-    "phone": "",
-    "sourceUrls": [],
-    "lastVerified": "",
-    "addressVerified": false,
-    "coordinatesVerified": false,
+    "website": "https://halasthermal.hu",
+    "phone": "+36 20 310 5155",
+    "sourceUrls": [
+      "https://halasthermal.hu/kapcsolat/",
+      "https://www.openstreetmap.org/search?query=Kiskunhalasi%20Term%C3%A1l%20Gy%C3%B3gyf%C3%BCrd%C5%91%20Nagy%20Szeder%20Istv%C3%A1n%20utca%201"
+    ],
+    "lastVerified": "2026-05-14",
+    "addressVerified": true,
+    "coordinatesVerified": true,
     "statusVerified": false,
-    "dataQuality": "imported_unverified",
-    "verifiedFields": [],
-    "needsReview": [
+    "dataQuality": "verified_location",
+    "verifiedFields": [
       "address",
       "coordinates",
       "website",
-      "phone",
+      "phone"
+    ],
+    "needsReview": [
       "openingHours"
     ]
   },
@@ -176,9 +187,9 @@
     "settlement": "Kiskunmajsa",
     "county": "Bács-Kiskun",
     "sourceCounty": "Bács-Kiskun",
-    "address": "6120 Kiskunmajsa, Kőkút 2.",
-    "lat": 46.495,
-    "lon": 19.746,
+    "address": "6120 Kiskunmajsa, Kőkútdűlő tanya 26.",
+    "lat": 46.5238426,
+    "lon": 19.749046,
     "price": 4500,
     "priceLabel": "4500 Ft",
     "priceMin": 4500,
@@ -195,20 +206,24 @@
       "nőgyógyászati"
     ],
     "description": "Nátrium-kloridos, hidrogén-karbonátos, jódos gyógyvíz, fő javallat: Mozgásszervi, nőgyógyászati.",
-    "website": "",
-    "phone": "",
-    "sourceUrls": [],
-    "lastVerified": "",
-    "addressVerified": false,
-    "coordinatesVerified": false,
+    "website": "https://jonathermal.hu",
+    "phone": "+36 77 481 052",
+    "sourceUrls": [
+      "https://jonathermal.hu/kapcsolat",
+      "https://www.openstreetmap.org/search?query=Jonatherm%C3%A1l%20Kiskunmajsa"
+    ],
+    "lastVerified": "2026-05-14",
+    "addressVerified": true,
+    "coordinatesVerified": true,
     "statusVerified": false,
-    "dataQuality": "imported_unverified",
-    "verifiedFields": [],
-    "needsReview": [
+    "dataQuality": "verified_location",
+    "verifiedFields": [
       "address",
       "coordinates",
       "website",
-      "phone",
+      "phone"
+    ],
+    "needsReview": [
       "openingHours"
     ]
   },
@@ -219,8 +234,8 @@
     "county": "Bács-Kiskun",
     "sourceCounty": "Bács-Kiskun",
     "address": "6060 Tiszakécske, Rózsabarack tér 2.",
-    "lat": 46.924,
-    "lon": 20.09,
+    "lat": 46.9370864,
+    "lon": 20.1224787,
     "price": 5900,
     "priceLabel": "5900 Ft",
     "priceMin": 5900,
@@ -237,20 +252,24 @@
       "reumatikus"
     ],
     "description": "Nátrium-kloridos, hidrogén-karbonátos, jódos gyógyvíz, fő javallat: Mozgásszervi, reumatikus.",
-    "website": "",
-    "phone": "",
-    "sourceUrls": [],
-    "lastVerified": "",
-    "addressVerified": false,
-    "coordinatesVerified": false,
+    "website": "https://www.barackresort.hu",
+    "phone": "+36 76 541 100",
+    "sourceUrls": [
+      "https://www.barackresort.hu/kapcsolat/",
+      "https://www.openstreetmap.org/search?query=Barack%20Thermal%20Resort%20Tiszak%C3%A9cske"
+    ],
+    "lastVerified": "2026-05-14",
+    "addressVerified": true,
+    "coordinatesVerified": true,
     "statusVerified": false,
-    "dataQuality": "imported_unverified",
-    "verifiedFields": [],
-    "needsReview": [
+    "dataQuality": "verified_location",
+    "verifiedFields": [
       "address",
       "coordinates",
       "website",
-      "phone",
+      "phone"
+    ],
+    "needsReview": [
       "openingHours"
     ]
   },

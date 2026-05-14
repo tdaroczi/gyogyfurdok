@@ -256,13 +256,13 @@
   },
   {
     "id": "hullam-uszoda-strand-es-gyogyfurdo",
-    "name": "Hullám Uszoda, Strand- és Gyógyfürdő",
+    "name": "Hullámfürdő",
     "settlement": "Pécs",
     "county": "Baranya",
     "sourceCounty": "Baranya",
-    "address": "7633 Pécs, Szántó Kovács János u. 1.",
-    "lat": 46.069,
-    "lon": 18.205,
+    "address": "7623 Pécs, Szendrey Júlia u. 7.",
+    "lat": 46.0716343,
+    "lon": 18.2201925,
     "price": 3500,
     "priceLabel": "3500 Ft",
     "priceMin": 3500,
@@ -278,32 +278,36 @@
       "Mozgásszervi rehabilitáció"
     ],
     "description": "Nátrium-kloridos, hidrogén-karbonátos gyógyvíz, fő javallat: Mozgásszervi rehabilitáció.",
-    "website": "",
-    "phone": "",
-    "sourceUrls": [],
-    "lastVerified": "",
-    "addressVerified": false,
-    "coordinatesVerified": false,
+    "website": "https://www.psnzrt.hu/hullamfurdo/",
+    "phone": "+36 72 512 936",
+    "sourceUrls": [
+      "https://pecs.hu/en/hullamfurdo/",
+      "https://www.openstreetmap.org/search?query=Hull%C3%A1mf%C3%BCrd%C5%91%20P%C3%A9cs%20Szendrey%20J%C3%BAlia%20utca%207"
+    ],
+    "lastVerified": "2026-05-14",
+    "addressVerified": true,
+    "coordinatesVerified": true,
     "statusVerified": false,
-    "dataQuality": "imported_unverified",
-    "verifiedFields": [],
-    "needsReview": [
+    "dataQuality": "verified_location",
+    "verifiedFields": [
       "address",
       "coordinates",
       "website",
-      "phone",
+      "phone"
+    ],
+    "needsReview": [
       "openingHours"
     ]
   },
   {
     "id": "eva-gyogyhaz",
-    "name": "Éva Gyógyház",
+    "name": "Érted-Veled Baranyában Alapítvány Éva Gyógyház",
     "settlement": "Pécs",
     "county": "Baranya",
     "sourceCounty": "Baranya",
-    "address": "7633 Pécs, Éva u. 1.",
-    "lat": 46.069,
-    "lon": 18.205,
+    "address": "7632 Pécs, Testvérvárosok tere 2/1.",
+    "lat": 46.0393401,
+    "lon": 18.2159662,
     "price": null,
     "priceLabel": "N/A",
     "priceMin": null,
@@ -321,16 +325,20 @@
     "description": "Nátrium-kloridos, hidrogén-karbonátos gyógyvíz, fő javallat: Mozgásszervi panaszok.",
     "website": "",
     "phone": "",
-    "sourceUrls": [],
-    "lastVerified": "",
-    "addressVerified": false,
-    "coordinatesVerified": false,
+    "sourceUrls": [
+      "https://www.magyarkozlony.hu/hivatalos-lapok/2965ccafe563b6e1ce07d2678fd49abfb7bcc396/dokumentumok/9160ecaefe5111c8bc0d7c56bef8a9295b15a155/letoltes",
+      "https://www.openstreetmap.org/search?query=7632%20P%C3%A9cs%20Testv%C3%A9rv%C3%A1rosok%20tere%202%2F1"
+    ],
+    "lastVerified": "2026-05-14",
+    "addressVerified": true,
+    "coordinatesVerified": true,
     "statusVerified": false,
-    "dataQuality": "imported_unverified",
-    "verifiedFields": [],
-    "needsReview": [
+    "dataQuality": "verified_location",
+    "verifiedFields": [
       "address",
-      "coordinates",
+      "coordinates"
+    ],
+    "needsReview": [
       "website",
       "phone",
       "openingHours",
@@ -387,9 +395,9 @@
     "settlement": "Harkány",
     "county": "Baranya",
     "sourceCounty": "Baranya",
-    "address": "7815 Harkány, Bajcsy-Zsilinszky u. 2.",
-    "lat": 45.86,
-    "lon": 18.24,
+    "address": "7815 Harkány, Kossuth Lajos u. 7.",
+    "lat": 45.8518077,
+    "lon": 18.238444,
     "price": 6900,
     "priceLabel": "6900 Ft",
     "priceMin": 6900,
@@ -406,32 +414,36 @@
       "reuma"
     ],
     "description": "Kénes [szulfidion, (Na,Ca)(Cl,HCO3)] gyógyvíz, fő javallat: Bőrgyógyászati (psoriasis), reuma.",
-    "website": "",
-    "phone": "",
-    "sourceUrls": [],
-    "lastVerified": "",
-    "addressVerified": false,
-    "coordinatesVerified": false,
+    "website": "https://harkanyfurdo.hu",
+    "phone": "+36 72 580 830",
+    "sourceUrls": [
+      "https://harkanyfurdo.hu/impresszum",
+      "https://www.openstreetmap.org/search?query=Hark%C3%A1nyi%20Gy%C3%B3gy-%20%C3%A9s%20Strandf%C3%BCrd%C5%91"
+    ],
+    "lastVerified": "2026-05-14",
+    "addressVerified": true,
+    "coordinatesVerified": true,
     "statusVerified": false,
-    "dataQuality": "imported_unverified",
-    "verifiedFields": [],
-    "needsReview": [
+    "dataQuality": "verified_location",
+    "verifiedFields": [
       "address",
       "coordinates",
       "website",
-      "phone",
+      "phone"
+    ],
+    "needsReview": [
       "openingHours"
     ]
   },
   {
     "id": "termal-rehabilitacios-centrum",
-    "name": "Termál Rehabilitációs Centrum",
+    "name": "PTE KK Harkányi Termál Rehabilitációs Kórház",
     "settlement": "Harkány",
     "county": "Baranya",
     "sourceCounty": "Baranya",
     "address": "7815 Harkány, Zsigmondy sétány 1.",
-    "lat": 45.86,
-    "lon": 18.24,
+    "lat": 45.8505169,
+    "lon": 18.239864,
     "price": null,
     "priceLabel": "N/A",
     "priceMin": null,
@@ -447,20 +459,24 @@
       "Klinikai rehabilitáció"
     ],
     "description": "Kénes gyógyvíz, fő javallat: Klinikai rehabilitáció.",
-    "website": "",
-    "phone": "",
-    "sourceUrls": [],
-    "lastVerified": "",
-    "addressVerified": false,
+    "website": "https://kk.pte.hu/hu/klinikai-kozpont-betegellato-egysegek/korhazi-betegellato-egysegek/harkanyi-termal-rehabilitacios",
+    "phone": "+36 72 580 943",
+    "sourceUrls": [
+      "https://kk.pte.hu/hu/klinikai-kozpont-betegellato-egysegek/korhazi-betegellato-egysegek/harkanyi-termal-rehabilitacios",
+      "https://www.openstreetmap.org/search?query=7815%20Hark%C3%A1ny%20Zsigmondy%20s%C3%A9t%C3%A1ny%201"
+    ],
+    "lastVerified": "2026-05-14",
+    "addressVerified": true,
     "coordinatesVerified": false,
     "statusVerified": false,
     "dataQuality": "imported_unverified",
-    "verifiedFields": [],
-    "needsReview": [
+    "verifiedFields": [
       "address",
-      "coordinates",
       "website",
-      "phone",
+      "phone"
+    ],
+    "needsReview": [
+      "coordinates",
       "openingHours",
       "price",
       "rating"

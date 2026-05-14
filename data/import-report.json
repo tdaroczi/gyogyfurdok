@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-05-14T06:29:05.095Z",
+  "generatedAt": "2026-05-14T06:52:55.146Z",
   "source": "data/furdok_kesz.csv",
   "header": [
     "Megye",
@@ -40,62 +40,19 @@
     "rating": 4,
     "medicalIndications": 2,
     "openingHours": 86,
-    "website": 85,
-    "phone": 85
+    "website": 82,
+    "phone": 82
   },
   "quality": {
-    "verifiedLocation": 1,
-    "importedUnverified": 85,
-    "addressVerified": 1,
-    "coordinatesVerified": 1,
+    "verifiedLocation": 4,
+    "importedUnverified": 82,
+    "addressVerified": 5,
+    "coordinatesVerified": 4,
     "statusVerified": 2,
     "reviewQueue": 86
   },
-  "duplicateCoordinates": {
-    "45.860000,18.240000": [
-      "harkanyi-gyogy-es-strandfurdo",
-      "termal-rehabilitacios-centrum"
-    ],
-    "46.069000,18.205000": [
-      "hullam-uszoda-strand-es-gyogyfurdo",
-      "eva-gyogyhaz"
-    ]
-  },
+  "duplicateCoordinates": {},
   "reviewQueue": [
-    {
-      "id": "termal-rehabilitacios-centrum",
-      "name": "Termál Rehabilitációs Centrum",
-      "settlement": "Harkány",
-      "county": "Baranya",
-      "dataQuality": "imported_unverified",
-      "needsReview": [
-        "address",
-        "coordinates",
-        "website",
-        "phone",
-        "openingHours",
-        "price",
-        "rating"
-      ],
-      "lastVerified": ""
-    },
-    {
-      "id": "eva-gyogyhaz",
-      "name": "Éva Gyógyház",
-      "settlement": "Pécs",
-      "county": "Baranya",
-      "dataQuality": "imported_unverified",
-      "needsReview": [
-        "address",
-        "coordinates",
-        "website",
-        "phone",
-        "openingHours",
-        "price",
-        "rating"
-      ],
-      "lastVerified": ""
-    },
     {
       "id": "barathegyi-gyogyhaz-gyogyfurdo",
       "name": "Baráthegyi Gyógyház Gyógyfürdő",
@@ -210,36 +167,6 @@
       "name": "Barack Thermal Resort",
       "settlement": "Tiszakécske",
       "county": "Bács-Kiskun",
-      "dataQuality": "imported_unverified",
-      "needsReview": [
-        "address",
-        "coordinates",
-        "website",
-        "phone",
-        "openingHours"
-      ],
-      "lastVerified": ""
-    },
-    {
-      "id": "harkanyi-gyogy-es-strandfurdo",
-      "name": "Harkányi Gyógy- és Strandfürdő",
-      "settlement": "Harkány",
-      "county": "Baranya",
-      "dataQuality": "imported_unverified",
-      "needsReview": [
-        "address",
-        "coordinates",
-        "website",
-        "phone",
-        "openingHours"
-      ],
-      "lastVerified": ""
-    },
-    {
-      "id": "hullam-uszoda-strand-es-gyogyfurdo",
-      "name": "Hullám Uszoda, Strand- és Gyógyfürdő",
-      "settlement": "Pécs",
-      "county": "Baranya",
       "dataQuality": "imported_unverified",
       "needsReview": [
         "address",
@@ -1346,6 +1273,35 @@
       "lastVerified": ""
     },
     {
+      "id": "termal-rehabilitacios-centrum",
+      "name": "PTE KK Harkányi Termál Rehabilitációs Kórház",
+      "settlement": "Harkány",
+      "county": "Baranya",
+      "dataQuality": "imported_unverified",
+      "needsReview": [
+        "coordinates",
+        "openingHours",
+        "price",
+        "rating"
+      ],
+      "lastVerified": "2026-05-14"
+    },
+    {
+      "id": "eva-gyogyhaz",
+      "name": "Érted-Veled Baranyában Alapítvány Éva Gyógyház",
+      "settlement": "Pécs",
+      "county": "Baranya",
+      "dataQuality": "verified_location",
+      "needsReview": [
+        "website",
+        "phone",
+        "openingHours",
+        "price",
+        "rating"
+      ],
+      "lastVerified": "2026-05-14"
+    },
+    {
       "id": "korhaz-rendelointezet-gyogyfurdo",
       "name": "Kiskunfélegyházi Városi Kórház-Rendelőintézet Gyógyfürdő és Rehabilitációs Központ",
       "settlement": "Kiskunfélegyháza",
@@ -1355,6 +1311,28 @@
         "openingHours",
         "price",
         "rating"
+      ],
+      "lastVerified": "2026-05-14"
+    },
+    {
+      "id": "harkanyi-gyogy-es-strandfurdo",
+      "name": "Harkányi Gyógy- és Strandfürdő",
+      "settlement": "Harkány",
+      "county": "Baranya",
+      "dataQuality": "verified_location",
+      "needsReview": [
+        "openingHours"
+      ],
+      "lastVerified": "2026-05-14"
+    },
+    {
+      "id": "hullam-uszoda-strand-es-gyogyfurdo",
+      "name": "Hullámfürdő",
+      "settlement": "Pécs",
+      "county": "Baranya",
+      "dataQuality": "verified_location",
+      "needsReview": [
+        "openingHours"
       ],
       "lastVerified": "2026-05-14"
     }

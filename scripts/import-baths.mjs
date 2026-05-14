@@ -35,6 +35,64 @@ const MANUAL_OVERRIDES = new Map([
         ],
         lastVerified: "2026-05-14"
     }],
+    ["hullam-uszoda-strand-es-gyogyfurdo", {
+        name: "Hullámfürdő",
+        address: "7623 Pécs, Szendrey Júlia u. 7.",
+        lat: 46.0716343,
+        lon: 18.2201925,
+        phone: "+36 72 512 936",
+        website: "https://www.psnzrt.hu/hullamfurdo/",
+        addressVerified: true,
+        coordinatesVerified: true,
+        sourceUrls: [
+            "https://pecs.hu/en/hullamfurdo/",
+            "https://www.openstreetmap.org/search?query=Hull%C3%A1mf%C3%BCrd%C5%91%20P%C3%A9cs%20Szendrey%20J%C3%BAlia%20utca%207"
+        ],
+        lastVerified: "2026-05-14"
+    }],
+    ["eva-gyogyhaz", {
+        name: "Érted-Veled Baranyában Alapítvány Éva Gyógyház",
+        address: "7632 Pécs, Testvérvárosok tere 2/1.",
+        lat: 46.0393401,
+        lon: 18.2159662,
+        addressVerified: true,
+        coordinatesVerified: true,
+        sourceUrls: [
+            "https://www.magyarkozlony.hu/hivatalos-lapok/2965ccafe563b6e1ce07d2678fd49abfb7bcc396/dokumentumok/9160ecaefe5111c8bc0d7c56bef8a9295b15a155/letoltes",
+            "https://www.openstreetmap.org/search?query=7632%20P%C3%A9cs%20Testv%C3%A9rv%C3%A1rosok%20tere%202%2F1"
+        ],
+        lastVerified: "2026-05-14"
+    }],
+    ["harkanyi-gyogy-es-strandfurdo", {
+        name: "Harkányi Gyógy- és Strandfürdő",
+        address: "7815 Harkány, Kossuth Lajos u. 7.",
+        lat: 45.8518077,
+        lon: 18.238444,
+        phone: "+36 72 580 830",
+        website: "https://harkanyfurdo.hu",
+        addressVerified: true,
+        coordinatesVerified: true,
+        sourceUrls: [
+            "https://harkanyfurdo.hu/impresszum",
+            "https://www.openstreetmap.org/search?query=Hark%C3%A1nyi%20Gy%C3%B3gy-%20%C3%A9s%20Strandf%C3%BCrd%C5%91"
+        ],
+        lastVerified: "2026-05-14"
+    }],
+    ["termal-rehabilitacios-centrum", {
+        name: "PTE KK Harkányi Termál Rehabilitációs Kórház",
+        address: "7815 Harkány, Zsigmondy sétány 1.",
+        lat: 45.8505169,
+        lon: 18.239864,
+        phone: "+36 72 580 943",
+        website: "https://kk.pte.hu/hu/klinikai-kozpont-betegellato-egysegek/korhazi-betegellato-egysegek/harkanyi-termal-rehabilitacios",
+        addressVerified: true,
+        coordinatesVerified: false,
+        sourceUrls: [
+            "https://kk.pte.hu/hu/klinikai-kozpont-betegellato-egysegek/korhazi-betegellato-egysegek/harkanyi-termal-rehabilitacios",
+            "https://www.openstreetmap.org/search?query=7815%20Hark%C3%A1ny%20Zsigmondy%20s%C3%A9t%C3%A1ny%201"
+        ],
+        lastVerified: "2026-05-14"
+    }],
     ["kalocsa-csajda-uszoda-es-gyogyfurdo", {
         status: "temporarily_closed",
         closedNote: "Felújítás miatt zárva. Várható nyitás 2027. augusztus.",

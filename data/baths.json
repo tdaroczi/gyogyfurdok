@@ -828,8 +828,8 @@
     "county": "Borsod-Abaúj-Zemplén",
     "sourceCounty": "Borsod-A.-Z.",
     "address": "3400 Mezőkövesd, Napfürdő út 2.",
-    "lat": 47.809167,
-    "lon": 20.589167,
+    "lat": 47.793977,
+    "lon": 20.523484,
     "price": 4900,
     "priceLabel": "4900 Ft",
     "priceMin": 4900,
@@ -846,32 +846,35 @@
       "reumatológia"
     ],
     "description": "Kénes, magas ásványianyag gyógyvíz, fő javallat: Bőrbetegségek, reumatológia.",
-    "website": "",
-    "phone": "",
-    "sourceUrls": [],
-    "lastVerified": "",
-    "addressVerified": false,
-    "coordinatesVerified": false,
+    "website": "https://zsory-furdo.hu",
+    "phone": "+36 49 412 844",
+    "sourceUrls": [
+      "https://zsory-furdo.hu/kapcsolat/"
+    ],
+    "lastVerified": "2026-05-14",
+    "addressVerified": true,
+    "coordinatesVerified": true,
     "statusVerified": false,
-    "dataQuality": "imported_unverified",
-    "verifiedFields": [],
-    "needsReview": [
+    "dataQuality": "verified_location",
+    "verifiedFields": [
       "address",
       "coordinates",
       "website",
-      "phone",
+      "phone"
+    ],
+    "needsReview": [
       "openingHours"
     ]
   },
   {
     "id": "barlang-es-gyogyfurdo-ellipsum",
-    "name": "Barlang és Gyógyfürdő (Ellipsum)",
+    "name": "Miskolctapolca Barlangfürdő",
     "settlement": "Miskolctapolca",
     "county": "Borsod-Abaúj-Zemplén",
     "sourceCounty": "Borsod-A.-Z.",
     "address": "3519 Miskolctapolca, Pazár István sétány 1.",
-    "lat": 48.077778,
-    "lon": 20.768056,
+    "lat": 48.0602362,
+    "lon": 20.7467384,
     "price": 6900,
     "priceLabel": "6900 Ft",
     "priceMin": 6900,
@@ -888,32 +891,35 @@
       "mozgásszervi"
     ],
     "description": "Karsztvíz (egyedi mikroklíma) gyógyvíz, fő javallat: Légzőszervi, mozgásszervi.",
-    "website": "",
-    "phone": "",
-    "sourceUrls": [],
-    "lastVerified": "",
-    "addressVerified": false,
-    "coordinatesVerified": false,
+    "website": "https://barlangfurdo.hu",
+    "phone": "+36 46 560 030",
+    "sourceUrls": [
+      "https://barlangfurdo.hu/kapcsolat"
+    ],
+    "lastVerified": "2026-05-14",
+    "addressVerified": true,
+    "coordinatesVerified": true,
     "statusVerified": false,
-    "dataQuality": "imported_unverified",
-    "verifiedFields": [],
-    "needsReview": [
+    "dataQuality": "verified_location",
+    "verifiedFields": [
       "address",
       "coordinates",
       "website",
-      "phone",
+      "phone"
+    ],
+    "needsReview": [
       "openingHours"
     ]
   },
   {
     "id": "gyogyfurdo-tiszaujvaros",
-    "name": "Gyógyfürdő Tiszaújváros",
+    "name": "Tiszaújvárosi Gyógy- és Strandfürdő",
     "settlement": "Tiszaújváros",
     "county": "Borsod-Abaúj-Zemplén",
     "sourceCounty": "Borsod-A.-Z.",
-    "address": "3580 Tiszaújváros, Termál krt. 1.",
-    "lat": 47.925278,
-    "lon": 21.048056,
+    "address": "3580 Tiszaújváros, Szederkényi út 12.",
+    "lat": 47.9315667,
+    "lon": 21.0491717,
     "price": 4500,
     "priceLabel": "4500 Ft",
     "priceMin": 4500,
@@ -930,20 +936,24 @@
       "urológiai"
     ],
     "description": "Alkáli-kloridos, hidrogénkarbonátos, jódos, brómos gyógyvíz, fő javallat: Nőgyógyászati, urológiai.",
-    "website": "",
-    "phone": "",
-    "sourceUrls": [],
-    "lastVerified": "",
-    "addressVerified": false,
-    "coordinatesVerified": false,
+    "website": "https://termal.tiszaujvaros.hu",
+    "phone": "+36 49 540 460",
+    "sourceUrls": [
+      "https://termal.tiszaujvaros.hu",
+      "https://www.openstreetmap.org/search?query=Tisza%C3%BAjv%C3%A1rosi%20Gy%C3%B3gy-%20%C3%A9s%20Strandf%C3%BCrd%C5%91%20Szederk%C3%A9nyi%20%C3%BAt%2012"
+    ],
+    "lastVerified": "2026-05-14",
+    "addressVerified": true,
+    "coordinatesVerified": true,
     "statusVerified": false,
-    "dataQuality": "imported_unverified",
-    "verifiedFields": [],
-    "needsReview": [
+    "dataQuality": "verified_location",
+    "verifiedFields": [
       "address",
       "coordinates",
       "website",
-      "phone",
+      "phone"
+    ],
+    "needsReview": [
       "openingHours"
     ]
   },
@@ -953,9 +963,9 @@
     "settlement": "Bogács",
     "county": "Borsod-Abaúj-Zemplén",
     "sourceCounty": "Borsod-A.-Z.",
-    "address": "3412 Bogács, Fürdő út 1.",
-    "lat": 47.886111,
-    "lon": 20.536111,
+    "address": "3412 Bogács, Dózsa György u. 16.",
+    "lat": 47.9092683,
+    "lon": 20.5280165,
     "price": 3800,
     "priceLabel": "3800 Ft",
     "priceMin": 3800,
@@ -971,20 +981,24 @@
       "Mozgásszervi degenerációk"
     ],
     "description": "(Ca, Mg)HCO3 vagy (Na, Ca)HCO3 gyógyvíz, fő javallat: Mozgásszervi degenerációk.",
-    "website": "",
-    "phone": "",
-    "sourceUrls": [],
-    "lastVerified": "",
-    "addressVerified": false,
-    "coordinatesVerified": false,
+    "website": "https://bogacsitermalfurdo.hu",
+    "phone": "+36 49 534 410",
+    "sourceUrls": [
+      "https://bogacsitermalfurdo.hu",
+      "https://www.openstreetmap.org/search?query=Bog%C3%A1csi%20Gy%C3%B3gy-%20%C3%A9s%20Strandf%C3%BCrd%C5%91%20D%C3%B3zsa%20Gy%C3%B6rgy%20u.%2016"
+    ],
+    "lastVerified": "2026-05-14",
+    "addressVerified": true,
+    "coordinatesVerified": true,
     "statusVerified": false,
-    "dataQuality": "imported_unverified",
-    "verifiedFields": [],
-    "needsReview": [
+    "dataQuality": "verified_location",
+    "verifiedFields": [
       "address",
       "coordinates",
       "website",
-      "phone",
+      "phone"
+    ],
+    "needsReview": [
       "openingHours"
     ]
   },

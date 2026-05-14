@@ -180,6 +180,62 @@ const MANUAL_OVERRIDES = new Map([
         ],
         lastVerified: "2026-05-14"
     }],
+    ["zsory-gyogy-es-strandfurdo", {
+        address: "3400 Mezőkövesd, Napfürdő út 2.",
+        lat: 47.793977,
+        lon: 20.523484,
+        phone: "+36 49 412 844",
+        website: "https://zsory-furdo.hu",
+        addressVerified: true,
+        coordinatesVerified: true,
+        sourceUrls: [
+            "https://zsory-furdo.hu/kapcsolat/"
+        ],
+        lastVerified: "2026-05-14"
+    }],
+    ["barlang-es-gyogyfurdo-ellipsum", {
+        name: "Miskolctapolca Barlangfürdő",
+        address: "3519 Miskolctapolca, Pazár István sétány 1.",
+        lat: 48.0602362,
+        lon: 20.7467384,
+        phone: "+36 46 560 030",
+        website: "https://barlangfurdo.hu",
+        addressVerified: true,
+        coordinatesVerified: true,
+        sourceUrls: [
+            "https://barlangfurdo.hu/kapcsolat"
+        ],
+        lastVerified: "2026-05-14"
+    }],
+    ["gyogyfurdo-tiszaujvaros", {
+        name: "Tiszaújvárosi Gyógy- és Strandfürdő",
+        address: "3580 Tiszaújváros, Szederkényi út 12.",
+        lat: 47.9315667,
+        lon: 21.0491717,
+        phone: "+36 49 540 460",
+        website: "https://termal.tiszaujvaros.hu",
+        addressVerified: true,
+        coordinatesVerified: true,
+        sourceUrls: [
+            "https://termal.tiszaujvaros.hu",
+            "https://www.openstreetmap.org/search?query=Tisza%C3%BAjv%C3%A1rosi%20Gy%C3%B3gy-%20%C3%A9s%20Strandf%C3%BCrd%C5%91%20Szederk%C3%A9nyi%20%C3%BAt%2012"
+        ],
+        lastVerified: "2026-05-14"
+    }],
+    ["bogacsi-gyogy-es-strandfurdo", {
+        address: "3412 Bogács, Dózsa György u. 16.",
+        lat: 47.9092683,
+        lon: 20.5280165,
+        phone: "+36 49 534 410",
+        website: "https://bogacsitermalfurdo.hu",
+        addressVerified: true,
+        coordinatesVerified: true,
+        sourceUrls: [
+            "https://bogacsitermalfurdo.hu",
+            "https://www.openstreetmap.org/search?query=Bog%C3%A1csi%20Gy%C3%B3gy-%20%C3%A9s%20Strandf%C3%BCrd%C5%91%20D%C3%B3zsa%20Gy%C3%B6rgy%20u.%2016"
+        ],
+        lastVerified: "2026-05-14"
+    }],
     ["hullam-uszoda-strand-es-gyogyfurdo", {
         name: "Hullámfürdő",
         address: "7623 Pécs, Szendrey Júlia u. 7.",

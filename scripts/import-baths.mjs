@@ -106,10 +106,12 @@ const MANUAL_OVERRIDES = new Map([
         lon: 21.1034991,
         phone: "+36 66 549 800",
         website: "https://arpadfurdo.hu",
+        openingHours: "Hétfő: 06:00 - 20:00; Kedd: 06:00 - 20:00; Szerda: 06:00 - 20:00; Csütörtök: 06:00 - 20:00; Péntek: 06:00 - 20:00; Szombat: 06:00 - 20:00; Vasárnap: 06:00 - 20:00",
         addressVerified: true,
         coordinatesVerified: true,
         sourceUrls: [
             "https://arpadfurdo.hu",
+            "https://arpadfurdo.hu/nyitvatartas/",
             "https://www.openstreetmap.org/search?query=5600%20B%C3%A9k%C3%A9scsaba%20%C3%81rp%C3%A1d%20sor%203"
         ],
         lastVerified: "2026-05-14"
@@ -120,10 +122,12 @@ const MANUAL_OVERRIDES = new Map([
         lon: 21.2846534,
         phone: "+36 66 561 350",
         website: "https://varfurdo.hu",
+        openingHours: "Hétfő: 08:00 - 19:00; Kedd: 08:00 - 19:00; Szerda: 08:00 - 19:00; Csütörtök: 08:00 - 19:00; Péntek: 08:00 - 19:00; Szombat: 08:00 - 19:00; Vasárnap: 08:00 - 19:00",
         addressVerified: true,
         coordinatesVerified: true,
         sourceUrls: [
             "https://varfurdo.hu/kapcsolat/",
+            "https://varfurdo.hu/gyulai-varfurdo-nyitvatartas-m230",
             "https://www.openstreetmap.org/search?query=5700%20Gyula%20V%C3%A1rkert%20utca%202%20Gyulai%20V%C3%A1rf%C3%BCrd%C5%91"
         ],
         lastVerified: "2026-05-14"
@@ -135,10 +139,12 @@ const MANUAL_OVERRIDES = new Map([
         lon: 20.8383636,
         phone: "+36 66 386 039",
         website: "https://ligetfurdo.hu",
+        openingHours: "Hétfő: 09:30 - 20:00; Kedd: 09:30 - 20:00; Szerda: 09:30 - 20:00; Csütörtök: 09:30 - 20:00; Péntek: 09:30 - 20:00; Szombat: 09:30 - 20:00; Vasárnap: 09:30 - 20:00",
         addressVerified: true,
         coordinatesVerified: true,
         sourceUrls: [
             "https://ligetfurdo.hu/kapcsolat/",
+            "https://ligetfurdo.hu/",
             "https://www.openstreetmap.org/search?query=Gyomaendr%C5%91d%20Liget%20f%C3%BCrd%C5%91"
         ],
         lastVerified: "2026-05-14"
@@ -150,10 +156,12 @@ const MANUAL_OVERRIDES = new Map([
         lon: 20.62753,
         phone: "+36 68 512 260",
         website: "https://gyoparosfurdo-oroshaza.hu",
+        openingHours: "Hétfő: 07:00 - 19:00; Kedd: 07:00 - 19:00; Szerda: 07:00 - 19:00; Csütörtök: 07:00 - 19:00; Péntek: 07:00 - 19:00; Szombat: 09:00 - 20:00; Vasárnap: 09:00 - 20:00",
         addressVerified: true,
         coordinatesVerified: true,
         sourceUrls: [
             "https://gyoparosfurdo-oroshaza.hu/kapcsolat/",
+            "https://gyoparosfurdo-oroshaza.hu/gyoparosfurdo/nyitvatartas",
             "https://www.openstreetmap.org/search?query=5904%20Gyop%C3%A1rosf%C3%BCrd%C5%91%20Fasor%20utca%203"
         ],
         lastVerified: "2026-05-14"
@@ -165,10 +173,12 @@ const MANUAL_OVERRIDES = new Map([
         lon: 20.5490891,
         phone: "+36 66 311 684",
         website: "https://szarvasigyogyfurdo.hu",
+        openingHours: "Hétfő: 14:00 - 20:00; Kedd: 10:00 - 20:00; Szerda: 10:00 - 21:00; Csütörtök: 10:00 - 20:00; Péntek: 10:00 - 22:00; Szombat: 10:00 - 20:00; Vasárnap: 10:00 - 20:00",
         addressVerified: true,
         coordinatesVerified: true,
         sourceUrls: [
             "https://szarvasigyogyfurdo.hu",
+            "https://szarvasigyogyfurdo.hu/nyitvatartas/",
             "https://www.openstreetmap.org/search?query=5540%20Szarvas%20Kossuth%20Lajos%20utca%2023%20Szent%20Kl%C3%A1ra%20Gy%C3%B3gyf%C3%BCrd%C5%91"
         ],
         lastVerified: "2026-05-14"
@@ -180,10 +190,12 @@ const MANUAL_OVERRIDES = new Map([
         lon: 21.140812,
         phone: "+36 66 411 022",
         website: "https://bekesirendelo.hu/gyogyfurdo/",
+        openingHours: "Hétfő: 07:00 - 15:00; Kedd: 07:00 - 15:00; Szerda: 07:00 - 20:00; Csütörtök: 07:00 - 15:00; Péntek: 07:00 - 20:00; Szombat: zárva; Vasárnap: zárva",
         addressVerified: true,
         coordinatesVerified: true,
         sourceUrls: [
             "https://bekesirendelo.hu/gyogyfurdo/",
+            "https://bekesirendelo.hu/nyitvatartas/",
             "https://www.openstreetmap.org/search?query=5630%20B%C3%A9k%C3%A9s%20K%C5%91r%C3%B6si%20Csoma%20S%C3%A1ndor%20utca%206-14"
         ],
         lastVerified: "2026-05-14"

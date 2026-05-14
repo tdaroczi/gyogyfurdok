@@ -41,9 +41,11 @@ const MANUAL_OVERRIDES = new Map([
         lon: 19.6658157,
         phone: "+36 76 500 320",
         website: "https://kecskemetifurdo.hu",
+        openingHours: "Hétfő: 06:00 - 20:30; Kedd: 06:00 - 20:30; Szerda: 06:00 - 20:30; Csütörtök: 06:00 - 20:30; Péntek: 06:00 - 20:30; Szombat: 06:00 - 20:30; Vasárnap: 06:00 - 20:30",
         addressVerified: true,
         coordinatesVerified: true,
         sourceUrls: [
+            "https://kecskemetifurdo.hu/nyitvatartas/",
             "https://kecskemetifurdo.hu/strand/strand-kapcsolat/",
             "https://www.openstreetmap.org/search?query=Kecskem%C3%A9ti%20F%C3%BCrd%C5%91%20Csabay%20G%C3%A9za%20k%C3%B6r%C3%BAt%205"
         ],
@@ -56,10 +58,12 @@ const MANUAL_OVERRIDES = new Map([
         lon: 19.4700605,
         phone: "+36 20 310 5155",
         website: "https://halasthermal.hu",
+        openingHours: "Hétfő: 09:00 - 20:00; Kedd: 09:00 - 20:00; Szerda: 09:00 - 20:00; Csütörtök: 09:00 - 20:00; Péntek: 09:00 - 20:00; Szombat: 09:00 - 20:00; Vasárnap: 09:00 - 20:00",
         addressVerified: true,
         coordinatesVerified: true,
         sourceUrls: [
             "https://halasthermal.hu/kapcsolat/",
+            "https://www.termalfurdo.hu/furdo/kiskunhalasi-termal-gyogyfurdo-es-strand-123",
             "https://www.openstreetmap.org/search?query=Kiskunhalasi%20Term%C3%A1l%20Gy%C3%B3gyf%C3%BCrd%C5%91%20Nagy%20Szeder%20Istv%C3%A1n%20utca%201"
         ],
         lastVerified: "2026-05-14"
@@ -70,10 +74,12 @@ const MANUAL_OVERRIDES = new Map([
         lon: 19.749046,
         phone: "+36 77 481 052",
         website: "https://jonathermal.hu",
+        openingHours: "Hétfő: 09:00 - 19:00; Kedd: 09:00 - 19:00; Szerda: 09:00 - 19:00; Csütörtök: 09:00 - 19:00; Péntek: 09:00 - 19:00; Szombat: 09:00 - 19:00; Vasárnap: 09:00 - 19:00",
         addressVerified: true,
         coordinatesVerified: true,
         sourceUrls: [
             "https://jonathermal.hu/kapcsolat",
+            "https://jonathermal.hu/nyitvatartas/",
             "https://www.openstreetmap.org/search?query=Jonatherm%C3%A1l%20Kiskunmajsa"
         ],
         lastVerified: "2026-05-14"
@@ -84,10 +90,12 @@ const MANUAL_OVERRIDES = new Map([
         lon: 20.1224787,
         phone: "+36 76 541 100",
         website: "https://www.barackresort.hu",
+        openingHours: "Hétfő: 09:00 - 20:00; Kedd: 09:00 - 20:00; Szerda: 09:00 - 20:00; Csütörtök: 09:00 - 20:00; Péntek: 09:00 - 20:00; Szombat: 09:00 - 20:00; Vasárnap: 09:00 - 20:00",
         addressVerified: true,
         coordinatesVerified: true,
         sourceUrls: [
             "https://www.barackresort.hu/kapcsolat/",
+            "https://barackresort.hu/nyitvatartas",
             "https://www.openstreetmap.org/search?query=Barack%20Thermal%20Resort%20Tiszak%C3%A9cske"
         ],
         lastVerified: "2026-05-14"
@@ -917,16 +925,20 @@ const MANUAL_OVERRIDES = new Map([
     }],
     ["kalocsa-csajda-uszoda-es-gyogyfurdo", {
         address: "6300 Kalocsa, Csajda u. 1.",
+        lat: 46.5325371,
+        lon: 18.9894075,
         phone: "+36 78 461 075",
         website: "https://www.kalocsavagyon.hu/termekeink-szolgaltatasaink/uszoda",
         addressVerified: true,
+        coordinatesVerified: true,
         statusVerified: true,
         status: "temporarily_closed",
         closedNote: "Felújítás miatt zárva. Várható nyitás 2027. augusztus.",
         openingHours: "",
         sourceUrls: [
             "https://www.kalocsavagyon.hu/termekeink-szolgaltatasaink/uszoda",
-            "https://www.kalocsavagyon.hu/csajda-gyogyfurdo-energetikai-fejlesztese/"
+            "https://www.kalocsavagyon.hu/csajda-gyogyfurdo-energetikai-fejlesztese/",
+            "https://www.openstreetmap.org/search?query=6300%20Kalocsa%20Csajda%20utca%201"
         ],
         lastVerified: "2026-05-14"
     }],

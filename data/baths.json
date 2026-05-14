@@ -6,8 +6,8 @@
     "county": "Bács-Kiskun",
     "sourceCounty": "Bács-Kiskun",
     "address": "6300 Kalocsa, Csajda u. 1.",
-    "lat": 46.52989,
-    "lon": 18.97987,
+    "lat": 46.5325371,
+    "lon": 18.9894075,
     "price": 2500,
     "priceLabel": "2500 Ft",
     "priceMin": 2500,
@@ -27,23 +27,23 @@
     "phone": "+36 78 461 075",
     "sourceUrls": [
       "https://www.kalocsavagyon.hu/termekeink-szolgaltatasaink/uszoda",
-      "https://www.kalocsavagyon.hu/csajda-gyogyfurdo-energetikai-fejlesztese/"
+      "https://www.kalocsavagyon.hu/csajda-gyogyfurdo-energetikai-fejlesztese/",
+      "https://www.openstreetmap.org/search?query=6300%20Kalocsa%20Csajda%20utca%201"
     ],
     "lastVerified": "2026-05-14",
     "addressVerified": true,
-    "coordinatesVerified": false,
+    "coordinatesVerified": true,
     "statusVerified": true,
-    "dataQuality": "imported_unverified",
+    "dataQuality": "verified_location",
     "verifiedFields": [
       "address",
+      "coordinates",
       "status",
       "website",
       "phone",
       "openingStatus"
     ],
-    "needsReview": [
-      "coordinates"
-    ]
+    "needsReview": []
   },
   {
     "id": "kecskemeti-furdo",
@@ -60,7 +60,7 @@
     "priceMax": 4900,
     "rating": 4.4,
     "ratingLabel": "4.4",
-    "openingHours": "",
+    "openingHours": "Hétfő: 06:00 - 20:30; Kedd: 06:00 - 20:30; Szerda: 06:00 - 20:30; Csütörtök: 06:00 - 20:30; Péntek: 06:00 - 20:30; Szombat: 06:00 - 20:30; Vasárnap: 06:00 - 20:30",
     "status": "unknown",
     "closedNote": "",
     "waterComposition": "Nátrium-kloridos, hidrogén-karbonátos",
@@ -72,6 +72,7 @@
     "website": "https://kecskemetifurdo.hu",
     "phone": "+36 76 500 320",
     "sourceUrls": [
+      "https://kecskemetifurdo.hu/nyitvatartas/",
       "https://kecskemetifurdo.hu/strand/strand-kapcsolat/",
       "https://www.openstreetmap.org/search?query=Kecskem%C3%A9ti%20F%C3%BCrd%C5%91%20Csabay%20G%C3%A9za%20k%C3%B6r%C3%BAt%205"
     ],
@@ -84,11 +85,10 @@
       "address",
       "coordinates",
       "website",
-      "phone"
-    ],
-    "needsReview": [
+      "phone",
       "openingHours"
-    ]
+    ],
+    "needsReview": []
   },
   {
     "id": "korhaz-rendelointezet-gyogyfurdo",
@@ -151,7 +151,7 @@
     "priceMax": 3500,
     "rating": 4.3,
     "ratingLabel": "4.3",
-    "openingHours": "",
+    "openingHours": "Hétfő: 09:00 - 20:00; Kedd: 09:00 - 20:00; Szerda: 09:00 - 20:00; Csütörtök: 09:00 - 20:00; Péntek: 09:00 - 20:00; Szombat: 09:00 - 20:00; Vasárnap: 09:00 - 20:00",
     "status": "unknown",
     "closedNote": "",
     "waterComposition": "Nátrium-kloridos, hidrogén-karbonátos, jódos",
@@ -164,6 +164,7 @@
     "phone": "+36 20 310 5155",
     "sourceUrls": [
       "https://halasthermal.hu/kapcsolat/",
+      "https://www.termalfurdo.hu/furdo/kiskunhalasi-termal-gyogyfurdo-es-strand-123",
       "https://www.openstreetmap.org/search?query=Kiskunhalasi%20Term%C3%A1l%20Gy%C3%B3gyf%C3%BCrd%C5%91%20Nagy%20Szeder%20Istv%C3%A1n%20utca%201"
     ],
     "lastVerified": "2026-05-14",
@@ -175,11 +176,10 @@
       "address",
       "coordinates",
       "website",
-      "phone"
-    ],
-    "needsReview": [
+      "phone",
       "openingHours"
-    ]
+    ],
+    "needsReview": []
   },
   {
     "id": "jonathermal-gyogy-es-elmenyfurdo",
@@ -196,7 +196,7 @@
     "priceMax": 4500,
     "rating": 4.4,
     "ratingLabel": "4.4",
-    "openingHours": "",
+    "openingHours": "Hétfő: 09:00 - 19:00; Kedd: 09:00 - 19:00; Szerda: 09:00 - 19:00; Csütörtök: 09:00 - 19:00; Péntek: 09:00 - 19:00; Szombat: 09:00 - 19:00; Vasárnap: 09:00 - 19:00",
     "status": "unknown",
     "closedNote": "",
     "waterComposition": "Nátrium-kloridos, hidrogén-karbonátos, jódos",
@@ -210,6 +210,7 @@
     "phone": "+36 77 481 052",
     "sourceUrls": [
       "https://jonathermal.hu/kapcsolat",
+      "https://jonathermal.hu/nyitvatartas/",
       "https://www.openstreetmap.org/search?query=Jonatherm%C3%A1l%20Kiskunmajsa"
     ],
     "lastVerified": "2026-05-14",
@@ -221,11 +222,10 @@
       "address",
       "coordinates",
       "website",
-      "phone"
-    ],
-    "needsReview": [
+      "phone",
       "openingHours"
-    ]
+    ],
+    "needsReview": []
   },
   {
     "id": "barack-thermal-resort",
@@ -242,7 +242,7 @@
     "priceMax": 5900,
     "rating": 4.5,
     "ratingLabel": "4.5",
-    "openingHours": "",
+    "openingHours": "Hétfő: 09:00 - 20:00; Kedd: 09:00 - 20:00; Szerda: 09:00 - 20:00; Csütörtök: 09:00 - 20:00; Péntek: 09:00 - 20:00; Szombat: 09:00 - 20:00; Vasárnap: 09:00 - 20:00",
     "status": "unknown",
     "closedNote": "",
     "waterComposition": "Nátrium-kloridos, hidrogén-karbonátos, jódos",
@@ -256,6 +256,7 @@
     "phone": "+36 76 541 100",
     "sourceUrls": [
       "https://www.barackresort.hu/kapcsolat/",
+      "https://barackresort.hu/nyitvatartas",
       "https://www.openstreetmap.org/search?query=Barack%20Thermal%20Resort%20Tiszak%C3%A9cske"
     ],
     "lastVerified": "2026-05-14",
@@ -267,11 +268,10 @@
       "address",
       "coordinates",
       "website",
-      "phone"
-    ],
-    "needsReview": [
+      "phone",
       "openingHours"
-    ]
+    ],
+    "needsReview": []
   },
   {
     "id": "hullam-uszoda-strand-es-gyogyfurdo",

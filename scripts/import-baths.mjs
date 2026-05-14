@@ -21,15 +21,31 @@ const COUNTY_NAMES = new Map([
 ]);
 
 const MANUAL_OVERRIDES = new Map([
+    ["korhaz-rendelointezet-gyogyfurdo", {
+        name: "Kiskunfélegyházi Városi Kórház-Rendelőintézet Gyógyfürdő és Rehabilitációs Központ",
+        address: "6100 Kiskunfélegyháza, Fadrusz János u. 4.",
+        lat: 46.716798,
+        lon: 19.844055,
+        phone: "+36 76 463 222",
+        website: "https://www.kkfhaza-korhaz.hu",
+        addressVerified: true,
+        coordinatesVerified: true,
+        sourceUrls: [
+            "https://www.tudakozo.net/index.php?hid=3890&main=main_details"
+        ],
+        lastVerified: "2026-05-14"
+    }],
     ["kalocsa-csajda-uszoda-es-gyogyfurdo", {
         status: "temporarily_closed",
         closedNote: "Felújítás miatt zárva. Várható nyitás 2027. augusztus.",
-        openingHours: ""
+        openingHours: "",
+        statusVerified: true
     }],
     ["racz-gyogyfurdo", {
         status: "closed",
         closedNote: "Jelenleg nem üzemel.",
         openingHours: "",
+        statusVerified: true,
         medicalIndications: "",
         indications: [],
         description: "Jelenleg nem üzemel."
@@ -131,6 +147,47 @@ function normalizeCounty(value) {
     return COUNTY_NAMES.get(value) ?? value;
 }
 
+function hasKnownValue(value) {
+    if (value === null || value === undefined) return false;
+    const normalized = String(value).trim().toLowerCase();
+    return normalized !== "" && normalized !== "n/a";
+}
+
+function buildQuality(bath) {
+    const verifiedFields = [];
+    const needsReview = [];
+
+    if (bath.addressVerified) verifiedFields.push("address");
+    else needsReview.push("address");
+
+    if (bath.coordinatesVerified) verifiedFields.push("coordinates");
+    else needsReview.push("coordinates");
+
+    if (bath.statusVerified) verifiedFields.push("status");
+
+    if (hasKnownValue(bath.website)) verifiedFields.push("website");
+    else needsReview.push("website");
+
+    if (hasKnownValue(bath.phone)) verifiedFields.push("phone");
+    else needsReview.push("phone");
+
+    if (hasKnownValue(bath.openingHours)) verifiedFields.push("openingHours");
+    else needsReview.push("openingHours");
+
+    if (!hasKnownValue(bath.priceLabel)) needsReview.push("price");
+    if (bath.rating === null) needsReview.push("rating");
+
+    const dataQuality = bath.addressVerified && bath.coordinatesVerified
+        ? "verified_location"
+        : "imported_unverified";
+
+    return {
+        dataQuality,
+        verifiedFields,
+        needsReview
+    };
+}
+
 function buildDescription(bath) {
     const parts = [];
     if (bath.waterComposition) parts.push(`${bath.waterComposition} gyógyvíz`);
@@ -205,12 +262,19 @@ function parseBath(row, lineNumber, warnings) {
         website: "",
         phone: "",
         sourceUrls: [],
-        lastVerified: ""
+        lastVerified: "",
+        addressVerified: false,
+        coordinatesVerified: false,
+        statusVerified: false,
+        dataQuality: "imported_unverified",
+        verifiedFields: [],
+        needsReview: []
     };
 
     const manualOverride = MANUAL_OVERRIDES.get(id) ?? {};
     Object.assign(bath, manualOverride);
     bath.description = manualOverride.description ?? buildDescription(bath);
+    Object.assign(bath, buildQuality(bath));
 
     if (!waterComposition) warnings.push({ line: lineNumber, type: "missing_water_composition", name });
     if (!medicalIndications) warnings.push({ line: lineNumber, type: "missing_medical_indications", name });
@@ -234,6 +298,33 @@ for (const duplicateId of new Set(duplicateIds)) {
     warnings.push({ type: "duplicate_id", id: duplicateId });
 }
 
+const duplicateCoordinates = new Map();
+baths.forEach((bath) => {
+    const key = `${bath.lat.toFixed(6)},${bath.lon.toFixed(6)}`;
+    duplicateCoordinates.set(key, [...(duplicateCoordinates.get(key) ?? []), bath.id]);
+});
+
+const reviewQueue = baths
+    .filter((bath) => bath.needsReview.length > 0)
+    .map((bath) => ({
+        id: bath.id,
+        name: bath.name,
+        settlement: bath.settlement,
+        county: bath.county,
+        dataQuality: bath.dataQuality,
+        needsReview: bath.needsReview,
+        lastVerified: bath.lastVerified
+    }))
+    .sort((a, b) => {
+        if (a.dataQuality !== b.dataQuality) {
+            return a.dataQuality === "imported_unverified" ? -1 : 1;
+        }
+        if (a.needsReview.length !== b.needsReview.length) {
+            return b.needsReview.length - a.needsReview.length;
+        }
+        return `${a.county} ${a.settlement} ${a.name}`.localeCompare(`${b.county} ${b.settlement} ${b.name}`, "hu");
+    });
+
 const report = {
     generatedAt: new Date().toISOString(),
     source: path.relative(ROOT, SOURCE_PATH),
@@ -252,6 +343,20 @@ const report = {
         website: baths.filter((bath) => !bath.website).length,
         phone: baths.filter((bath) => !bath.phone).length
     },
+    quality: {
+        verifiedLocation: baths.filter((bath) => bath.dataQuality === "verified_location").length,
+        importedUnverified: baths.filter((bath) => bath.dataQuality === "imported_unverified").length,
+        addressVerified: baths.filter((bath) => bath.addressVerified).length,
+        coordinatesVerified: baths.filter((bath) => bath.coordinatesVerified).length,
+        statusVerified: baths.filter((bath) => bath.statusVerified).length,
+        reviewQueue: reviewQueue.length
+    },
+    duplicateCoordinates: Object.fromEntries(
+        [...duplicateCoordinates.entries()]
+            .filter(([, ids]) => ids.length > 1)
+            .sort(([a], [b]) => a.localeCompare(b))
+    ),
+    reviewQueue,
     warnings
 };
 

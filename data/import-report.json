@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-05-13T19:07:10.284Z",
+  "generatedAt": "2026-05-14T06:29:05.095Z",
   "source": "data/furdok_kesz.csv",
   "header": [
     "Megye",
@@ -40,9 +40,1325 @@
     "rating": 4,
     "medicalIndications": 2,
     "openingHours": 86,
-    "website": 86,
-    "phone": 86
+    "website": 85,
+    "phone": 85
   },
+  "quality": {
+    "verifiedLocation": 1,
+    "importedUnverified": 85,
+    "addressVerified": 1,
+    "coordinatesVerified": 1,
+    "statusVerified": 2,
+    "reviewQueue": 86
+  },
+  "duplicateCoordinates": {
+    "45.860000,18.240000": [
+      "harkanyi-gyogy-es-strandfurdo",
+      "termal-rehabilitacios-centrum"
+    ],
+    "46.069000,18.205000": [
+      "hullam-uszoda-strand-es-gyogyfurdo",
+      "eva-gyogyhaz"
+    ]
+  },
+  "reviewQueue": [
+    {
+      "id": "termal-rehabilitacios-centrum",
+      "name": "Termál Rehabilitációs Centrum",
+      "settlement": "Harkány",
+      "county": "Baranya",
+      "dataQuality": "imported_unverified",
+      "needsReview": [
+        "address",
+        "coordinates",
+        "website",
+        "phone",
+        "openingHours",
+        "price",
+        "rating"
+      ],
+      "lastVerified": ""
+    },
+    {
+      "id": "eva-gyogyhaz",
+      "name": "Éva Gyógyház",
+      "settlement": "Pécs",
+      "county": "Baranya",
+      "dataQuality": "imported_unverified",
+      "needsReview": [
+        "address",
+        "coordinates",
+        "website",
+        "phone",
+        "openingHours",
+        "price",
+        "rating"
+      ],
+      "lastVerified": ""
+    },
+    {
+      "id": "barathegyi-gyogyhaz-gyogyfurdo",
+      "name": "Baráthegyi Gyógyház Gyógyfürdő",
+      "settlement": "Pécsvárad",
+      "county": "Baranya",
+      "dataQuality": "imported_unverified",
+      "needsReview": [
+        "address",
+        "coordinates",
+        "website",
+        "phone",
+        "openingHours",
+        "price",
+        "rating"
+      ],
+      "lastVerified": ""
+    },
+    {
+      "id": "racz-gyogyfurdo",
+      "name": "Rácz Gyógyfürdő",
+      "settlement": "Budapest",
+      "county": "Budapest",
+      "dataQuality": "imported_unverified",
+      "needsReview": [
+        "address",
+        "coordinates",
+        "website",
+        "phone",
+        "openingHours",
+        "price"
+      ],
+      "lastVerified": ""
+    },
+    {
+      "id": "allami-gyogyfurdo-korhaz",
+      "name": "Állami Gyógyfürdő Kórház",
+      "settlement": "Parádfürdő",
+      "county": "Heves",
+      "dataQuality": "imported_unverified",
+      "needsReview": [
+        "address",
+        "coordinates",
+        "website",
+        "phone",
+        "openingHours",
+        "price"
+      ],
+      "lastVerified": ""
+    },
+    {
+      "id": "kalocsa-csajda-uszoda-es-gyogyfurdo",
+      "name": "Kalocsa Csajda-Uszoda és Gyógyfürdő",
+      "settlement": "Kalocsa",
+      "county": "Bács-Kiskun",
+      "dataQuality": "imported_unverified",
+      "needsReview": [
+        "address",
+        "coordinates",
+        "website",
+        "phone",
+        "openingHours"
+      ],
+      "lastVerified": ""
+    },
+    {
+      "id": "kecskemeti-furdo",
+      "name": "Kecskeméti Fürdő",
+      "settlement": "Kecskemét",
+      "county": "Bács-Kiskun",
+      "dataQuality": "imported_unverified",
+      "needsReview": [
+        "address",
+        "coordinates",
+        "website",
+        "phone",
+        "openingHours"
+      ],
+      "lastVerified": ""
+    },
+    {
+      "id": "halasthermal-gyogyfurdo",
+      "name": "Halasthermál Gyógyfürdő",
+      "settlement": "Kiskunhalas",
+      "county": "Bács-Kiskun",
+      "dataQuality": "imported_unverified",
+      "needsReview": [
+        "address",
+        "coordinates",
+        "website",
+        "phone",
+        "openingHours"
+      ],
+      "lastVerified": ""
+    },
+    {
+      "id": "jonathermal-gyogy-es-elmenyfurdo",
+      "name": "Jonathermál Gyógy- és Élményfürdő",
+      "settlement": "Kiskunmajsa",
+      "county": "Bács-Kiskun",
+      "dataQuality": "imported_unverified",
+      "needsReview": [
+        "address",
+        "coordinates",
+        "website",
+        "phone",
+        "openingHours"
+      ],
+      "lastVerified": ""
+    },
+    {
+      "id": "barack-thermal-resort",
+      "name": "Barack Thermal Resort",
+      "settlement": "Tiszakécske",
+      "county": "Bács-Kiskun",
+      "dataQuality": "imported_unverified",
+      "needsReview": [
+        "address",
+        "coordinates",
+        "website",
+        "phone",
+        "openingHours"
+      ],
+      "lastVerified": ""
+    },
+    {
+      "id": "harkanyi-gyogy-es-strandfurdo",
+      "name": "Harkányi Gyógy- és Strandfürdő",
+      "settlement": "Harkány",
+      "county": "Baranya",
+      "dataQuality": "imported_unverified",
+      "needsReview": [
+        "address",
+        "coordinates",
+        "website",
+        "phone",
+        "openingHours"
+      ],
+      "lastVerified": ""
+    },
+    {
+      "id": "hullam-uszoda-strand-es-gyogyfurdo",
+      "name": "Hullám Uszoda, Strand- és Gyógyfürdő",
+      "settlement": "Pécs",
+      "county": "Baranya",
+      "dataQuality": "imported_unverified",
+      "needsReview": [
+        "address",
+        "coordinates",
+        "website",
+        "phone",
+        "openingHours"
+      ],
+      "lastVerified": ""
+    },
+    {
+      "id": "szigetvari-gyogyfurdo",
+      "name": "Szigetvári Gyógyfürdő",
+      "settlement": "Szigetvár",
+      "county": "Baranya",
+      "dataQuality": "imported_unverified",
+      "needsReview": [
+        "address",
+        "coordinates",
+        "website",
+        "phone",
+        "openingHours"
+      ],
+      "lastVerified": ""
+    },
+    {
+      "id": "bekesi-gyogyaszati-kozpont",
+      "name": "Békési Gyógyászati Központ",
+      "settlement": "Békés",
+      "county": "Békés",
+      "dataQuality": "imported_unverified",
+      "needsReview": [
+        "address",
+        "coordinates",
+        "website",
+        "phone",
+        "openingHours"
+      ],
+      "lastVerified": ""
+    },
+    {
+      "id": "arpad-gyogy-es-strandfurdo",
+      "name": "Árpád Gyógy- és Strandfürdő",
+      "settlement": "Békéscsaba",
+      "county": "Békés",
+      "dataQuality": "imported_unverified",
+      "needsReview": [
+        "address",
+        "coordinates",
+        "website",
+        "phone",
+        "openingHours"
+      ],
+      "lastVerified": ""
+    },
+    {
+      "id": "liget-gyogyfurdo",
+      "name": "Liget Gyógyfürdő",
+      "settlement": "Gyomaendrőd",
+      "county": "Békés",
+      "dataQuality": "imported_unverified",
+      "needsReview": [
+        "address",
+        "coordinates",
+        "website",
+        "phone",
+        "openingHours"
+      ],
+      "lastVerified": ""
+    },
+    {
+      "id": "gyulai-varfurdo",
+      "name": "Gyulai Várfürdő",
+      "settlement": "Gyula",
+      "county": "Békés",
+      "dataQuality": "imported_unverified",
+      "needsReview": [
+        "address",
+        "coordinates",
+        "website",
+        "phone",
+        "openingHours"
+      ],
+      "lastVerified": ""
+    },
+    {
+      "id": "gyoparosfurdo-gyogy-es-elmenyfurdo",
+      "name": "Gyopárosfürdő Gyógy- és Élményfürdő",
+      "settlement": "Orosháza",
+      "county": "Békés",
+      "dataQuality": "imported_unverified",
+      "needsReview": [
+        "address",
+        "coordinates",
+        "website",
+        "phone",
+        "openingHours"
+      ],
+      "lastVerified": ""
+    },
+    {
+      "id": "szent-klara-gyogyfurdo",
+      "name": "Szent Klára Gyógyfürdő",
+      "settlement": "Szarvas",
+      "county": "Békés",
+      "dataQuality": "imported_unverified",
+      "needsReview": [
+        "address",
+        "coordinates",
+        "website",
+        "phone",
+        "openingHours"
+      ],
+      "lastVerified": ""
+    },
+    {
+      "id": "bogacsi-gyogy-es-strandfurdo",
+      "name": "Bogácsi Gyógy- és Strandfürdő",
+      "settlement": "Bogács",
+      "county": "Borsod-Abaúj-Zemplén",
+      "dataQuality": "imported_unverified",
+      "needsReview": [
+        "address",
+        "coordinates",
+        "website",
+        "phone",
+        "openingHours"
+      ],
+      "lastVerified": ""
+    },
+    {
+      "id": "zsory-gyogy-es-strandfurdo",
+      "name": "Zsóry Gyógy- és Strandfürdő",
+      "settlement": "Mezőkövesd",
+      "county": "Borsod-Abaúj-Zemplén",
+      "dataQuality": "imported_unverified",
+      "needsReview": [
+        "address",
+        "coordinates",
+        "website",
+        "phone",
+        "openingHours"
+      ],
+      "lastVerified": ""
+    },
+    {
+      "id": "barlang-es-gyogyfurdo-ellipsum",
+      "name": "Barlang és Gyógyfürdő (Ellipsum)",
+      "settlement": "Miskolctapolca",
+      "county": "Borsod-Abaúj-Zemplén",
+      "dataQuality": "imported_unverified",
+      "needsReview": [
+        "address",
+        "coordinates",
+        "website",
+        "phone",
+        "openingHours"
+      ],
+      "lastVerified": ""
+    },
+    {
+      "id": "gyogyfurdo-tiszaujvaros",
+      "name": "Gyógyfürdő Tiszaújváros",
+      "settlement": "Tiszaújváros",
+      "county": "Borsod-Abaúj-Zemplén",
+      "dataQuality": "imported_unverified",
+      "needsReview": [
+        "address",
+        "coordinates",
+        "website",
+        "phone",
+        "openingHours"
+      ],
+      "lastVerified": ""
+    },
+    {
+      "id": "dandar-gyogyfurdo",
+      "name": "Dandár Gyógyfürdő",
+      "settlement": "Budapest",
+      "county": "Budapest",
+      "dataQuality": "imported_unverified",
+      "needsReview": [
+        "address",
+        "coordinates",
+        "website",
+        "phone",
+        "openingHours"
+      ],
+      "lastVerified": ""
+    },
+    {
+      "id": "gellert-gyogyfurdo",
+      "name": "Gellért Gyógyfürdő",
+      "settlement": "Budapest",
+      "county": "Budapest",
+      "dataQuality": "imported_unverified",
+      "needsReview": [
+        "address",
+        "coordinates",
+        "website",
+        "phone",
+        "openingHours"
+      ],
+      "lastVerified": ""
+    },
+    {
+      "id": "kiraly-gyogyfurdo",
+      "name": "Király Gyógyfürdő",
+      "settlement": "Budapest",
+      "county": "Budapest",
+      "dataQuality": "imported_unverified",
+      "needsReview": [
+        "address",
+        "coordinates",
+        "website",
+        "phone",
+        "openingHours"
+      ],
+      "lastVerified": ""
+    },
+    {
+      "id": "paskal-gyogy-es-strandfurdo",
+      "name": "Paskál Gyógy- és Strandfürdő",
+      "settlement": "Budapest",
+      "county": "Budapest",
+      "dataQuality": "imported_unverified",
+      "needsReview": [
+        "address",
+        "coordinates",
+        "website",
+        "phone",
+        "openingHours"
+      ],
+      "lastVerified": ""
+    },
+    {
+      "id": "rudas-gyogyfurdo-es-uszoda",
+      "name": "Rudas Gyógyfürdő és Uszoda",
+      "settlement": "Budapest",
+      "county": "Budapest",
+      "dataQuality": "imported_unverified",
+      "needsReview": [
+        "address",
+        "coordinates",
+        "website",
+        "phone",
+        "openingHours"
+      ],
+      "lastVerified": ""
+    },
+    {
+      "id": "szechenyi-gyogyfurdo",
+      "name": "Széchenyi Gyógyfürdő",
+      "settlement": "Budapest",
+      "county": "Budapest",
+      "dataQuality": "imported_unverified",
+      "needsReview": [
+        "address",
+        "coordinates",
+        "website",
+        "phone",
+        "openingHours"
+      ],
+      "lastVerified": ""
+    },
+    {
+      "id": "szt-lukacs-gyogyfurdo",
+      "name": "Szt. Lukács Gyógyfürdő",
+      "settlement": "Budapest",
+      "county": "Budapest",
+      "dataQuality": "imported_unverified",
+      "needsReview": [
+        "address",
+        "coordinates",
+        "website",
+        "phone",
+        "openingHours"
+      ],
+      "lastVerified": ""
+    },
+    {
+      "id": "borbala-gyogyfurdo",
+      "name": "Borbála Gyógyfürdő",
+      "settlement": "Algyő",
+      "county": "Csongrád-Csanád",
+      "dataQuality": "imported_unverified",
+      "needsReview": [
+        "address",
+        "coordinates",
+        "website",
+        "phone",
+        "openingHours"
+      ],
+      "lastVerified": ""
+    },
+    {
+      "id": "varosi-gyogy-es-strandfurdo",
+      "name": "Városi Gyógy- és Strandfürdő",
+      "settlement": "Csongrád",
+      "county": "Csongrád-Csanád",
+      "dataQuality": "imported_unverified",
+      "needsReview": [
+        "address",
+        "coordinates",
+        "website",
+        "phone",
+        "openingHours"
+      ],
+      "lastVerified": ""
+    },
+    {
+      "id": "hagymatikum-gyogyfurdo",
+      "name": "Hagymatikum Gyógyfürdő",
+      "settlement": "Makó",
+      "county": "Csongrád-Csanád",
+      "dataQuality": "imported_unverified",
+      "needsReview": [
+        "address",
+        "coordinates",
+        "website",
+        "phone",
+        "openingHours"
+      ],
+      "lastVerified": ""
+    },
+    {
+      "id": "szent-erzsebet-gyogyfurdo",
+      "name": "Szent Erzsébet Gyógyfürdő",
+      "settlement": "Mórahalom",
+      "county": "Csongrád-Csanád",
+      "dataQuality": "imported_unverified",
+      "needsReview": [
+        "address",
+        "coordinates",
+        "website",
+        "phone",
+        "openingHours"
+      ],
+      "lastVerified": ""
+    },
+    {
+      "id": "anna-gyogy-termal-es-elmenyfurdo",
+      "name": "Anna Gyógy-Termál és Élményfürdő",
+      "settlement": "Szeged",
+      "county": "Csongrád-Csanád",
+      "dataQuality": "imported_unverified",
+      "needsReview": [
+        "address",
+        "coordinates",
+        "website",
+        "phone",
+        "openingHours"
+      ],
+      "lastVerified": ""
+    },
+    {
+      "id": "napfenyfurdo-aquapolis",
+      "name": "Napfényfürdő Aquapolis",
+      "settlement": "Szeged",
+      "county": "Csongrád-Csanád",
+      "dataQuality": "imported_unverified",
+      "needsReview": [
+        "address",
+        "coordinates",
+        "website",
+        "phone",
+        "openingHours"
+      ],
+      "lastVerified": ""
+    },
+    {
+      "id": "szentesi-gyogyfurdo",
+      "name": "Szentesi Gyógyfürdő",
+      "settlement": "Szentes",
+      "county": "Csongrád-Csanád",
+      "dataQuality": "imported_unverified",
+      "needsReview": [
+        "address",
+        "coordinates",
+        "website",
+        "phone",
+        "openingHours"
+      ],
+      "lastVerified": ""
+    },
+    {
+      "id": "agardi-termal-es-gyogyfurdo",
+      "name": "Agárdi Termál és Gyógyfürdő",
+      "settlement": "Agárd",
+      "county": "Fejér",
+      "dataQuality": "imported_unverified",
+      "needsReview": [
+        "address",
+        "coordinates",
+        "website",
+        "phone",
+        "openingHours"
+      ],
+      "lastVerified": ""
+    },
+    {
+      "id": "rq-vizi-elmenypark-raba-quelle",
+      "name": "RQ Vízi Élménypark (Rába-Quelle)",
+      "settlement": "Győr",
+      "county": "Győr-Moson-Sopron",
+      "dataQuality": "imported_unverified",
+      "needsReview": [
+        "address",
+        "coordinates",
+        "website",
+        "phone",
+        "openingHours"
+      ],
+      "lastVerified": ""
+    },
+    {
+      "id": "termal-es-elmenyfurdo-lipot",
+      "name": "Termál és Élményfürdő Lipót",
+      "settlement": "Lipót",
+      "county": "Győr-Moson-Sopron",
+      "dataQuality": "imported_unverified",
+      "needsReview": [
+        "address",
+        "coordinates",
+        "website",
+        "phone",
+        "openingHours"
+      ],
+      "lastVerified": ""
+    },
+    {
+      "id": "flexum-thermal-spa",
+      "name": "Flexum Thermal Spa",
+      "settlement": "Mosonmagyaróvár",
+      "county": "Győr-Moson-Sopron",
+      "dataQuality": "imported_unverified",
+      "needsReview": [
+        "address",
+        "coordinates",
+        "website",
+        "phone",
+        "openingHours"
+      ],
+      "lastVerified": ""
+    },
+    {
+      "id": "balfi-gyogyfurdokorhaz",
+      "name": "Balfi Gyógyfürdőkórház",
+      "settlement": "Sopron-Balf",
+      "county": "Győr-Moson-Sopron",
+      "dataQuality": "imported_unverified",
+      "needsReview": [
+        "address",
+        "coordinates",
+        "website",
+        "phone",
+        "openingHours"
+      ],
+      "lastVerified": ""
+    },
+    {
+      "id": "kamilla-gyogy-termal-es-strandfurdo",
+      "name": "Kamilla Gyógy-, Termál- és Strandfürdő",
+      "settlement": "Balmazújváros",
+      "county": "Hajdú-Bihar",
+      "dataQuality": "imported_unverified",
+      "needsReview": [
+        "address",
+        "coordinates",
+        "website",
+        "phone",
+        "openingHours"
+      ],
+      "lastVerified": ""
+    },
+    {
+      "id": "aquaticum-spa-debreceni-gyogyfurdo",
+      "name": "Aquaticum Spa / Debreceni Gyógyfürdő",
+      "settlement": "Debrecen",
+      "county": "Hajdú-Bihar",
+      "dataQuality": "imported_unverified",
+      "needsReview": [
+        "address",
+        "coordinates",
+        "website",
+        "phone",
+        "openingHours"
+      ],
+      "lastVerified": ""
+    },
+    {
+      "id": "bocskai-strand-es-gyogyfurdo",
+      "name": "Bocskai Strand- és Gyógyfürdő",
+      "settlement": "Hajdúböszörmény",
+      "county": "Hajdú-Bihar",
+      "dataQuality": "imported_unverified",
+      "needsReview": [
+        "address",
+        "coordinates",
+        "website",
+        "phone",
+        "openingHours"
+      ],
+      "lastVerified": ""
+    },
+    {
+      "id": "hajdunanasi-gyogyfurdo",
+      "name": "Hajdúnánási Gyógyfürdő",
+      "settlement": "Hajdúnánás",
+      "county": "Hajdú-Bihar",
+      "dataQuality": "imported_unverified",
+      "needsReview": [
+        "address",
+        "coordinates",
+        "website",
+        "phone",
+        "openingHours"
+      ],
+      "lastVerified": ""
+    },
+    {
+      "id": "hotel-beke-gyogyszallo",
+      "name": "Hotel Béke Gyógyszálló",
+      "settlement": "Hajdúszoboszló",
+      "county": "Hajdú-Bihar",
+      "dataQuality": "imported_unverified",
+      "needsReview": [
+        "address",
+        "coordinates",
+        "website",
+        "phone",
+        "openingHours"
+      ],
+      "lastVerified": ""
+    },
+    {
+      "id": "hungarospa-gyogyfurdo",
+      "name": "Hungarospa Gyógyfürdő",
+      "settlement": "Hajdúszoboszló",
+      "county": "Hajdú-Bihar",
+      "dataQuality": "imported_unverified",
+      "needsReview": [
+        "address",
+        "coordinates",
+        "website",
+        "phone",
+        "openingHours"
+      ],
+      "lastVerified": ""
+    },
+    {
+      "id": "varosi-gyogyfurdo",
+      "name": "Városi Gyógyfürdő",
+      "settlement": "Kaba",
+      "county": "Hajdú-Bihar",
+      "dataQuality": "imported_unverified",
+      "needsReview": [
+        "address",
+        "coordinates",
+        "website",
+        "phone",
+        "openingHours"
+      ],
+      "lastVerified": ""
+    },
+    {
+      "id": "nadudvari-gyogyfurdo",
+      "name": "Nádudvari Gyógyfürdő",
+      "settlement": "Nádudvar",
+      "county": "Hajdú-Bihar",
+      "dataQuality": "imported_unverified",
+      "needsReview": [
+        "address",
+        "coordinates",
+        "website",
+        "phone",
+        "openingHours"
+      ],
+      "lastVerified": ""
+    },
+    {
+      "id": "puspokladanyi-gyogyfurdo",
+      "name": "Püspökladányi Gyógyfürdő",
+      "settlement": "Püspökladány",
+      "county": "Hajdú-Bihar",
+      "dataQuality": "imported_unverified",
+      "needsReview": [
+        "address",
+        "coordinates",
+        "website",
+        "phone",
+        "openingHours"
+      ],
+      "lastVerified": ""
+    },
+    {
+      "id": "bukkszek-gyogy-es-strandfurdo",
+      "name": "Bükkszék Gyógy- és Strandfürdő",
+      "settlement": "Bükkszék",
+      "county": "Heves",
+      "dataQuality": "imported_unverified",
+      "needsReview": [
+        "address",
+        "coordinates",
+        "website",
+        "phone",
+        "openingHours"
+      ],
+      "lastVerified": ""
+    },
+    {
+      "id": "demjeni-thermal-spa",
+      "name": "Demjéni Thermal Spa",
+      "settlement": "Demjén",
+      "county": "Heves",
+      "dataQuality": "imported_unverified",
+      "needsReview": [
+        "address",
+        "coordinates",
+        "website",
+        "phone",
+        "openingHours"
+      ],
+      "lastVerified": ""
+    },
+    {
+      "id": "varosi-egri-termalfurdo",
+      "name": "Városi / Egri Termálfürdő",
+      "settlement": "Eger",
+      "county": "Heves",
+      "dataQuality": "imported_unverified",
+      "needsReview": [
+        "address",
+        "coordinates",
+        "website",
+        "phone",
+        "openingHours"
+      ],
+      "lastVerified": ""
+    },
+    {
+      "id": "saliris-resort-spa-gyogyfurdo",
+      "name": "Saliris Resort SPA Gyógyfürdő",
+      "settlement": "Egerszalók",
+      "county": "Heves",
+      "dataQuality": "imported_unverified",
+      "needsReview": [
+        "address",
+        "coordinates",
+        "website",
+        "phone",
+        "openingHours"
+      ],
+      "lastVerified": ""
+    },
+    {
+      "id": "szendioxid-gyogygazfurdo-mofetta",
+      "name": "Széndioxid Gyógygázfürdő (Mofetta)",
+      "settlement": "Mátraderecske",
+      "county": "Heves",
+      "dataQuality": "imported_unverified",
+      "needsReview": [
+        "address",
+        "coordinates",
+        "website",
+        "phone",
+        "openingHours"
+      ],
+      "lastVerified": ""
+    },
+    {
+      "id": "berekfurdoi-gyogyfurdo",
+      "name": "Berekfürdői Gyógyfürdő",
+      "settlement": "Berekfürdő",
+      "county": "Jász-Nagykun-Szolnok",
+      "dataQuality": "imported_unverified",
+      "needsReview": [
+        "address",
+        "coordinates",
+        "website",
+        "phone",
+        "openingHours"
+      ],
+      "lastVerified": ""
+    },
+    {
+      "id": "cserkeszolo-gyogy-es-strandfurdo",
+      "name": "Cserkeszőlő Gyógy- és Strandfürdő",
+      "settlement": "Cserkeszőlő",
+      "county": "Jász-Nagykun-Szolnok",
+      "dataQuality": "imported_unverified",
+      "needsReview": [
+        "address",
+        "coordinates",
+        "website",
+        "phone",
+        "openingHours"
+      ],
+      "lastVerified": ""
+    },
+    {
+      "id": "akacliget-gyogy-es-strandfurdo",
+      "name": "Akácliget Gyógy- és Strandfürdő",
+      "settlement": "Karcag",
+      "county": "Jász-Nagykun-Szolnok",
+      "dataQuality": "imported_unverified",
+      "needsReview": [
+        "address",
+        "coordinates",
+        "website",
+        "phone",
+        "openingHours"
+      ],
+      "lastVerified": ""
+    },
+    {
+      "id": "kumania-gyogy-es-standfurdo",
+      "name": "Kumánia Gyógy- és Standfürdő",
+      "settlement": "Kisújszállás",
+      "county": "Jász-Nagykun-Szolnok",
+      "dataQuality": "imported_unverified",
+      "needsReview": [
+        "address",
+        "coordinates",
+        "website",
+        "phone",
+        "openingHours"
+      ],
+      "lastVerified": ""
+    },
+    {
+      "id": "tisza-szallo-gyogyfurdoje",
+      "name": "Tisza Szálló Gyógyfürdője",
+      "settlement": "Szolnok",
+      "county": "Jász-Nagykun-Szolnok",
+      "dataQuality": "imported_unverified",
+      "needsReview": [
+        "address",
+        "coordinates",
+        "website",
+        "phone",
+        "openingHours"
+      ],
+      "lastVerified": ""
+    },
+    {
+      "id": "tiszafuredi-gyogyfurdo",
+      "name": "Tiszafüredi Gyógyfürdő",
+      "settlement": "Tiszafüred",
+      "county": "Jász-Nagykun-Szolnok",
+      "dataQuality": "imported_unverified",
+      "needsReview": [
+        "address",
+        "coordinates",
+        "website",
+        "phone",
+        "openingHours"
+      ],
+      "lastVerified": ""
+    },
+    {
+      "id": "aquasziget",
+      "name": "Aquasziget",
+      "settlement": "Esztergom",
+      "county": "Komárom-Esztergom",
+      "dataQuality": "imported_unverified",
+      "needsReview": [
+        "address",
+        "coordinates",
+        "website",
+        "phone",
+        "openingHours"
+      ],
+      "lastVerified": ""
+    },
+    {
+      "id": "brigetio-gyogyfurdo",
+      "name": "Brigetio Gyógyfürdő",
+      "settlement": "Komárom",
+      "county": "Komárom-Esztergom",
+      "dataQuality": "imported_unverified",
+      "needsReview": [
+        "address",
+        "coordinates",
+        "website",
+        "phone",
+        "openingHours"
+      ],
+      "lastVerified": ""
+    },
+    {
+      "id": "abonyi-termal-es-strandfurdo",
+      "name": "Abonyi Termál- és Strandfürdő",
+      "settlement": "Abony",
+      "county": "Pest",
+      "dataQuality": "imported_unverified",
+      "needsReview": [
+        "address",
+        "coordinates",
+        "website",
+        "phone",
+        "openingHours"
+      ],
+      "lastVerified": ""
+    },
+    {
+      "id": "cegledi-gyogy-es-strandfurdo",
+      "name": "Ceglédi Gyógy- és Strandfürdő",
+      "settlement": "Cegléd",
+      "county": "Pest",
+      "dataQuality": "imported_unverified",
+      "needsReview": [
+        "address",
+        "coordinates",
+        "website",
+        "phone",
+        "openingHours"
+      ],
+      "lastVerified": ""
+    },
+    {
+      "id": "thermal-hotel-lepence-spa",
+      "name": "Thermal Hotel Lepence Spa",
+      "settlement": "Visegrád",
+      "county": "Pest",
+      "dataQuality": "imported_unverified",
+      "needsReview": [
+        "address",
+        "coordinates",
+        "website",
+        "phone",
+        "openingHours"
+      ],
+      "lastVerified": ""
+    },
+    {
+      "id": "barcsi-gyogyfurdo",
+      "name": "Barcsi Gyógyfürdő",
+      "settlement": "Barcs",
+      "county": "Somogy",
+      "dataQuality": "imported_unverified",
+      "needsReview": [
+        "address",
+        "coordinates",
+        "website",
+        "phone",
+        "openingHours"
+      ],
+      "lastVerified": ""
+    },
+    {
+      "id": "csokonyavisontai-gyogyfurdo",
+      "name": "Csokonyavisontai Gyógyfürdő",
+      "settlement": "Csokonyavisonta",
+      "county": "Somogy",
+      "dataQuality": "imported_unverified",
+      "needsReview": [
+        "address",
+        "coordinates",
+        "website",
+        "phone",
+        "openingHours"
+      ],
+      "lastVerified": ""
+    },
+    {
+      "id": "igali-gyogyfurdo",
+      "name": "Igali Gyógyfürdő",
+      "settlement": "Igal",
+      "county": "Somogy",
+      "dataQuality": "imported_unverified",
+      "needsReview": [
+        "address",
+        "coordinates",
+        "website",
+        "phone",
+        "openingHours"
+      ],
+      "lastVerified": ""
+    },
+    {
+      "id": "kaposvari-gyogyfurdo",
+      "name": "Kaposvári Gyógyfürdő",
+      "settlement": "Kaposvár",
+      "county": "Somogy",
+      "dataQuality": "imported_unverified",
+      "needsReview": [
+        "address",
+        "coordinates",
+        "website",
+        "phone",
+        "openingHours"
+      ],
+      "lastVerified": ""
+    },
+    {
+      "id": "nagyatadi-termal-es-gyogyfurdo",
+      "name": "Nagyatádi Termál- és Gyógyfürdő",
+      "settlement": "Nagyatád",
+      "county": "Somogy",
+      "dataQuality": "imported_unverified",
+      "needsReview": [
+        "address",
+        "coordinates",
+        "website",
+        "phone",
+        "openingHours"
+      ],
+      "lastVerified": ""
+    },
+    {
+      "id": "kisvardai-varfurdo",
+      "name": "Kisvárdai Várfürdő",
+      "settlement": "Kisvárda",
+      "county": "Szabolcs-Szatmár-Bereg",
+      "dataQuality": "imported_unverified",
+      "needsReview": [
+        "address",
+        "coordinates",
+        "website",
+        "phone",
+        "openingHours"
+      ],
+      "lastVerified": ""
+    },
+    {
+      "id": "aquarius-elmenyfurdo",
+      "name": "Aquarius Élményfürdő",
+      "settlement": "Nyíregyháza",
+      "county": "Szabolcs-Szatmár-Bereg",
+      "dataQuality": "imported_unverified",
+      "needsReview": [
+        "address",
+        "coordinates",
+        "website",
+        "phone",
+        "openingHours"
+      ],
+      "lastVerified": ""
+    },
+    {
+      "id": "gunarasi-gyogyfurdo",
+      "name": "Gunarasi Gyógyfürdő",
+      "settlement": "Dombóvár",
+      "county": "Tolna",
+      "dataQuality": "imported_unverified",
+      "needsReview": [
+        "address",
+        "coordinates",
+        "website",
+        "phone",
+        "openingHours"
+      ],
+      "lastVerified": ""
+    },
+    {
+      "id": "dunafoldvari-gyogyfurdo",
+      "name": "Dunaföldvári Gyógyfürdő",
+      "settlement": "Dunaföldvár",
+      "county": "Tolna",
+      "dataQuality": "imported_unverified",
+      "needsReview": [
+        "address",
+        "coordinates",
+        "website",
+        "phone",
+        "openingHours"
+      ],
+      "lastVerified": ""
+    },
+    {
+      "id": "bukfurdo-thermal-spa",
+      "name": "Bükfürdő Thermal & Spa",
+      "settlement": "Bükfürdő",
+      "county": "Vas",
+      "dataQuality": "imported_unverified",
+      "needsReview": [
+        "address",
+        "coordinates",
+        "website",
+        "phone",
+        "openingHours"
+      ],
+      "lastVerified": ""
+    },
+    {
+      "id": "vulkan-gyogy-es-elmenyfurdo",
+      "name": "Vulkán Gyógy- és Élményfürdő",
+      "settlement": "Celldömölk",
+      "county": "Vas",
+      "dataQuality": "imported_unverified",
+      "needsReview": [
+        "address",
+        "coordinates",
+        "website",
+        "phone",
+        "openingHours"
+      ],
+      "lastVerified": ""
+    },
+    {
+      "id": "sarvari-gyogy-es-wellnessfurdo",
+      "name": "Sárvári Gyógy- és Wellnessfürdő",
+      "settlement": "Sárvár",
+      "county": "Vas",
+      "dataQuality": "imported_unverified",
+      "needsReview": [
+        "address",
+        "coordinates",
+        "website",
+        "phone",
+        "openingHours"
+      ],
+      "lastVerified": ""
+    },
+    {
+      "id": "st-gotthard-spa-wellness",
+      "name": "St. Gotthard Spa & Wellness",
+      "settlement": "Szentgotthárd",
+      "county": "Vas",
+      "dataQuality": "imported_unverified",
+      "needsReview": [
+        "address",
+        "coordinates",
+        "website",
+        "phone",
+        "openingHours"
+      ],
+      "lastVerified": ""
+    },
+    {
+      "id": "varkertfurdo",
+      "name": "Várkertfürdő",
+      "settlement": "Pápa",
+      "county": "Veszprém",
+      "dataQuality": "imported_unverified",
+      "needsReview": [
+        "address",
+        "coordinates",
+        "website",
+        "phone",
+        "openingHours"
+      ],
+      "lastVerified": ""
+    },
+    {
+      "id": "hevizi-tofurdo",
+      "name": "Hévízi Tófürdő",
+      "settlement": "Hévíz",
+      "county": "Zala",
+      "dataQuality": "imported_unverified",
+      "needsReview": [
+        "address",
+        "coordinates",
+        "website",
+        "phone",
+        "openingHours"
+      ],
+      "lastVerified": ""
+    },
+    {
+      "id": "kehida-termal-gyogyfurdo",
+      "name": "Kehida Termál Gyógyfürdő",
+      "settlement": "Kehidakustány",
+      "county": "Zala",
+      "dataQuality": "imported_unverified",
+      "needsReview": [
+        "address",
+        "coordinates",
+        "website",
+        "phone",
+        "openingHours"
+      ],
+      "lastVerified": ""
+    },
+    {
+      "id": "lenti-termalfurdo-szent-gyorgy",
+      "name": "Lenti Termálfürdő (Szent György)",
+      "settlement": "Lenti",
+      "county": "Zala",
+      "dataQuality": "imported_unverified",
+      "needsReview": [
+        "address",
+        "coordinates",
+        "website",
+        "phone",
+        "openingHours"
+      ],
+      "lastVerified": ""
+    },
+    {
+      "id": "zalakarosi-furdo-granit",
+      "name": "Zalakarosi Fürdő (Gránit)",
+      "settlement": "Zalakaros",
+      "county": "Zala",
+      "dataQuality": "imported_unverified",
+      "needsReview": [
+        "address",
+        "coordinates",
+        "website",
+        "phone",
+        "openingHours"
+      ],
+      "lastVerified": ""
+    },
+    {
+      "id": "korhaz-rendelointezet-gyogyfurdo",
+      "name": "Kiskunfélegyházi Városi Kórház-Rendelőintézet Gyógyfürdő és Rehabilitációs Központ",
+      "settlement": "Kiskunfélegyháza",
+      "county": "Bács-Kiskun",
+      "dataQuality": "verified_location",
+      "needsReview": [
+        "openingHours",
+        "price",
+        "rating"
+      ],
+      "lastVerified": "2026-05-14"
+    }
+  ],
   "warnings": [
     {
       "line": 25,

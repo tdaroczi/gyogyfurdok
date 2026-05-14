@@ -26,7 +26,21 @@
     "website": "",
     "phone": "",
     "sourceUrls": [],
-    "lastVerified": ""
+    "lastVerified": "",
+    "addressVerified": false,
+    "coordinatesVerified": false,
+    "statusVerified": true,
+    "dataQuality": "imported_unverified",
+    "verifiedFields": [
+      "status"
+    ],
+    "needsReview": [
+      "address",
+      "coordinates",
+      "website",
+      "phone",
+      "openingHours"
+    ]
   },
   {
     "id": "kecskemeti-furdo",
@@ -55,17 +69,29 @@
     "website": "",
     "phone": "",
     "sourceUrls": [],
-    "lastVerified": ""
+    "lastVerified": "",
+    "addressVerified": false,
+    "coordinatesVerified": false,
+    "statusVerified": false,
+    "dataQuality": "imported_unverified",
+    "verifiedFields": [],
+    "needsReview": [
+      "address",
+      "coordinates",
+      "website",
+      "phone",
+      "openingHours"
+    ]
   },
   {
     "id": "korhaz-rendelointezet-gyogyfurdo",
-    "name": "Kórház-Rendelőintézet Gyógyfürdő",
+    "name": "Kiskunfélegyházi Városi Kórház-Rendelőintézet Gyógyfürdő és Rehabilitációs Központ",
     "settlement": "Kiskunfélegyháza",
     "county": "Bács-Kiskun",
     "sourceCounty": "Bács-Kiskun",
-    "address": "6100 Kiskunfélegyháza, Kossuth Lajos u. 1.",
-    "lat": 46.7176,
-    "lon": 19.8468,
+    "address": "6100 Kiskunfélegyháza, Fadrusz János u. 4.",
+    "lat": 46.716798,
+    "lon": 19.844055,
     "price": null,
     "priceLabel": "N/A",
     "priceMin": null,
@@ -81,10 +107,27 @@
       "Orvosi rehabilitáció"
     ],
     "description": "Nátrium-kloridos, hidrogén-karbonátos gyógyvíz, fő javallat: Orvosi rehabilitáció.",
-    "website": "",
-    "phone": "",
-    "sourceUrls": [],
-    "lastVerified": ""
+    "website": "https://www.kkfhaza-korhaz.hu",
+    "phone": "+36 76 463 222",
+    "sourceUrls": [
+      "https://www.tudakozo.net/index.php?hid=3890&main=main_details"
+    ],
+    "lastVerified": "2026-05-14",
+    "addressVerified": true,
+    "coordinatesVerified": true,
+    "statusVerified": false,
+    "dataQuality": "verified_location",
+    "verifiedFields": [
+      "address",
+      "coordinates",
+      "website",
+      "phone"
+    ],
+    "needsReview": [
+      "openingHours",
+      "price",
+      "rating"
+    ]
   },
   {
     "id": "halasthermal-gyogyfurdo",
@@ -113,7 +156,19 @@
     "website": "",
     "phone": "",
     "sourceUrls": [],
-    "lastVerified": ""
+    "lastVerified": "",
+    "addressVerified": false,
+    "coordinatesVerified": false,
+    "statusVerified": false,
+    "dataQuality": "imported_unverified",
+    "verifiedFields": [],
+    "needsReview": [
+      "address",
+      "coordinates",
+      "website",
+      "phone",
+      "openingHours"
+    ]
   },
   {
     "id": "jonathermal-gyogy-es-elmenyfurdo",
@@ -143,7 +198,19 @@
     "website": "",
     "phone": "",
     "sourceUrls": [],
-    "lastVerified": ""
+    "lastVerified": "",
+    "addressVerified": false,
+    "coordinatesVerified": false,
+    "statusVerified": false,
+    "dataQuality": "imported_unverified",
+    "verifiedFields": [],
+    "needsReview": [
+      "address",
+      "coordinates",
+      "website",
+      "phone",
+      "openingHours"
+    ]
   },
   {
     "id": "barack-thermal-resort",
@@ -173,7 +240,19 @@
     "website": "",
     "phone": "",
     "sourceUrls": [],
-    "lastVerified": ""
+    "lastVerified": "",
+    "addressVerified": false,
+    "coordinatesVerified": false,
+    "statusVerified": false,
+    "dataQuality": "imported_unverified",
+    "verifiedFields": [],
+    "needsReview": [
+      "address",
+      "coordinates",
+      "website",
+      "phone",
+      "openingHours"
+    ]
   },
   {
     "id": "hullam-uszoda-strand-es-gyogyfurdo",
@@ -202,7 +281,19 @@
     "website": "",
     "phone": "",
     "sourceUrls": [],
-    "lastVerified": ""
+    "lastVerified": "",
+    "addressVerified": false,
+    "coordinatesVerified": false,
+    "statusVerified": false,
+    "dataQuality": "imported_unverified",
+    "verifiedFields": [],
+    "needsReview": [
+      "address",
+      "coordinates",
+      "website",
+      "phone",
+      "openingHours"
+    ]
   },
   {
     "id": "eva-gyogyhaz",
@@ -231,7 +322,21 @@
     "website": "",
     "phone": "",
     "sourceUrls": [],
-    "lastVerified": ""
+    "lastVerified": "",
+    "addressVerified": false,
+    "coordinatesVerified": false,
+    "statusVerified": false,
+    "dataQuality": "imported_unverified",
+    "verifiedFields": [],
+    "needsReview": [
+      "address",
+      "coordinates",
+      "website",
+      "phone",
+      "openingHours",
+      "price",
+      "rating"
+    ]
   },
   {
     "id": "barathegyi-gyogyhaz-gyogyfurdo",
@@ -260,7 +365,21 @@
     "website": "",
     "phone": "",
     "sourceUrls": [],
-    "lastVerified": ""
+    "lastVerified": "",
+    "addressVerified": false,
+    "coordinatesVerified": false,
+    "statusVerified": false,
+    "dataQuality": "imported_unverified",
+    "verifiedFields": [],
+    "needsReview": [
+      "address",
+      "coordinates",
+      "website",
+      "phone",
+      "openingHours",
+      "price",
+      "rating"
+    ]
   },
   {
     "id": "harkanyi-gyogy-es-strandfurdo",
@@ -290,7 +409,19 @@
     "website": "",
     "phone": "",
     "sourceUrls": [],
-    "lastVerified": ""
+    "lastVerified": "",
+    "addressVerified": false,
+    "coordinatesVerified": false,
+    "statusVerified": false,
+    "dataQuality": "imported_unverified",
+    "verifiedFields": [],
+    "needsReview": [
+      "address",
+      "coordinates",
+      "website",
+      "phone",
+      "openingHours"
+    ]
   },
   {
     "id": "termal-rehabilitacios-centrum",
@@ -319,7 +450,21 @@
     "website": "",
     "phone": "",
     "sourceUrls": [],
-    "lastVerified": ""
+    "lastVerified": "",
+    "addressVerified": false,
+    "coordinatesVerified": false,
+    "statusVerified": false,
+    "dataQuality": "imported_unverified",
+    "verifiedFields": [],
+    "needsReview": [
+      "address",
+      "coordinates",
+      "website",
+      "phone",
+      "openingHours",
+      "price",
+      "rating"
+    ]
   },
   {
     "id": "szigetvari-gyogyfurdo",
@@ -348,7 +493,19 @@
     "website": "",
     "phone": "",
     "sourceUrls": [],
-    "lastVerified": ""
+    "lastVerified": "",
+    "addressVerified": false,
+    "coordinatesVerified": false,
+    "statusVerified": false,
+    "dataQuality": "imported_unverified",
+    "verifiedFields": [],
+    "needsReview": [
+      "address",
+      "coordinates",
+      "website",
+      "phone",
+      "openingHours"
+    ]
   },
   {
     "id": "arpad-gyogy-es-strandfurdo",
@@ -378,7 +535,19 @@
     "website": "",
     "phone": "",
     "sourceUrls": [],
-    "lastVerified": ""
+    "lastVerified": "",
+    "addressVerified": false,
+    "coordinatesVerified": false,
+    "statusVerified": false,
+    "dataQuality": "imported_unverified",
+    "verifiedFields": [],
+    "needsReview": [
+      "address",
+      "coordinates",
+      "website",
+      "phone",
+      "openingHours"
+    ]
   },
   {
     "id": "gyulai-varfurdo",
@@ -408,7 +577,19 @@
     "website": "",
     "phone": "",
     "sourceUrls": [],
-    "lastVerified": ""
+    "lastVerified": "",
+    "addressVerified": false,
+    "coordinatesVerified": false,
+    "statusVerified": false,
+    "dataQuality": "imported_unverified",
+    "verifiedFields": [],
+    "needsReview": [
+      "address",
+      "coordinates",
+      "website",
+      "phone",
+      "openingHours"
+    ]
   },
   {
     "id": "liget-gyogyfurdo",
@@ -438,7 +619,19 @@
     "website": "",
     "phone": "",
     "sourceUrls": [],
-    "lastVerified": ""
+    "lastVerified": "",
+    "addressVerified": false,
+    "coordinatesVerified": false,
+    "statusVerified": false,
+    "dataQuality": "imported_unverified",
+    "verifiedFields": [],
+    "needsReview": [
+      "address",
+      "coordinates",
+      "website",
+      "phone",
+      "openingHours"
+    ]
   },
   {
     "id": "gyoparosfurdo-gyogy-es-elmenyfurdo",
@@ -467,7 +660,19 @@
     "website": "",
     "phone": "",
     "sourceUrls": [],
-    "lastVerified": ""
+    "lastVerified": "",
+    "addressVerified": false,
+    "coordinatesVerified": false,
+    "statusVerified": false,
+    "dataQuality": "imported_unverified",
+    "verifiedFields": [],
+    "needsReview": [
+      "address",
+      "coordinates",
+      "website",
+      "phone",
+      "openingHours"
+    ]
   },
   {
     "id": "szent-klara-gyogyfurdo",
@@ -497,7 +702,19 @@
     "website": "",
     "phone": "",
     "sourceUrls": [],
-    "lastVerified": ""
+    "lastVerified": "",
+    "addressVerified": false,
+    "coordinatesVerified": false,
+    "statusVerified": false,
+    "dataQuality": "imported_unverified",
+    "verifiedFields": [],
+    "needsReview": [
+      "address",
+      "coordinates",
+      "website",
+      "phone",
+      "openingHours"
+    ]
   },
   {
     "id": "bekesi-gyogyaszati-kozpont",
@@ -526,7 +743,19 @@
     "website": "",
     "phone": "",
     "sourceUrls": [],
-    "lastVerified": ""
+    "lastVerified": "",
+    "addressVerified": false,
+    "coordinatesVerified": false,
+    "statusVerified": false,
+    "dataQuality": "imported_unverified",
+    "verifiedFields": [],
+    "needsReview": [
+      "address",
+      "coordinates",
+      "website",
+      "phone",
+      "openingHours"
+    ]
   },
   {
     "id": "zsory-gyogy-es-strandfurdo",
@@ -556,7 +785,19 @@
     "website": "",
     "phone": "",
     "sourceUrls": [],
-    "lastVerified": ""
+    "lastVerified": "",
+    "addressVerified": false,
+    "coordinatesVerified": false,
+    "statusVerified": false,
+    "dataQuality": "imported_unverified",
+    "verifiedFields": [],
+    "needsReview": [
+      "address",
+      "coordinates",
+      "website",
+      "phone",
+      "openingHours"
+    ]
   },
   {
     "id": "barlang-es-gyogyfurdo-ellipsum",
@@ -586,7 +827,19 @@
     "website": "",
     "phone": "",
     "sourceUrls": [],
-    "lastVerified": ""
+    "lastVerified": "",
+    "addressVerified": false,
+    "coordinatesVerified": false,
+    "statusVerified": false,
+    "dataQuality": "imported_unverified",
+    "verifiedFields": [],
+    "needsReview": [
+      "address",
+      "coordinates",
+      "website",
+      "phone",
+      "openingHours"
+    ]
   },
   {
     "id": "gyogyfurdo-tiszaujvaros",
@@ -616,7 +869,19 @@
     "website": "",
     "phone": "",
     "sourceUrls": [],
-    "lastVerified": ""
+    "lastVerified": "",
+    "addressVerified": false,
+    "coordinatesVerified": false,
+    "statusVerified": false,
+    "dataQuality": "imported_unverified",
+    "verifiedFields": [],
+    "needsReview": [
+      "address",
+      "coordinates",
+      "website",
+      "phone",
+      "openingHours"
+    ]
   },
   {
     "id": "bogacsi-gyogy-es-strandfurdo",
@@ -645,7 +910,19 @@
     "website": "",
     "phone": "",
     "sourceUrls": [],
-    "lastVerified": ""
+    "lastVerified": "",
+    "addressVerified": false,
+    "coordinatesVerified": false,
+    "statusVerified": false,
+    "dataQuality": "imported_unverified",
+    "verifiedFields": [],
+    "needsReview": [
+      "address",
+      "coordinates",
+      "website",
+      "phone",
+      "openingHours"
+    ]
   },
   {
     "id": "rudas-gyogyfurdo-es-uszoda",
@@ -675,7 +952,19 @@
     "website": "",
     "phone": "",
     "sourceUrls": [],
-    "lastVerified": ""
+    "lastVerified": "",
+    "addressVerified": false,
+    "coordinatesVerified": false,
+    "statusVerified": false,
+    "dataQuality": "imported_unverified",
+    "verifiedFields": [],
+    "needsReview": [
+      "address",
+      "coordinates",
+      "website",
+      "phone",
+      "openingHours"
+    ]
   },
   {
     "id": "racz-gyogyfurdo",
@@ -702,7 +991,22 @@
     "website": "",
     "phone": "",
     "sourceUrls": [],
-    "lastVerified": ""
+    "lastVerified": "",
+    "addressVerified": false,
+    "coordinatesVerified": false,
+    "statusVerified": true,
+    "dataQuality": "imported_unverified",
+    "verifiedFields": [
+      "status"
+    ],
+    "needsReview": [
+      "address",
+      "coordinates",
+      "website",
+      "phone",
+      "openingHours",
+      "price"
+    ]
   },
   {
     "id": "szt-lukacs-gyogyfurdo",
@@ -731,7 +1035,19 @@
     "website": "",
     "phone": "",
     "sourceUrls": [],
-    "lastVerified": ""
+    "lastVerified": "",
+    "addressVerified": false,
+    "coordinatesVerified": false,
+    "statusVerified": false,
+    "dataQuality": "imported_unverified",
+    "verifiedFields": [],
+    "needsReview": [
+      "address",
+      "coordinates",
+      "website",
+      "phone",
+      "openingHours"
+    ]
   },
   {
     "id": "kiraly-gyogyfurdo",
@@ -760,7 +1076,19 @@
     "website": "",
     "phone": "",
     "sourceUrls": [],
-    "lastVerified": ""
+    "lastVerified": "",
+    "addressVerified": false,
+    "coordinatesVerified": false,
+    "statusVerified": false,
+    "dataQuality": "imported_unverified",
+    "verifiedFields": [],
+    "needsReview": [
+      "address",
+      "coordinates",
+      "website",
+      "phone",
+      "openingHours"
+    ]
   },
   {
     "id": "dandar-gyogyfurdo",
@@ -789,7 +1117,19 @@
     "website": "",
     "phone": "",
     "sourceUrls": [],
-    "lastVerified": ""
+    "lastVerified": "",
+    "addressVerified": false,
+    "coordinatesVerified": false,
+    "statusVerified": false,
+    "dataQuality": "imported_unverified",
+    "verifiedFields": [],
+    "needsReview": [
+      "address",
+      "coordinates",
+      "website",
+      "phone",
+      "openingHours"
+    ]
   },
   {
     "id": "gellert-gyogyfurdo",
@@ -819,7 +1159,19 @@
     "website": "",
     "phone": "",
     "sourceUrls": [],
-    "lastVerified": ""
+    "lastVerified": "",
+    "addressVerified": false,
+    "coordinatesVerified": false,
+    "statusVerified": false,
+    "dataQuality": "imported_unverified",
+    "verifiedFields": [],
+    "needsReview": [
+      "address",
+      "coordinates",
+      "website",
+      "phone",
+      "openingHours"
+    ]
   },
   {
     "id": "szechenyi-gyogyfurdo",
@@ -848,7 +1200,19 @@
     "website": "",
     "phone": "",
     "sourceUrls": [],
-    "lastVerified": ""
+    "lastVerified": "",
+    "addressVerified": false,
+    "coordinatesVerified": false,
+    "statusVerified": false,
+    "dataQuality": "imported_unverified",
+    "verifiedFields": [],
+    "needsReview": [
+      "address",
+      "coordinates",
+      "website",
+      "phone",
+      "openingHours"
+    ]
   },
   {
     "id": "paskal-gyogy-es-strandfurdo",
@@ -877,7 +1241,19 @@
     "website": "",
     "phone": "",
     "sourceUrls": [],
-    "lastVerified": ""
+    "lastVerified": "",
+    "addressVerified": false,
+    "coordinatesVerified": false,
+    "statusVerified": false,
+    "dataQuality": "imported_unverified",
+    "verifiedFields": [],
+    "needsReview": [
+      "address",
+      "coordinates",
+      "website",
+      "phone",
+      "openingHours"
+    ]
   },
   {
     "id": "varosi-gyogy-es-strandfurdo",
@@ -907,7 +1283,19 @@
     "website": "",
     "phone": "",
     "sourceUrls": [],
-    "lastVerified": ""
+    "lastVerified": "",
+    "addressVerified": false,
+    "coordinatesVerified": false,
+    "statusVerified": false,
+    "dataQuality": "imported_unverified",
+    "verifiedFields": [],
+    "needsReview": [
+      "address",
+      "coordinates",
+      "website",
+      "phone",
+      "openingHours"
+    ]
   },
   {
     "id": "hagymatikum-gyogyfurdo",
@@ -936,7 +1324,19 @@
     "website": "",
     "phone": "",
     "sourceUrls": [],
-    "lastVerified": ""
+    "lastVerified": "",
+    "addressVerified": false,
+    "coordinatesVerified": false,
+    "statusVerified": false,
+    "dataQuality": "imported_unverified",
+    "verifiedFields": [],
+    "needsReview": [
+      "address",
+      "coordinates",
+      "website",
+      "phone",
+      "openingHours"
+    ]
   },
   {
     "id": "szent-erzsebet-gyogyfurdo",
@@ -966,7 +1366,19 @@
     "website": "",
     "phone": "",
     "sourceUrls": [],
-    "lastVerified": ""
+    "lastVerified": "",
+    "addressVerified": false,
+    "coordinatesVerified": false,
+    "statusVerified": false,
+    "dataQuality": "imported_unverified",
+    "verifiedFields": [],
+    "needsReview": [
+      "address",
+      "coordinates",
+      "website",
+      "phone",
+      "openingHours"
+    ]
   },
   {
     "id": "anna-gyogy-termal-es-elmenyfurdo",
@@ -995,7 +1407,19 @@
     "website": "",
     "phone": "",
     "sourceUrls": [],
-    "lastVerified": ""
+    "lastVerified": "",
+    "addressVerified": false,
+    "coordinatesVerified": false,
+    "statusVerified": false,
+    "dataQuality": "imported_unverified",
+    "verifiedFields": [],
+    "needsReview": [
+      "address",
+      "coordinates",
+      "website",
+      "phone",
+      "openingHours"
+    ]
   },
   {
     "id": "napfenyfurdo-aquapolis",
@@ -1024,7 +1448,19 @@
     "website": "",
     "phone": "",
     "sourceUrls": [],
-    "lastVerified": ""
+    "lastVerified": "",
+    "addressVerified": false,
+    "coordinatesVerified": false,
+    "statusVerified": false,
+    "dataQuality": "imported_unverified",
+    "verifiedFields": [],
+    "needsReview": [
+      "address",
+      "coordinates",
+      "website",
+      "phone",
+      "openingHours"
+    ]
   },
   {
     "id": "szentesi-gyogyfurdo",
@@ -1053,7 +1489,19 @@
     "website": "",
     "phone": "",
     "sourceUrls": [],
-    "lastVerified": ""
+    "lastVerified": "",
+    "addressVerified": false,
+    "coordinatesVerified": false,
+    "statusVerified": false,
+    "dataQuality": "imported_unverified",
+    "verifiedFields": [],
+    "needsReview": [
+      "address",
+      "coordinates",
+      "website",
+      "phone",
+      "openingHours"
+    ]
   },
   {
     "id": "borbala-gyogyfurdo",
@@ -1082,7 +1530,19 @@
     "website": "",
     "phone": "",
     "sourceUrls": [],
-    "lastVerified": ""
+    "lastVerified": "",
+    "addressVerified": false,
+    "coordinatesVerified": false,
+    "statusVerified": false,
+    "dataQuality": "imported_unverified",
+    "verifiedFields": [],
+    "needsReview": [
+      "address",
+      "coordinates",
+      "website",
+      "phone",
+      "openingHours"
+    ]
   },
   {
     "id": "agardi-termal-es-gyogyfurdo",
@@ -1112,7 +1572,19 @@
     "website": "",
     "phone": "",
     "sourceUrls": [],
-    "lastVerified": ""
+    "lastVerified": "",
+    "addressVerified": false,
+    "coordinatesVerified": false,
+    "statusVerified": false,
+    "dataQuality": "imported_unverified",
+    "verifiedFields": [],
+    "needsReview": [
+      "address",
+      "coordinates",
+      "website",
+      "phone",
+      "openingHours"
+    ]
   },
   {
     "id": "balfi-gyogyfurdokorhaz",
@@ -1142,7 +1614,19 @@
     "website": "",
     "phone": "",
     "sourceUrls": [],
-    "lastVerified": ""
+    "lastVerified": "",
+    "addressVerified": false,
+    "coordinatesVerified": false,
+    "statusVerified": false,
+    "dataQuality": "imported_unverified",
+    "verifiedFields": [],
+    "needsReview": [
+      "address",
+      "coordinates",
+      "website",
+      "phone",
+      "openingHours"
+    ]
   },
   {
     "id": "rq-vizi-elmenypark-raba-quelle",
@@ -1171,7 +1655,19 @@
     "website": "",
     "phone": "",
     "sourceUrls": [],
-    "lastVerified": ""
+    "lastVerified": "",
+    "addressVerified": false,
+    "coordinatesVerified": false,
+    "statusVerified": false,
+    "dataQuality": "imported_unverified",
+    "verifiedFields": [],
+    "needsReview": [
+      "address",
+      "coordinates",
+      "website",
+      "phone",
+      "openingHours"
+    ]
   },
   {
     "id": "flexum-thermal-spa",
@@ -1202,7 +1698,19 @@
     "website": "",
     "phone": "",
     "sourceUrls": [],
-    "lastVerified": ""
+    "lastVerified": "",
+    "addressVerified": false,
+    "coordinatesVerified": false,
+    "statusVerified": false,
+    "dataQuality": "imported_unverified",
+    "verifiedFields": [],
+    "needsReview": [
+      "address",
+      "coordinates",
+      "website",
+      "phone",
+      "openingHours"
+    ]
   },
   {
     "id": "termal-es-elmenyfurdo-lipot",
@@ -1232,7 +1740,19 @@
     "website": "",
     "phone": "",
     "sourceUrls": [],
-    "lastVerified": ""
+    "lastVerified": "",
+    "addressVerified": false,
+    "coordinatesVerified": false,
+    "statusVerified": false,
+    "dataQuality": "imported_unverified",
+    "verifiedFields": [],
+    "needsReview": [
+      "address",
+      "coordinates",
+      "website",
+      "phone",
+      "openingHours"
+    ]
   },
   {
     "id": "aquaticum-spa-debreceni-gyogyfurdo",
@@ -1262,7 +1782,19 @@
     "website": "",
     "phone": "",
     "sourceUrls": [],
-    "lastVerified": ""
+    "lastVerified": "",
+    "addressVerified": false,
+    "coordinatesVerified": false,
+    "statusVerified": false,
+    "dataQuality": "imported_unverified",
+    "verifiedFields": [],
+    "needsReview": [
+      "address",
+      "coordinates",
+      "website",
+      "phone",
+      "openingHours"
+    ]
   },
   {
     "id": "hungarospa-gyogyfurdo",
@@ -1293,7 +1825,19 @@
     "website": "",
     "phone": "",
     "sourceUrls": [],
-    "lastVerified": ""
+    "lastVerified": "",
+    "addressVerified": false,
+    "coordinatesVerified": false,
+    "statusVerified": false,
+    "dataQuality": "imported_unverified",
+    "verifiedFields": [],
+    "needsReview": [
+      "address",
+      "coordinates",
+      "website",
+      "phone",
+      "openingHours"
+    ]
   },
   {
     "id": "hotel-beke-gyogyszallo",
@@ -1322,7 +1866,19 @@
     "website": "",
     "phone": "",
     "sourceUrls": [],
-    "lastVerified": ""
+    "lastVerified": "",
+    "addressVerified": false,
+    "coordinatesVerified": false,
+    "statusVerified": false,
+    "dataQuality": "imported_unverified",
+    "verifiedFields": [],
+    "needsReview": [
+      "address",
+      "coordinates",
+      "website",
+      "phone",
+      "openingHours"
+    ]
   },
   {
     "id": "puspokladanyi-gyogyfurdo",
@@ -1351,7 +1907,19 @@
     "website": "",
     "phone": "",
     "sourceUrls": [],
-    "lastVerified": ""
+    "lastVerified": "",
+    "addressVerified": false,
+    "coordinatesVerified": false,
+    "statusVerified": false,
+    "dataQuality": "imported_unverified",
+    "verifiedFields": [],
+    "needsReview": [
+      "address",
+      "coordinates",
+      "website",
+      "phone",
+      "openingHours"
+    ]
   },
   {
     "id": "kamilla-gyogy-termal-es-strandfurdo",
@@ -1380,7 +1948,19 @@
     "website": "",
     "phone": "",
     "sourceUrls": [],
-    "lastVerified": ""
+    "lastVerified": "",
+    "addressVerified": false,
+    "coordinatesVerified": false,
+    "statusVerified": false,
+    "dataQuality": "imported_unverified",
+    "verifiedFields": [],
+    "needsReview": [
+      "address",
+      "coordinates",
+      "website",
+      "phone",
+      "openingHours"
+    ]
   },
   {
     "id": "hajdunanasi-gyogyfurdo",
@@ -1410,7 +1990,19 @@
     "website": "",
     "phone": "",
     "sourceUrls": [],
-    "lastVerified": ""
+    "lastVerified": "",
+    "addressVerified": false,
+    "coordinatesVerified": false,
+    "statusVerified": false,
+    "dataQuality": "imported_unverified",
+    "verifiedFields": [],
+    "needsReview": [
+      "address",
+      "coordinates",
+      "website",
+      "phone",
+      "openingHours"
+    ]
   },
   {
     "id": "varosi-gyogyfurdo",
@@ -1439,7 +2031,19 @@
     "website": "",
     "phone": "",
     "sourceUrls": [],
-    "lastVerified": ""
+    "lastVerified": "",
+    "addressVerified": false,
+    "coordinatesVerified": false,
+    "statusVerified": false,
+    "dataQuality": "imported_unverified",
+    "verifiedFields": [],
+    "needsReview": [
+      "address",
+      "coordinates",
+      "website",
+      "phone",
+      "openingHours"
+    ]
   },
   {
     "id": "nadudvari-gyogyfurdo",
@@ -1468,7 +2072,19 @@
     "website": "",
     "phone": "",
     "sourceUrls": [],
-    "lastVerified": ""
+    "lastVerified": "",
+    "addressVerified": false,
+    "coordinatesVerified": false,
+    "statusVerified": false,
+    "dataQuality": "imported_unverified",
+    "verifiedFields": [],
+    "needsReview": [
+      "address",
+      "coordinates",
+      "website",
+      "phone",
+      "openingHours"
+    ]
   },
   {
     "id": "bocskai-strand-es-gyogyfurdo",
@@ -1497,7 +2113,19 @@
     "website": "",
     "phone": "",
     "sourceUrls": [],
-    "lastVerified": ""
+    "lastVerified": "",
+    "addressVerified": false,
+    "coordinatesVerified": false,
+    "statusVerified": false,
+    "dataQuality": "imported_unverified",
+    "verifiedFields": [],
+    "needsReview": [
+      "address",
+      "coordinates",
+      "website",
+      "phone",
+      "openingHours"
+    ]
   },
   {
     "id": "demjeni-thermal-spa",
@@ -1527,7 +2155,19 @@
     "website": "",
     "phone": "",
     "sourceUrls": [],
-    "lastVerified": ""
+    "lastVerified": "",
+    "addressVerified": false,
+    "coordinatesVerified": false,
+    "statusVerified": false,
+    "dataQuality": "imported_unverified",
+    "verifiedFields": [],
+    "needsReview": [
+      "address",
+      "coordinates",
+      "website",
+      "phone",
+      "openingHours"
+    ]
   },
   {
     "id": "varosi-egri-termalfurdo",
@@ -1558,7 +2198,19 @@
     "website": "",
     "phone": "",
     "sourceUrls": [],
-    "lastVerified": ""
+    "lastVerified": "",
+    "addressVerified": false,
+    "coordinatesVerified": false,
+    "statusVerified": false,
+    "dataQuality": "imported_unverified",
+    "verifiedFields": [],
+    "needsReview": [
+      "address",
+      "coordinates",
+      "website",
+      "phone",
+      "openingHours"
+    ]
   },
   {
     "id": "saliris-resort-spa-gyogyfurdo",
@@ -1589,7 +2241,19 @@
     "website": "",
     "phone": "",
     "sourceUrls": [],
-    "lastVerified": ""
+    "lastVerified": "",
+    "addressVerified": false,
+    "coordinatesVerified": false,
+    "statusVerified": false,
+    "dataQuality": "imported_unverified",
+    "verifiedFields": [],
+    "needsReview": [
+      "address",
+      "coordinates",
+      "website",
+      "phone",
+      "openingHours"
+    ]
   },
   {
     "id": "szendioxid-gyogygazfurdo-mofetta",
@@ -1619,7 +2283,19 @@
     "website": "",
     "phone": "",
     "sourceUrls": [],
-    "lastVerified": ""
+    "lastVerified": "",
+    "addressVerified": false,
+    "coordinatesVerified": false,
+    "statusVerified": false,
+    "dataQuality": "imported_unverified",
+    "verifiedFields": [],
+    "needsReview": [
+      "address",
+      "coordinates",
+      "website",
+      "phone",
+      "openingHours"
+    ]
   },
   {
     "id": "allami-gyogyfurdo-korhaz",
@@ -1649,7 +2325,20 @@
     "website": "",
     "phone": "",
     "sourceUrls": [],
-    "lastVerified": ""
+    "lastVerified": "",
+    "addressVerified": false,
+    "coordinatesVerified": false,
+    "statusVerified": false,
+    "dataQuality": "imported_unverified",
+    "verifiedFields": [],
+    "needsReview": [
+      "address",
+      "coordinates",
+      "website",
+      "phone",
+      "openingHours",
+      "price"
+    ]
   },
   {
     "id": "bukkszek-gyogy-es-strandfurdo",
@@ -1679,7 +2368,19 @@
     "website": "",
     "phone": "",
     "sourceUrls": [],
-    "lastVerified": ""
+    "lastVerified": "",
+    "addressVerified": false,
+    "coordinatesVerified": false,
+    "statusVerified": false,
+    "dataQuality": "imported_unverified",
+    "verifiedFields": [],
+    "needsReview": [
+      "address",
+      "coordinates",
+      "website",
+      "phone",
+      "openingHours"
+    ]
   },
   {
     "id": "tisza-szallo-gyogyfurdoje",
@@ -1709,7 +2410,19 @@
     "website": "",
     "phone": "",
     "sourceUrls": [],
-    "lastVerified": ""
+    "lastVerified": "",
+    "addressVerified": false,
+    "coordinatesVerified": false,
+    "statusVerified": false,
+    "dataQuality": "imported_unverified",
+    "verifiedFields": [],
+    "needsReview": [
+      "address",
+      "coordinates",
+      "website",
+      "phone",
+      "openingHours"
+    ]
   },
   {
     "id": "cserkeszolo-gyogy-es-strandfurdo",
@@ -1738,7 +2451,19 @@
     "website": "",
     "phone": "",
     "sourceUrls": [],
-    "lastVerified": ""
+    "lastVerified": "",
+    "addressVerified": false,
+    "coordinatesVerified": false,
+    "statusVerified": false,
+    "dataQuality": "imported_unverified",
+    "verifiedFields": [],
+    "needsReview": [
+      "address",
+      "coordinates",
+      "website",
+      "phone",
+      "openingHours"
+    ]
   },
   {
     "id": "kumania-gyogy-es-standfurdo",
@@ -1767,7 +2492,19 @@
     "website": "",
     "phone": "",
     "sourceUrls": [],
-    "lastVerified": ""
+    "lastVerified": "",
+    "addressVerified": false,
+    "coordinatesVerified": false,
+    "statusVerified": false,
+    "dataQuality": "imported_unverified",
+    "verifiedFields": [],
+    "needsReview": [
+      "address",
+      "coordinates",
+      "website",
+      "phone",
+      "openingHours"
+    ]
   },
   {
     "id": "akacliget-gyogy-es-strandfurdo",
@@ -1796,7 +2533,19 @@
     "website": "",
     "phone": "",
     "sourceUrls": [],
-    "lastVerified": ""
+    "lastVerified": "",
+    "addressVerified": false,
+    "coordinatesVerified": false,
+    "statusVerified": false,
+    "dataQuality": "imported_unverified",
+    "verifiedFields": [],
+    "needsReview": [
+      "address",
+      "coordinates",
+      "website",
+      "phone",
+      "openingHours"
+    ]
   },
   {
     "id": "tiszafuredi-gyogyfurdo",
@@ -1825,7 +2574,19 @@
     "website": "",
     "phone": "",
     "sourceUrls": [],
-    "lastVerified": ""
+    "lastVerified": "",
+    "addressVerified": false,
+    "coordinatesVerified": false,
+    "statusVerified": false,
+    "dataQuality": "imported_unverified",
+    "verifiedFields": [],
+    "needsReview": [
+      "address",
+      "coordinates",
+      "website",
+      "phone",
+      "openingHours"
+    ]
   },
   {
     "id": "berekfurdoi-gyogyfurdo",
@@ -1855,7 +2616,19 @@
     "website": "",
     "phone": "",
     "sourceUrls": [],
-    "lastVerified": ""
+    "lastVerified": "",
+    "addressVerified": false,
+    "coordinatesVerified": false,
+    "statusVerified": false,
+    "dataQuality": "imported_unverified",
+    "verifiedFields": [],
+    "needsReview": [
+      "address",
+      "coordinates",
+      "website",
+      "phone",
+      "openingHours"
+    ]
   },
   {
     "id": "brigetio-gyogyfurdo",
@@ -1884,7 +2657,19 @@
     "website": "",
     "phone": "",
     "sourceUrls": [],
-    "lastVerified": ""
+    "lastVerified": "",
+    "addressVerified": false,
+    "coordinatesVerified": false,
+    "statusVerified": false,
+    "dataQuality": "imported_unverified",
+    "verifiedFields": [],
+    "needsReview": [
+      "address",
+      "coordinates",
+      "website",
+      "phone",
+      "openingHours"
+    ]
   },
   {
     "id": "aquasziget",
@@ -1913,7 +2698,19 @@
     "website": "",
     "phone": "",
     "sourceUrls": [],
-    "lastVerified": ""
+    "lastVerified": "",
+    "addressVerified": false,
+    "coordinatesVerified": false,
+    "statusVerified": false,
+    "dataQuality": "imported_unverified",
+    "verifiedFields": [],
+    "needsReview": [
+      "address",
+      "coordinates",
+      "website",
+      "phone",
+      "openingHours"
+    ]
   },
   {
     "id": "cegledi-gyogy-es-strandfurdo",
@@ -1942,7 +2739,19 @@
     "website": "",
     "phone": "",
     "sourceUrls": [],
-    "lastVerified": ""
+    "lastVerified": "",
+    "addressVerified": false,
+    "coordinatesVerified": false,
+    "statusVerified": false,
+    "dataQuality": "imported_unverified",
+    "verifiedFields": [],
+    "needsReview": [
+      "address",
+      "coordinates",
+      "website",
+      "phone",
+      "openingHours"
+    ]
   },
   {
     "id": "thermal-hotel-lepence-spa",
@@ -1971,7 +2780,19 @@
     "website": "",
     "phone": "",
     "sourceUrls": [],
-    "lastVerified": ""
+    "lastVerified": "",
+    "addressVerified": false,
+    "coordinatesVerified": false,
+    "statusVerified": false,
+    "dataQuality": "imported_unverified",
+    "verifiedFields": [],
+    "needsReview": [
+      "address",
+      "coordinates",
+      "website",
+      "phone",
+      "openingHours"
+    ]
   },
   {
     "id": "abonyi-termal-es-strandfurdo",
@@ -2000,7 +2821,19 @@
     "website": "",
     "phone": "",
     "sourceUrls": [],
-    "lastVerified": ""
+    "lastVerified": "",
+    "addressVerified": false,
+    "coordinatesVerified": false,
+    "statusVerified": false,
+    "dataQuality": "imported_unverified",
+    "verifiedFields": [],
+    "needsReview": [
+      "address",
+      "coordinates",
+      "website",
+      "phone",
+      "openingHours"
+    ]
   },
   {
     "id": "barcsi-gyogyfurdo",
@@ -2029,7 +2862,19 @@
     "website": "",
     "phone": "",
     "sourceUrls": [],
-    "lastVerified": ""
+    "lastVerified": "",
+    "addressVerified": false,
+    "coordinatesVerified": false,
+    "statusVerified": false,
+    "dataQuality": "imported_unverified",
+    "verifiedFields": [],
+    "needsReview": [
+      "address",
+      "coordinates",
+      "website",
+      "phone",
+      "openingHours"
+    ]
   },
   {
     "id": "csokonyavisontai-gyogyfurdo",
@@ -2059,7 +2904,19 @@
     "website": "",
     "phone": "",
     "sourceUrls": [],
-    "lastVerified": ""
+    "lastVerified": "",
+    "addressVerified": false,
+    "coordinatesVerified": false,
+    "statusVerified": false,
+    "dataQuality": "imported_unverified",
+    "verifiedFields": [],
+    "needsReview": [
+      "address",
+      "coordinates",
+      "website",
+      "phone",
+      "openingHours"
+    ]
   },
   {
     "id": "igali-gyogyfurdo",
@@ -2089,7 +2946,19 @@
     "website": "",
     "phone": "",
     "sourceUrls": [],
-    "lastVerified": ""
+    "lastVerified": "",
+    "addressVerified": false,
+    "coordinatesVerified": false,
+    "statusVerified": false,
+    "dataQuality": "imported_unverified",
+    "verifiedFields": [],
+    "needsReview": [
+      "address",
+      "coordinates",
+      "website",
+      "phone",
+      "openingHours"
+    ]
   },
   {
     "id": "kaposvari-gyogyfurdo",
@@ -2118,7 +2987,19 @@
     "website": "",
     "phone": "",
     "sourceUrls": [],
-    "lastVerified": ""
+    "lastVerified": "",
+    "addressVerified": false,
+    "coordinatesVerified": false,
+    "statusVerified": false,
+    "dataQuality": "imported_unverified",
+    "verifiedFields": [],
+    "needsReview": [
+      "address",
+      "coordinates",
+      "website",
+      "phone",
+      "openingHours"
+    ]
   },
   {
     "id": "nagyatadi-termal-es-gyogyfurdo",
@@ -2147,7 +3028,19 @@
     "website": "",
     "phone": "",
     "sourceUrls": [],
-    "lastVerified": ""
+    "lastVerified": "",
+    "addressVerified": false,
+    "coordinatesVerified": false,
+    "statusVerified": false,
+    "dataQuality": "imported_unverified",
+    "verifiedFields": [],
+    "needsReview": [
+      "address",
+      "coordinates",
+      "website",
+      "phone",
+      "openingHours"
+    ]
   },
   {
     "id": "kisvardai-varfurdo",
@@ -2176,7 +3069,19 @@
     "website": "",
     "phone": "",
     "sourceUrls": [],
-    "lastVerified": ""
+    "lastVerified": "",
+    "addressVerified": false,
+    "coordinatesVerified": false,
+    "statusVerified": false,
+    "dataQuality": "imported_unverified",
+    "verifiedFields": [],
+    "needsReview": [
+      "address",
+      "coordinates",
+      "website",
+      "phone",
+      "openingHours"
+    ]
   },
   {
     "id": "aquarius-elmenyfurdo",
@@ -2205,7 +3110,19 @@
     "website": "",
     "phone": "",
     "sourceUrls": [],
-    "lastVerified": ""
+    "lastVerified": "",
+    "addressVerified": false,
+    "coordinatesVerified": false,
+    "statusVerified": false,
+    "dataQuality": "imported_unverified",
+    "verifiedFields": [],
+    "needsReview": [
+      "address",
+      "coordinates",
+      "website",
+      "phone",
+      "openingHours"
+    ]
   },
   {
     "id": "gunarasi-gyogyfurdo",
@@ -2232,7 +3149,19 @@
     "website": "",
     "phone": "",
     "sourceUrls": [],
-    "lastVerified": ""
+    "lastVerified": "",
+    "addressVerified": false,
+    "coordinatesVerified": false,
+    "statusVerified": false,
+    "dataQuality": "imported_unverified",
+    "verifiedFields": [],
+    "needsReview": [
+      "address",
+      "coordinates",
+      "website",
+      "phone",
+      "openingHours"
+    ]
   },
   {
     "id": "dunafoldvari-gyogyfurdo",
@@ -2262,7 +3191,19 @@
     "website": "",
     "phone": "",
     "sourceUrls": [],
-    "lastVerified": ""
+    "lastVerified": "",
+    "addressVerified": false,
+    "coordinatesVerified": false,
+    "statusVerified": false,
+    "dataQuality": "imported_unverified",
+    "verifiedFields": [],
+    "needsReview": [
+      "address",
+      "coordinates",
+      "website",
+      "phone",
+      "openingHours"
+    ]
   },
   {
     "id": "bukfurdo-thermal-spa",
@@ -2293,7 +3234,19 @@
     "website": "",
     "phone": "",
     "sourceUrls": [],
-    "lastVerified": ""
+    "lastVerified": "",
+    "addressVerified": false,
+    "coordinatesVerified": false,
+    "statusVerified": false,
+    "dataQuality": "imported_unverified",
+    "verifiedFields": [],
+    "needsReview": [
+      "address",
+      "coordinates",
+      "website",
+      "phone",
+      "openingHours"
+    ]
   },
   {
     "id": "vulkan-gyogy-es-elmenyfurdo",
@@ -2323,7 +3276,19 @@
     "website": "",
     "phone": "",
     "sourceUrls": [],
-    "lastVerified": ""
+    "lastVerified": "",
+    "addressVerified": false,
+    "coordinatesVerified": false,
+    "statusVerified": false,
+    "dataQuality": "imported_unverified",
+    "verifiedFields": [],
+    "needsReview": [
+      "address",
+      "coordinates",
+      "website",
+      "phone",
+      "openingHours"
+    ]
   },
   {
     "id": "sarvari-gyogy-es-wellnessfurdo",
@@ -2354,7 +3319,19 @@
     "website": "",
     "phone": "",
     "sourceUrls": [],
-    "lastVerified": ""
+    "lastVerified": "",
+    "addressVerified": false,
+    "coordinatesVerified": false,
+    "statusVerified": false,
+    "dataQuality": "imported_unverified",
+    "verifiedFields": [],
+    "needsReview": [
+      "address",
+      "coordinates",
+      "website",
+      "phone",
+      "openingHours"
+    ]
   },
   {
     "id": "st-gotthard-spa-wellness",
@@ -2384,7 +3361,19 @@
     "website": "",
     "phone": "",
     "sourceUrls": [],
-    "lastVerified": ""
+    "lastVerified": "",
+    "addressVerified": false,
+    "coordinatesVerified": false,
+    "statusVerified": false,
+    "dataQuality": "imported_unverified",
+    "verifiedFields": [],
+    "needsReview": [
+      "address",
+      "coordinates",
+      "website",
+      "phone",
+      "openingHours"
+    ]
   },
   {
     "id": "varkertfurdo",
@@ -2414,7 +3403,19 @@
     "website": "",
     "phone": "",
     "sourceUrls": [],
-    "lastVerified": ""
+    "lastVerified": "",
+    "addressVerified": false,
+    "coordinatesVerified": false,
+    "statusVerified": false,
+    "dataQuality": "imported_unverified",
+    "verifiedFields": [],
+    "needsReview": [
+      "address",
+      "coordinates",
+      "website",
+      "phone",
+      "openingHours"
+    ]
   },
   {
     "id": "hevizi-tofurdo",
@@ -2445,7 +3446,19 @@
     "website": "",
     "phone": "",
     "sourceUrls": [],
-    "lastVerified": ""
+    "lastVerified": "",
+    "addressVerified": false,
+    "coordinatesVerified": false,
+    "statusVerified": false,
+    "dataQuality": "imported_unverified",
+    "verifiedFields": [],
+    "needsReview": [
+      "address",
+      "coordinates",
+      "website",
+      "phone",
+      "openingHours"
+    ]
   },
   {
     "id": "lenti-termalfurdo-szent-gyorgy",
@@ -2474,7 +3487,19 @@
     "website": "",
     "phone": "",
     "sourceUrls": [],
-    "lastVerified": ""
+    "lastVerified": "",
+    "addressVerified": false,
+    "coordinatesVerified": false,
+    "statusVerified": false,
+    "dataQuality": "imported_unverified",
+    "verifiedFields": [],
+    "needsReview": [
+      "address",
+      "coordinates",
+      "website",
+      "phone",
+      "openingHours"
+    ]
   },
   {
     "id": "zalakarosi-furdo-granit",
@@ -2505,7 +3530,19 @@
     "website": "",
     "phone": "",
     "sourceUrls": [],
-    "lastVerified": ""
+    "lastVerified": "",
+    "addressVerified": false,
+    "coordinatesVerified": false,
+    "statusVerified": false,
+    "dataQuality": "imported_unverified",
+    "verifiedFields": [],
+    "needsReview": [
+      "address",
+      "coordinates",
+      "website",
+      "phone",
+      "openingHours"
+    ]
   },
   {
     "id": "kehida-termal-gyogyfurdo",
@@ -2535,6 +3572,18 @@
     "website": "",
     "phone": "",
     "sourceUrls": [],
-    "lastVerified": ""
+    "lastVerified": "",
+    "addressVerified": false,
+    "coordinatesVerified": false,
+    "statusVerified": false,
+    "dataQuality": "imported_unverified",
+    "verifiedFields": [],
+    "needsReview": [
+      "address",
+      "coordinates",
+      "website",
+      "phone",
+      "openingHours"
+    ]
   }
 ]

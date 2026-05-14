@@ -304,6 +304,15 @@ input[type="text"]:focus {
     color: var(--accent);
 }
 
+.bath-tag.verified-tag {
+    background: #ecfdf5;
+    color: #047857;
+}
+
+.bath-tag.verified-tag i {
+    color: #059669;
+}
+
 .bath-card .description {
     font-size: 0.9rem;
     color: var(--text-light);

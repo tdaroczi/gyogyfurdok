@@ -40,6 +40,26 @@ function escapeHtml(value) {
         .replace(/'/g, '&#039;');
 }
 
+function hasKnownValue(value) {
+    if (value === null || value === undefined) return false;
+    const normalized = String(value).trim().toLowerCase();
+    return normalized !== '' && normalized !== 'n/a';
+}
+
+function renderStatusBadge(status) {
+    if (status.className === 'status-unknown') return '';
+    return `
+        <span class="status-badge ${status.className}">
+            <span class="status-dot"></span>${escapeHtml(status.text)}
+        </span>
+    `;
+}
+
+function hasVerifiedLocation(bath) {
+    return bath.dataQuality === 'verified_location'
+        || (bath.addressVerified === true && bath.coordinatesVerified === true);
+}
+
 document.addEventListener('DOMContentLoaded', async () => {
     await loadBathData();
     initMap();
@@ -121,6 +141,27 @@ function fitMapToMarkers() {
 
 function createPopupContent(bath) {
     const status = getOpenStatus(bath.openingHours || bath.hours, bath.closedNote, bath.status);
+    const statusBadge = renderStatusBadge(status);
+    const addressHtml = hasKnownValue(bath.address)
+        ? `<div class="popup-row"><i class="fa-solid fa-map-pin" aria-hidden="true"></i> ${escapeHtml(bath.address)}</div>`
+        : '';
+    const countyHtml = hasKnownValue(bath.county)
+        ? `<div class="popup-row"><i class="fa-solid fa-location-dot" aria-hidden="true"></i> ${escapeHtml(bath.county)}</div>`
+        : '';
+    const hoursHtml = hasKnownValue(bath.openingHours || bath.hours)
+        ? `<div class="popup-row"><i class="fa-solid fa-clock" aria-hidden="true"></i> ${escapeHtml(bath.openingHours || bath.hours)}</div>`
+        : '';
+    const price = formatPrice(bath);
+    const priceHtml = price
+        ? `<div class="popup-row"><i class="fa-solid fa-money-bill-wave" aria-hidden="true"></i> ${escapeHtml(price)}</div>`
+        : '';
+    const rating = formatRating(bath);
+    const ratingHtml = rating
+        ? `<div class="popup-row"><i class="fa-solid fa-star" aria-hidden="true"></i> ${escapeHtml(rating)}</div>`
+        : '';
+    const verifiedLocationHtml = hasVerifiedLocation(bath)
+        ? '<div class="popup-row"><i class="fa-solid fa-circle-check" aria-hidden="true"></i> Ellenőrzött helyszín</div>'
+        : '';
     const indicationsHtml = bath.indications && bath.indications.length > 0
         ? `<div class="popup-row" style="flex-wrap:wrap;"><i class="fa-solid fa-heart-pulse" aria-hidden="true"></i> ${bath.indications.map(escapeHtml).join(', ')}</div>`
         : '';
@@ -134,15 +175,14 @@ function createPopupContent(bath) {
         <div class="popup-content">
             <div style="display:flex; justify-content:space-between; align-items:start; margin-bottom:0.5rem; border-bottom:1px solid #eee; padding-bottom:0.5rem;">
                 <h3 style="margin:0; border:none; padding:0;">${escapeHtml(bath.name)}</h3>
-                <span class="status-badge ${status.className}">
-                    <span class="status-dot"></span>${escapeHtml(status.text)}
-                </span>
+                ${statusBadge}
             </div>
-            <div class="popup-row"><i class="fa-solid fa-map-pin" aria-hidden="true"></i> ${escapeHtml(bath.address)}</div>
-            <div class="popup-row"><i class="fa-solid fa-location-dot" aria-hidden="true"></i> ${escapeHtml(bath.county)}</div>
-            <div class="popup-row"><i class="fa-solid fa-clock" aria-hidden="true"></i> ${escapeHtml(bath.openingHours || bath.hours || 'Nyitvatartás ellenőrzés alatt')}</div>
-            <div class="popup-row"><i class="fa-solid fa-money-bill-wave" aria-hidden="true"></i> ${escapeHtml(formatPrice(bath))}</div>
-            <div class="popup-row"><i class="fa-solid fa-star" aria-hidden="true"></i> ${escapeHtml(formatRating(bath))}</div>
+            ${addressHtml}
+            ${countyHtml}
+            ${hoursHtml}
+            ${priceHtml}
+            ${ratingHtml}
+            ${verifiedLocationHtml}
             ${closedHtml}
             ${waterHtml}
             ${indicationsHtml}
@@ -175,6 +215,18 @@ function renderList(baths) {
     }
     baths.forEach(bath => {
         const status = getOpenStatus(bath.openingHours || bath.hours, bath.closedNote, bath.status);
+        const statusBadge = renderStatusBadge(status);
+        const price = formatPrice(bath);
+        const rating = formatRating(bath);
+        const priceTag = price
+            ? `<div class="bath-tag price-tag"><i class="fa-solid fa-tag" aria-hidden="true"></i> ${escapeHtml(price)}</div>`
+            : '';
+        const ratingTag = rating
+            ? `<div class="bath-tag rating-tag"><i class="fa-solid fa-star" aria-hidden="true"></i> ${escapeHtml(rating)}</div>`
+            : '';
+        const verifiedLocationTag = hasVerifiedLocation(bath)
+            ? '<div class="bath-tag verified-tag"><i class="fa-solid fa-circle-check" aria-hidden="true"></i> Ellenőrzött helyszín</div>'
+            : '';
         const indicationsText = bath.indications && bath.indications.length > 0
             ? bath.indications.slice(0, 3).map(escapeHtml).join(', ') + (bath.indications.length > 3 ? '...' : '')
             : '';
@@ -190,14 +242,13 @@ function renderList(baths) {
         card.innerHTML = `
             <div style="display:flex; justify-content:space-between; align-items:start;">
                 <h3>${escapeHtml(bath.name)}</h3>
-                <span class="status-badge ${status.className}">
-                    <span class="status-dot"></span>${escapeHtml(status.text)}
-                </span>
+                ${statusBadge}
             </div>
             <div class="meta">
                 <div class="bath-tag"><i class="fa-solid fa-location-dot" aria-hidden="true"></i> ${escapeHtml(bath.county)}</div>
-                <div class="bath-tag price-tag"><i class="fa-solid fa-tag" aria-hidden="true"></i> ${escapeHtml(formatPrice(bath))}</div>
-                <div class="bath-tag rating-tag"><i class="fa-solid fa-star" aria-hidden="true"></i> ${escapeHtml(formatRating(bath))}</div>
+                ${priceTag}
+                ${ratingTag}
+                ${verifiedLocationTag}
                 ${bath.distance ? `<div class="bath-tag"><i class="fa-solid fa-route" aria-hidden="true"></i> ${bath.distance.toFixed(1)} km</div>` : ''}
             </div>
             ${indicationsText ? `<p class="indications"><i class="fa-solid fa-heart-pulse" style="color:var(--secondary);margin-right:0.3rem;" aria-hidden="true"></i>${indicationsText}</p>` : ''}
@@ -444,15 +495,15 @@ function applySort(baths, criteria) {
 }
 
 function formatPrice(bath) {
-    if (bath.priceLabel) return bath.priceLabel;
+    if (hasKnownValue(bath.priceLabel)) return bath.priceLabel;
     if (typeof bath.price === 'number') return `${bath.price.toLocaleString('hu-HU')} Ft`;
-    return 'N/A';
+    return null;
 }
 
 function formatRating(bath) {
-    if (bath.ratingLabel) return bath.ratingLabel === 'N/A' ? 'N/A' : `${bath.ratingLabel}/5`;
+    if (hasKnownValue(bath.ratingLabel)) return `${bath.ratingLabel}/5`;
     if (typeof bath.rating === 'number') return `${bath.rating.toFixed(1)}/5`;
-    return 'N/A';
+    return null;
 }
 
 function updateListSummary(visibleCount, totalCount) {
@@ -543,7 +594,7 @@ function getOpenStatus(hoursString, closedNote, status = 'unknown') {
     // Example: "07:00 - 19:00" OR "06:00 - 12:00, 15:00 - 21:00"
     // Or day-specific: "Hétfő: ZÁRVA; Kedd: 10:00 - 20:00; ..."
     if (closedNote || status === 'closed' || status === 'temporarily_closed') return { isOpen: false, text: 'Zárva', className: 'status-closed' };
-    if (!hoursString) return { isOpen: false, text: 'Ellenőrzés alatt', className: 'status-unknown' };
+    if (!hoursString) return { isOpen: false, text: 'Nyitvatartás nem ismert', className: 'status-unknown' };
 
     const now = new Date();
     const currentHour = now.getHours();

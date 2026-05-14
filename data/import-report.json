@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-05-14T09:38:22.038Z",
+  "generatedAt": "2026-05-14T09:52:44.738Z",
   "source": "data/furdok_kesz.csv",
   "header": [
     "Megye",
@@ -39,17 +39,17 @@
     "price": 22,
     "rating": 4,
     "medicalIndications": 2,
-    "openingHours": 81,
-    "website": 58,
-    "phone": 59
+    "openingHours": 79,
+    "website": 55,
+    "phone": 57
   },
   "quality": {
-    "verifiedLocation": 27,
-    "importedUnverified": 59,
-    "addressVerified": 30,
-    "coordinatesVerified": 27,
-    "statusVerified": 4,
-    "reviewQueue": 80
+    "verifiedLocation": 29,
+    "importedUnverified": 57,
+    "addressVerified": 33,
+    "coordinatesVerified": 29,
+    "statusVerified": 5,
+    "reviewQueue": 78
   },
   "duplicateCoordinates": {},
   "reviewQueue": [
@@ -579,51 +579,6 @@
       "lastVerified": ""
     },
     {
-      "id": "abonyi-termal-es-strandfurdo",
-      "name": "Abonyi Termál- és Strandfürdő",
-      "settlement": "Abony",
-      "county": "Pest",
-      "dataQuality": "imported_unverified",
-      "needsReview": [
-        "address",
-        "coordinates",
-        "website",
-        "phone",
-        "openingHours"
-      ],
-      "lastVerified": ""
-    },
-    {
-      "id": "cegledi-gyogy-es-strandfurdo",
-      "name": "Ceglédi Gyógy- és Strandfürdő",
-      "settlement": "Cegléd",
-      "county": "Pest",
-      "dataQuality": "imported_unverified",
-      "needsReview": [
-        "address",
-        "coordinates",
-        "website",
-        "phone",
-        "openingHours"
-      ],
-      "lastVerified": ""
-    },
-    {
-      "id": "thermal-hotel-lepence-spa",
-      "name": "Thermal Hotel Lepence Spa",
-      "settlement": "Visegrád",
-      "county": "Pest",
-      "dataQuality": "imported_unverified",
-      "needsReview": [
-        "address",
-        "coordinates",
-        "website",
-        "phone",
-        "openingHours"
-      ],
-      "lastVerified": ""
-    },
-    {
       "id": "barcsi-gyogyfurdo",
       "name": "Barcsi Gyógyfürdő",
       "settlement": "Barcs",
@@ -918,6 +873,18 @@
         "openingHours",
         "price",
         "rating"
+      ],
+      "lastVerified": "2026-05-14"
+    },
+    {
+      "id": "abonyi-termal-es-strandfurdo",
+      "name": "Abony Városi Strand- és Termálfürdő",
+      "settlement": "Abony",
+      "county": "Pest",
+      "dataQuality": "imported_unverified",
+      "needsReview": [
+        "coordinates",
+        "phone"
       ],
       "lastVerified": "2026-05-14"
     },

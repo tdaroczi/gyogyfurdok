@@ -2828,20 +2828,20 @@
   },
   {
     "id": "cegledi-gyogy-es-strandfurdo",
-    "name": "Ceglédi Gyógy- és Strandfürdő",
+    "name": "Ceglédi Gyógyfürdő és Szabadidőközpont",
     "settlement": "Cegléd",
     "county": "Pest",
     "sourceCounty": "Pest",
     "address": "2700 Cegléd, Fürdő út 27-29.",
-    "lat": 47.190556,
-    "lon": 19.795833,
+    "lat": 47.2012458,
+    "lon": 19.7354544,
     "price": 4900,
     "priceLabel": "4900 Ft",
     "priceMin": 4900,
     "priceMax": 4900,
     "rating": 4.5,
     "ratingLabel": "4.5",
-    "openingHours": "",
+    "openingHours": "Hétfő: 09:00 - 19:00; Kedd: 09:00 - 19:00; Szerda: 09:00 - 19:00; Csütörtök: 09:00 - 19:00; Péntek: 09:00 - 19:00; Szombat: 09:00 - 19:00; Vasárnap: 09:00 - 19:00",
     "status": "unknown",
     "closedNote": "",
     "waterComposition": "Na(Cl, HCO3) (Cegléd Kincse)",
@@ -2850,39 +2850,43 @@
       "Mozgásszervi betegségek"
     ],
     "description": "Na(Cl, HCO3) (Cegléd Kincse) gyógyvíz, fő javallat: Mozgásszervi betegségek.",
-    "website": "",
-    "phone": "",
-    "sourceUrls": [],
-    "lastVerified": "",
-    "addressVerified": false,
-    "coordinatesVerified": false,
+    "website": "https://cegledfurdo.hu",
+    "phone": "+36 53 505 000",
+    "sourceUrls": [
+      "https://cegledfurdo.hu/elerhetoseg/",
+      "https://cegledfurdo.hu/nyitvatartas/",
+      "https://www.openstreetmap.org/search?query=Cegl%C3%A9di%20Gy%C3%B3gyf%C3%BCrd%C5%91%20%C3%A9s%20Szabadid%C5%91k%C3%B6zpont%20F%C3%BCrd%C5%91%20%C3%BAt%2027-29"
+    ],
+    "lastVerified": "2026-05-14",
+    "addressVerified": true,
+    "coordinatesVerified": true,
     "statusVerified": false,
-    "dataQuality": "imported_unverified",
-    "verifiedFields": [],
-    "needsReview": [
+    "dataQuality": "verified_location",
+    "verifiedFields": [
       "address",
       "coordinates",
       "website",
       "phone",
       "openingHours"
-    ]
+    ],
+    "needsReview": []
   },
   {
     "id": "thermal-hotel-lepence-spa",
-    "name": "Thermal Hotel Lepence Spa",
+    "name": "Thermal Hotel Visegrád Lepence Spa",
     "settlement": "Visegrád",
     "county": "Pest",
     "sourceCounty": "Pest",
-    "address": "2025 Visegrád, Lepence-völgy",
-    "lat": 47.778056,
-    "lon": 18.970833,
+    "address": "2025 Visegrád, Lepence völgy 2.",
+    "lat": 47.7645098,
+    "lon": 18.9528486,
     "price": null,
     "priceLabel": "Változó",
     "priceMin": null,
     "priceMax": null,
     "rating": 4.7,
     "ratingLabel": "4.7",
-    "openingHours": "",
+    "openingHours": "Hétfő: 08:00 - 21:00; Kedd: 08:00 - 21:00; Szerda: 08:00 - 21:00; Csütörtök: 08:00 - 21:00; Péntek: 08:00 - 21:00; Szombat: 08:00 - 21:00; Vasárnap: 08:00 - 21:00",
     "status": "unknown",
     "closedNote": "",
     "waterComposition": "Na(Cl, HCO3)",
@@ -2891,30 +2895,34 @@
       "Mozgásszervi prevenció"
     ],
     "description": "Na(Cl, HCO3) gyógyvíz, fő javallat: Mozgásszervi prevenció.",
-    "website": "",
-    "phone": "",
-    "sourceUrls": [],
-    "lastVerified": "",
-    "addressVerified": false,
-    "coordinatesVerified": false,
+    "website": "https://thv.hu/lepence-spa/lepence-spa-wellness",
+    "phone": "+36 26 801 970",
+    "sourceUrls": [
+      "https://thv.hu/lepence-spa/lepence-spa-wellness",
+      "https://thv.hu/kapcsolat",
+      "https://www.openstreetmap.org/search?query=Thermal%20Hotel%20Visegr%C3%A1d%20Lepence%20v%C3%B6lgy%202"
+    ],
+    "lastVerified": "2026-05-14",
+    "addressVerified": true,
+    "coordinatesVerified": true,
     "statusVerified": false,
-    "dataQuality": "imported_unverified",
-    "verifiedFields": [],
-    "needsReview": [
+    "dataQuality": "verified_location",
+    "verifiedFields": [
       "address",
       "coordinates",
       "website",
       "phone",
       "openingHours"
-    ]
+    ],
+    "needsReview": []
   },
   {
     "id": "abonyi-termal-es-strandfurdo",
-    "name": "Abonyi Termál- és Strandfürdő",
+    "name": "Abony Városi Strand- és Termálfürdő",
     "settlement": "Abony",
     "county": "Pest",
     "sourceCounty": "Pest",
-    "address": "2740 Abony, Kálvin János u. 1.",
+    "address": "2740 Abony, Kálvin u. 10.",
     "lat": 47.180833,
     "lon": 20.005833,
     "price": 2500,
@@ -2924,29 +2932,33 @@
     "rating": 4.2,
     "ratingLabel": "4.2",
     "openingHours": "",
-    "status": "unknown",
-    "closedNote": "",
+    "status": "temporarily_closed",
+    "closedNote": "Jelenleg zárva tart. Tervezett nyitás: 2027 májusa.",
     "waterComposition": "NaHCO3",
     "medicalIndications": "Általános rekreáció",
     "indications": [
       "Általános rekreáció"
     ],
     "description": "NaHCO3 gyógyvíz, fő javallat: Általános rekreáció.",
-    "website": "",
+    "website": "https://abony.hu/varosunk/varosi-termal-es-strandfurdo",
     "phone": "",
-    "sourceUrls": [],
-    "lastVerified": "",
-    "addressVerified": false,
+    "sourceUrls": [
+      "https://abony.hu/varosunk/varosi-termal-es-strandfurdo"
+    ],
+    "lastVerified": "2026-05-14",
+    "addressVerified": true,
     "coordinatesVerified": false,
-    "statusVerified": false,
+    "statusVerified": true,
     "dataQuality": "imported_unverified",
-    "verifiedFields": [],
-    "needsReview": [
+    "verifiedFields": [
       "address",
-      "coordinates",
+      "status",
       "website",
-      "phone",
-      "openingHours"
+      "openingStatus"
+    ],
+    "needsReview": [
+      "coordinates",
+      "phone"
     ]
   },
   {

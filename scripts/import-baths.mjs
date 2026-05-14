@@ -355,6 +355,56 @@ const MANUAL_OVERRIDES = new Map([
         ],
         lastVerified: "2026-05-14"
     }],
+    ["cegledi-gyogy-es-strandfurdo", {
+        name: "Ceglédi Gyógyfürdő és Szabadidőközpont",
+        address: "2700 Cegléd, Fürdő út 27-29.",
+        lat: 47.2012458,
+        lon: 19.7354544,
+        phone: "+36 53 505 000",
+        website: "https://cegledfurdo.hu",
+        openingHours: "Hétfő: 09:00 - 19:00; Kedd: 09:00 - 19:00; Szerda: 09:00 - 19:00; Csütörtök: 09:00 - 19:00; Péntek: 09:00 - 19:00; Szombat: 09:00 - 19:00; Vasárnap: 09:00 - 19:00",
+        addressVerified: true,
+        coordinatesVerified: true,
+        sourceUrls: [
+            "https://cegledfurdo.hu/elerhetoseg/",
+            "https://cegledfurdo.hu/nyitvatartas/",
+            "https://www.openstreetmap.org/search?query=Cegl%C3%A9di%20Gy%C3%B3gyf%C3%BCrd%C5%91%20%C3%A9s%20Szabadid%C5%91k%C3%B6zpont%20F%C3%BCrd%C5%91%20%C3%BAt%2027-29"
+        ],
+        lastVerified: "2026-05-14"
+    }],
+    ["thermal-hotel-lepence-spa", {
+        name: "Thermal Hotel Visegrád Lepence Spa",
+        address: "2025 Visegrád, Lepence völgy 2.",
+        lat: 47.7645098,
+        lon: 18.9528486,
+        phone: "+36 26 801 970",
+        website: "https://thv.hu/lepence-spa/lepence-spa-wellness",
+        openingHours: "Hétfő: 08:00 - 21:00; Kedd: 08:00 - 21:00; Szerda: 08:00 - 21:00; Csütörtök: 08:00 - 21:00; Péntek: 08:00 - 21:00; Szombat: 08:00 - 21:00; Vasárnap: 08:00 - 21:00",
+        addressVerified: true,
+        coordinatesVerified: true,
+        sourceUrls: [
+            "https://thv.hu/lepence-spa/lepence-spa-wellness",
+            "https://thv.hu/kapcsolat",
+            "https://www.openstreetmap.org/search?query=Thermal%20Hotel%20Visegr%C3%A1d%20Lepence%20v%C3%B6lgy%202"
+        ],
+        lastVerified: "2026-05-14"
+    }],
+    ["abonyi-termal-es-strandfurdo", {
+        name: "Abony Városi Strand- és Termálfürdő",
+        address: "2740 Abony, Kálvin u. 10.",
+        lat: 47.180833,
+        lon: 20.005833,
+        website: "https://abony.hu/varosunk/varosi-termal-es-strandfurdo",
+        status: "temporarily_closed",
+        closedNote: "Jelenleg zárva tart. Tervezett nyitás: 2027 májusa.",
+        openingHours: "",
+        addressVerified: true,
+        statusVerified: true,
+        sourceUrls: [
+            "https://abony.hu/varosunk/varosi-termal-es-strandfurdo"
+        ],
+        lastVerified: "2026-05-14"
+    }],
     ["hullam-uszoda-strand-es-gyogyfurdo", {
         name: "Hullámfürdő",
         address: "7623 Pécs, Szendrey Júlia u. 7.",

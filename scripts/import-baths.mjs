@@ -643,6 +643,123 @@ const MANUAL_OVERRIDES = new Map([
         ],
         lastVerified: "2026-05-14"
     }],
+    ["varosi-gyogy-es-strandfurdo", {
+        name: "Csongrádi Gyógyfürdő és Uszoda",
+        address: "6640 Csongrád, Dob u. 3-5.",
+        lat: 46.7096778,
+        lon: 20.1452097,
+        phone: "+36 63 850 900",
+        website: "https://csongradfurdo.hu",
+        addressVerified: true,
+        coordinatesVerified: true,
+        sourceUrls: [
+            "https://csongradfurdo.hu/kapcsolat/",
+            "https://csongradfurdo.hu/uj-nyitvatartas/",
+            "https://www.openstreetmap.org/search?query=Csongr%C3%A1di%20Gy%C3%B3gyf%C3%BCrd%C5%91"
+        ],
+        lastVerified: "2026-05-14"
+    }],
+    ["hagymatikum-gyogyfurdo", {
+        name: "Hagymatikum Gyógyfürdő",
+        address: "6900 Makó, Makovecz tér 6.",
+        lat: 46.2153036,
+        lon: 20.4731404,
+        phone: "+36 62 511 220",
+        website: "https://hagymatikum.hu",
+        openingHours: "Hétfő: 09:00 - 20:00; Kedd: 09:00 - 20:00; Szerda: 09:00 - 20:00; Csütörtök: 09:00 - 20:00; Péntek: 09:00 - 22:00; Szombat: 09:00 - 22:00; Vasárnap: 09:00 - 20:00",
+        addressVerified: true,
+        coordinatesVerified: true,
+        sourceUrls: [
+            "https://hagymatikum.hu/kapcsolat/",
+            "https://hagymatikum.hu/nyitvatartas/",
+            "https://www.openstreetmap.org/search?query=Hagymatikum%20Mak%C3%B3%20Makovecz%20t%C3%A9r%206"
+        ],
+        lastVerified: "2026-05-14"
+    }],
+    ["szent-erzsebet-gyogyfurdo", {
+        name: "Szent Erzsébet Mórahalmi Gyógyfürdő",
+        address: "6782 Mórahalom, Szent László park 4.",
+        lat: 46.218085,
+        lon: 19.886994,
+        phone: "+36 62 281 039",
+        website: "https://erzsebetfurdo.morahalom.hu/hu",
+        openingHours: "Hétfő: 08:00 - 20:00; Kedd: 08:00 - 20:00; Szerda: 08:00 - 20:00; Csütörtök: 08:00 - 22:00; Péntek: 08:00 - 22:00; Szombat: 08:00 - 22:00; Vasárnap: 08:00 - 20:00",
+        addressVerified: true,
+        coordinatesVerified: true,
+        sourceUrls: [
+            "https://erzsebetfurdo.morahalom.hu/hu/kapcsolat",
+            "https://erzsebetfurdo.morahalom.hu/hu/furdo-nyitva-tartas",
+            "https://www.openstreetmap.org/search?query=Szent%20Erzs%C3%A9bet%20Gy%C3%B3gyf%C3%BCrd%C5%91%20M%C3%B3rahalom"
+        ],
+        lastVerified: "2026-05-14"
+    }],
+    ["anna-gyogy-termal-es-elmenyfurdo", {
+        name: "Anna Fürdő",
+        address: "6720 Szeged, Tisza Lajos krt. 24.",
+        lat: 46.2559202,
+        lon: 20.1492698,
+        phone: "+36 62 553 333",
+        website: "https://www.szegedsport.hu/letesitmenyek/anna-furdo",
+        openingHours: "Hétfő: 06:00 - 20:00; Kedd: 06:00 - 20:00; Szerda: 06:00 - 20:00; Csütörtök: 06:00 - 20:00; Péntek: 06:00 - 20:00; Szombat: 07:15 - 19:00; Vasárnap: 07:15 - 19:00",
+        addressVerified: true,
+        coordinatesVerified: true,
+        sourceUrls: [
+            "https://www.szegedsport.hu/kapcsolat?letesitmeny=anna-furdo",
+            "https://www.szegedsport.hu/nyitvatartas",
+            "https://www.openstreetmap.org/search?query=Anna%20F%C3%BCrd%C5%91%20Szeged"
+        ],
+        lastVerified: "2026-05-14"
+    }],
+    ["napfenyfurdo-aquapolis", {
+        name: "Napfényfürdő Aquapolis Szeged",
+        address: "6726 Szeged, Torontál tér 6.",
+        lat: 46.25140625398058,
+        lon: 20.159415421521206,
+        phone: "+36 62 566 466",
+        website: "https://www.napfenyfurdoaquapolis.com",
+        openingHours: "Hétfő: 07:00 - 19:00; Kedd: 07:00 - 19:00; Szerda: 07:00 - 19:00; Csütörtök: 07:00 - 19:00; Péntek: 07:00 - 20:00; Szombat: 07:00 - 20:00; Vasárnap: 07:00 - 20:00",
+        addressVerified: true,
+        coordinatesVerified: true,
+        sourceUrls: [
+            "https://www.napfenyfurdoaquapolis.com/hu/kapcsolat/",
+            "https://www.napfenyfurdoaquapolis.com/hu/nyitvatartas/",
+            "https://www.openstreetmap.org/search?query=Napf%C3%A9nyf%C3%BCrd%C5%91%20Aquapolis"
+        ],
+        lastVerified: "2026-05-14"
+    }],
+    ["szentesi-gyogyfurdo", {
+        name: "Szentesi Termál Gyógyfürdő",
+        address: "6600 Szentes, Ady E. u. 44.",
+        lat: 46.6590088,
+        lon: 20.2558028,
+        phone: "+36 63 313 766",
+        website: "https://www.szentes.hu/mult/turizmus/sport/termal-gyogyfurdo/",
+        openingHours: "Hétfő: 08:00 - 16:00; Kedd: 08:00 - 20:00; Szerda: 08:00 - 20:00; Csütörtök: 08:00 - 20:00; Péntek: 08:00 - 20:00; Szombat: 09:00 - 20:00; Vasárnap: 09:00 - 20:00",
+        addressVerified: true,
+        coordinatesVerified: true,
+        sourceUrls: [
+            "https://www.szentes.hu/mult/turizmus/sport/termal-gyogyfurdo/",
+            "https://visitszentes.hu/venue/termal-gyogyfurdo/",
+            "https://www.openstreetmap.org/search?query=Term%C3%A1l%20Gy%C3%B3gyf%C3%BCrd%C5%91%20Szentes%20Ady%20Endre%20utca%2044"
+        ],
+        lastVerified: "2026-05-14"
+    }],
+    ["borbala-gyogyfurdo", {
+        name: "Borbála Gyógyfürdő Algyő",
+        address: "6750 Algyő, Sport u. 9.",
+        lat: 46.32654,
+        lon: 20.20042,
+        phone: "+36 20 374 5770",
+        website: "https://borbalafurdo.hu",
+        openingHours: "Hétfő: 08:00 - 20:00; Kedd: 08:00 - 20:00; Szerda: 08:00 - 20:00; Csütörtök: 08:00 - 20:00; Péntek: 08:00 - 20:00; Szombat: 08:00 - 20:00; Vasárnap: 08:00 - 20:00",
+        addressVerified: true,
+        coordinatesVerified: true,
+        sourceUrls: [
+            "https://borbalafurdo.hu/kapcsolat/",
+            "https://www.openstreetmap.org/search?query=Algy%C5%91%20Sport%20utca%209"
+        ],
+        lastVerified: "2026-05-14"
+    }],
     ["hullam-uszoda-strand-es-gyogyfurdo", {
         name: "Hullámfürdő",
         address: "7623 Pécs, Szendrey Júlia u. 7.",

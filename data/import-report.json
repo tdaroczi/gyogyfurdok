@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-05-14T15:17:08.182Z",
+  "generatedAt": "2026-05-14T15:33:26.570Z",
   "source": "data/furdok_kesz.csv",
   "header": [
     "Megye",
@@ -39,17 +39,17 @@
     "price": 22,
     "rating": 4,
     "medicalIndications": 2,
-    "openingHours": 71,
-    "website": 41,
-    "phone": 45
+    "openingHours": 65,
+    "website": 34,
+    "phone": 38
   },
   "quality": {
-    "verifiedLocation": 42,
-    "importedUnverified": 44,
-    "addressVerified": 47,
-    "coordinatesVerified": 43,
+    "verifiedLocation": 49,
+    "importedUnverified": 37,
+    "addressVerified": 54,
+    "coordinatesVerified": 50,
     "statusVerified": 6,
-    "reviewQueue": 70
+    "reviewQueue": 64
   },
   "duplicateCoordinates": {},
   "reviewQueue": [
@@ -58,111 +58,6 @@
       "name": "Szigetvári Gyógyfürdő",
       "settlement": "Szigetvár",
       "county": "Baranya",
-      "dataQuality": "imported_unverified",
-      "needsReview": [
-        "address",
-        "coordinates",
-        "website",
-        "phone",
-        "openingHours"
-      ],
-      "lastVerified": ""
-    },
-    {
-      "id": "borbala-gyogyfurdo",
-      "name": "Borbála Gyógyfürdő",
-      "settlement": "Algyő",
-      "county": "Csongrád-Csanád",
-      "dataQuality": "imported_unverified",
-      "needsReview": [
-        "address",
-        "coordinates",
-        "website",
-        "phone",
-        "openingHours"
-      ],
-      "lastVerified": ""
-    },
-    {
-      "id": "varosi-gyogy-es-strandfurdo",
-      "name": "Városi Gyógy- és Strandfürdő",
-      "settlement": "Csongrád",
-      "county": "Csongrád-Csanád",
-      "dataQuality": "imported_unverified",
-      "needsReview": [
-        "address",
-        "coordinates",
-        "website",
-        "phone",
-        "openingHours"
-      ],
-      "lastVerified": ""
-    },
-    {
-      "id": "hagymatikum-gyogyfurdo",
-      "name": "Hagymatikum Gyógyfürdő",
-      "settlement": "Makó",
-      "county": "Csongrád-Csanád",
-      "dataQuality": "imported_unverified",
-      "needsReview": [
-        "address",
-        "coordinates",
-        "website",
-        "phone",
-        "openingHours"
-      ],
-      "lastVerified": ""
-    },
-    {
-      "id": "szent-erzsebet-gyogyfurdo",
-      "name": "Szent Erzsébet Gyógyfürdő",
-      "settlement": "Mórahalom",
-      "county": "Csongrád-Csanád",
-      "dataQuality": "imported_unverified",
-      "needsReview": [
-        "address",
-        "coordinates",
-        "website",
-        "phone",
-        "openingHours"
-      ],
-      "lastVerified": ""
-    },
-    {
-      "id": "anna-gyogy-termal-es-elmenyfurdo",
-      "name": "Anna Gyógy-Termál és Élményfürdő",
-      "settlement": "Szeged",
-      "county": "Csongrád-Csanád",
-      "dataQuality": "imported_unverified",
-      "needsReview": [
-        "address",
-        "coordinates",
-        "website",
-        "phone",
-        "openingHours"
-      ],
-      "lastVerified": ""
-    },
-    {
-      "id": "napfenyfurdo-aquapolis",
-      "name": "Napfényfürdő Aquapolis",
-      "settlement": "Szeged",
-      "county": "Csongrád-Csanád",
-      "dataQuality": "imported_unverified",
-      "needsReview": [
-        "address",
-        "coordinates",
-        "website",
-        "phone",
-        "openingHours"
-      ],
-      "lastVerified": ""
-    },
-    {
-      "id": "szentesi-gyogyfurdo",
-      "name": "Szentesi Gyógyfürdő",
-      "settlement": "Szentes",
-      "county": "Csongrád-Csanád",
       "dataQuality": "imported_unverified",
       "needsReview": [
         "address",
@@ -949,6 +844,17 @@
       "dataQuality": "verified_location",
       "needsReview": [
         "phone"
+      ],
+      "lastVerified": "2026-05-14"
+    },
+    {
+      "id": "varosi-gyogy-es-strandfurdo",
+      "name": "Csongrádi Gyógyfürdő és Uszoda",
+      "settlement": "Csongrád",
+      "county": "Csongrád-Csanád",
+      "dataQuality": "verified_location",
+      "needsReview": [
+        "openingHours"
       ],
       "lastVerified": "2026-05-14"
     },

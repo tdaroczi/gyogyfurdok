@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-05-14T08:47:06.422Z",
+  "generatedAt": "2026-05-14T09:01:25.026Z",
   "source": "data/furdok_kesz.csv",
   "header": [
     "Megye",
@@ -40,14 +40,14 @@
     "rating": 4,
     "medicalIndications": 2,
     "openingHours": 86,
-    "website": 75,
-    "phone": 75
+    "website": 69,
+    "phone": 69
   },
   "quality": {
-    "verifiedLocation": 10,
-    "importedUnverified": 76,
-    "addressVerified": 13,
-    "coordinatesVerified": 10,
+    "verifiedLocation": 16,
+    "importedUnverified": 70,
+    "addressVerified": 19,
+    "coordinatesVerified": 16,
     "statusVerified": 2,
     "reviewQueue": 86
   },
@@ -58,96 +58,6 @@
       "name": "Szigetvári Gyógyfürdő",
       "settlement": "Szigetvár",
       "county": "Baranya",
-      "dataQuality": "imported_unverified",
-      "needsReview": [
-        "address",
-        "coordinates",
-        "website",
-        "phone",
-        "openingHours"
-      ],
-      "lastVerified": ""
-    },
-    {
-      "id": "bekesi-gyogyaszati-kozpont",
-      "name": "Békési Gyógyászati Központ",
-      "settlement": "Békés",
-      "county": "Békés",
-      "dataQuality": "imported_unverified",
-      "needsReview": [
-        "address",
-        "coordinates",
-        "website",
-        "phone",
-        "openingHours"
-      ],
-      "lastVerified": ""
-    },
-    {
-      "id": "arpad-gyogy-es-strandfurdo",
-      "name": "Árpád Gyógy- és Strandfürdő",
-      "settlement": "Békéscsaba",
-      "county": "Békés",
-      "dataQuality": "imported_unverified",
-      "needsReview": [
-        "address",
-        "coordinates",
-        "website",
-        "phone",
-        "openingHours"
-      ],
-      "lastVerified": ""
-    },
-    {
-      "id": "liget-gyogyfurdo",
-      "name": "Liget Gyógyfürdő",
-      "settlement": "Gyomaendrőd",
-      "county": "Békés",
-      "dataQuality": "imported_unverified",
-      "needsReview": [
-        "address",
-        "coordinates",
-        "website",
-        "phone",
-        "openingHours"
-      ],
-      "lastVerified": ""
-    },
-    {
-      "id": "gyulai-varfurdo",
-      "name": "Gyulai Várfürdő",
-      "settlement": "Gyula",
-      "county": "Békés",
-      "dataQuality": "imported_unverified",
-      "needsReview": [
-        "address",
-        "coordinates",
-        "website",
-        "phone",
-        "openingHours"
-      ],
-      "lastVerified": ""
-    },
-    {
-      "id": "gyoparosfurdo-gyogy-es-elmenyfurdo",
-      "name": "Gyopárosfürdő Gyógy- és Élményfürdő",
-      "settlement": "Orosháza",
-      "county": "Békés",
-      "dataQuality": "imported_unverified",
-      "needsReview": [
-        "address",
-        "coordinates",
-        "website",
-        "phone",
-        "openingHours"
-      ],
-      "lastVerified": ""
-    },
-    {
-      "id": "szent-klara-gyogyfurdo",
-      "name": "Szent Klára Gyógyfürdő",
-      "settlement": "Szarvas",
-      "county": "Békés",
       "dataQuality": "imported_unverified",
       "needsReview": [
         "address",
@@ -1300,6 +1210,72 @@
       "name": "Hullámfürdő",
       "settlement": "Pécs",
       "county": "Baranya",
+      "dataQuality": "verified_location",
+      "needsReview": [
+        "openingHours"
+      ],
+      "lastVerified": "2026-05-14"
+    },
+    {
+      "id": "bekesi-gyogyaszati-kozpont",
+      "name": "Békési Gyógyászati Központ és Gyógyfürdő",
+      "settlement": "Békés",
+      "county": "Békés",
+      "dataQuality": "verified_location",
+      "needsReview": [
+        "openingHours"
+      ],
+      "lastVerified": "2026-05-14"
+    },
+    {
+      "id": "arpad-gyogy-es-strandfurdo",
+      "name": "Árpád Gyógy- és Strandfürdő",
+      "settlement": "Békéscsaba",
+      "county": "Békés",
+      "dataQuality": "verified_location",
+      "needsReview": [
+        "openingHours"
+      ],
+      "lastVerified": "2026-05-14"
+    },
+    {
+      "id": "liget-gyogyfurdo",
+      "name": "Liget Gyógyfürdő és Kemping",
+      "settlement": "Gyomaendrőd",
+      "county": "Békés",
+      "dataQuality": "verified_location",
+      "needsReview": [
+        "openingHours"
+      ],
+      "lastVerified": "2026-05-14"
+    },
+    {
+      "id": "gyulai-varfurdo",
+      "name": "Gyulai Várfürdő",
+      "settlement": "Gyula",
+      "county": "Békés",
+      "dataQuality": "verified_location",
+      "needsReview": [
+        "openingHours"
+      ],
+      "lastVerified": "2026-05-14"
+    },
+    {
+      "id": "gyoparosfurdo-gyogy-es-elmenyfurdo",
+      "name": "Gyopárosfürdő Gyógy-, Park- és Élményfürdő",
+      "settlement": "Orosháza",
+      "county": "Békés",
+      "dataQuality": "verified_location",
+      "needsReview": [
+        "openingHours"
+      ],
+      "lastVerified": "2026-05-14"
+    },
+    {
+      "id": "szent-klara-gyogyfurdo",
+      "name": "Szarvasi Szent Klára Gyógyfürdő",
+      "settlement": "Szarvas",
+      "county": "Békés",
       "dataQuality": "verified_location",
       "needsReview": [
         "openingHours"

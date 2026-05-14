@@ -554,8 +554,8 @@
     "county": "Békés",
     "sourceCounty": "Békés",
     "address": "5600 Békéscsaba, Árpád sor 3.",
-    "lat": 46.67,
-    "lon": 21.09,
+    "lat": 46.6755176,
+    "lon": 21.1034991,
     "price": 3900,
     "priceLabel": "3900 Ft",
     "priceMin": 3900,
@@ -572,20 +572,24 @@
       "emésztőszervi"
     ],
     "description": "NaHCO3 (Árpád I. és II.) gyógyvíz, fő javallat: Mozgásszervi, emésztőszervi.",
-    "website": "",
-    "phone": "",
-    "sourceUrls": [],
-    "lastVerified": "",
-    "addressVerified": false,
-    "coordinatesVerified": false,
+    "website": "https://arpadfurdo.hu",
+    "phone": "+36 66 549 800",
+    "sourceUrls": [
+      "https://arpadfurdo.hu",
+      "https://www.openstreetmap.org/search?query=5600%20B%C3%A9k%C3%A9scsaba%20%C3%81rp%C3%A1d%20sor%203"
+    ],
+    "lastVerified": "2026-05-14",
+    "addressVerified": true,
+    "coordinatesVerified": true,
     "statusVerified": false,
-    "dataQuality": "imported_unverified",
-    "verifiedFields": [],
-    "needsReview": [
+    "dataQuality": "verified_location",
+    "verifiedFields": [
       "address",
       "coordinates",
       "website",
-      "phone",
+      "phone"
+    ],
+    "needsReview": [
       "openingHours"
     ]
   },
@@ -596,8 +600,8 @@
     "county": "Békés",
     "sourceCounty": "Békés",
     "address": "5700 Gyula, Várkert u. 2.",
-    "lat": 46.64,
-    "lon": 21.28,
+    "lat": 46.6437832,
+    "lon": 21.2846534,
     "price": 5200,
     "priceLabel": "5200 Ft",
     "priceMin": 5200,
@@ -614,32 +618,36 @@
       "emésztőrendszeri"
     ],
     "description": "Nátrium-hidrogén-karbonátos gyógyvíz, fő javallat: Mozgásszervi, emésztőrendszeri.",
-    "website": "",
-    "phone": "",
-    "sourceUrls": [],
-    "lastVerified": "",
-    "addressVerified": false,
-    "coordinatesVerified": false,
+    "website": "https://varfurdo.hu",
+    "phone": "+36 66 561 350",
+    "sourceUrls": [
+      "https://varfurdo.hu/kapcsolat/",
+      "https://www.openstreetmap.org/search?query=5700%20Gyula%20V%C3%A1rkert%20utca%202%20Gyulai%20V%C3%A1rf%C3%BCrd%C5%91"
+    ],
+    "lastVerified": "2026-05-14",
+    "addressVerified": true,
+    "coordinatesVerified": true,
     "statusVerified": false,
-    "dataQuality": "imported_unverified",
-    "verifiedFields": [],
-    "needsReview": [
+    "dataQuality": "verified_location",
+    "verifiedFields": [
       "address",
       "coordinates",
       "website",
-      "phone",
+      "phone"
+    ],
+    "needsReview": [
       "openingHours"
     ]
   },
   {
     "id": "liget-gyogyfurdo",
-    "name": "Liget Gyógyfürdő",
+    "name": "Liget Gyógyfürdő és Kemping",
     "settlement": "Gyomaendrőd",
     "county": "Békés",
     "sourceCounty": "Békés",
-    "address": "5500 Gyomaendrőd, Erzsébet liget 1.",
-    "lat": 46.93,
-    "lon": 20.82,
+    "address": "5500 Gyomaendrőd, Erzsébet liget 2.",
+    "lat": 46.9367719,
+    "lon": 20.8383636,
     "price": 3500,
     "priceLabel": "3500 Ft",
     "priceMin": 3500,
@@ -656,32 +664,36 @@
       "nőgyógyászati"
     ],
     "description": "NaHCO3 gyógyvíz, fő javallat: Mozgásszervi, nőgyógyászati.",
-    "website": "",
-    "phone": "",
-    "sourceUrls": [],
-    "lastVerified": "",
-    "addressVerified": false,
-    "coordinatesVerified": false,
+    "website": "https://ligetfurdo.hu",
+    "phone": "+36 66 386 039",
+    "sourceUrls": [
+      "https://ligetfurdo.hu/kapcsolat/",
+      "https://www.openstreetmap.org/search?query=Gyomaendr%C5%91d%20Liget%20f%C3%BCrd%C5%91"
+    ],
+    "lastVerified": "2026-05-14",
+    "addressVerified": true,
+    "coordinatesVerified": true,
     "statusVerified": false,
-    "dataQuality": "imported_unverified",
-    "verifiedFields": [],
-    "needsReview": [
+    "dataQuality": "verified_location",
+    "verifiedFields": [
       "address",
       "coordinates",
       "website",
-      "phone",
+      "phone"
+    ],
+    "needsReview": [
       "openingHours"
     ]
   },
   {
     "id": "gyoparosfurdo-gyogy-es-elmenyfurdo",
-    "name": "Gyopárosfürdő Gyógy- és Élményfürdő",
+    "name": "Gyopárosfürdő Gyógy-, Park- és Élményfürdő",
     "settlement": "Orosháza",
     "county": "Békés",
     "sourceCounty": "Békés",
-    "address": "5904 Orosháza, Fasor u. 3.",
-    "lat": 46.568333,
-    "lon": 20.648333,
+    "address": "5904 Orosháza-Gyopárosfürdő, Fasor u. 3.",
+    "lat": 46.5654613,
+    "lon": 20.62753,
     "price": 4900,
     "priceLabel": "4900 Ft",
     "priceMin": 4900,
@@ -697,32 +709,36 @@
       "Mozgásszervi betegségek"
     ],
     "description": "Alkáli-hidrogénkarbonátos, jódos gyógyvíz, fő javallat: Mozgásszervi betegségek.",
-    "website": "",
-    "phone": "",
-    "sourceUrls": [],
-    "lastVerified": "",
-    "addressVerified": false,
-    "coordinatesVerified": false,
+    "website": "https://gyoparosfurdo-oroshaza.hu",
+    "phone": "+36 68 512 260",
+    "sourceUrls": [
+      "https://gyoparosfurdo-oroshaza.hu/kapcsolat/",
+      "https://www.openstreetmap.org/search?query=5904%20Gyop%C3%A1rosf%C3%BCrd%C5%91%20Fasor%20utca%203"
+    ],
+    "lastVerified": "2026-05-14",
+    "addressVerified": true,
+    "coordinatesVerified": true,
     "statusVerified": false,
-    "dataQuality": "imported_unverified",
-    "verifiedFields": [],
-    "needsReview": [
+    "dataQuality": "verified_location",
+    "verifiedFields": [
       "address",
       "coordinates",
       "website",
-      "phone",
+      "phone"
+    ],
+    "needsReview": [
       "openingHours"
     ]
   },
   {
     "id": "szent-klara-gyogyfurdo",
-    "name": "Szent Klára Gyógyfürdő",
+    "name": "Szarvasi Szent Klára Gyógyfürdő",
     "settlement": "Szarvas",
     "county": "Békés",
     "sourceCounty": "Békés",
-    "address": "5540 Szarvas, Erzsébet liget 1.",
-    "lat": 46.860556,
-    "lon": 20.540833,
+    "address": "5540 Szarvas, Kossuth u. 23.",
+    "lat": 46.8630102,
+    "lon": 20.5490891,
     "price": 3900,
     "priceLabel": "3900 Ft",
     "priceMin": 3900,
@@ -739,32 +755,36 @@
       "ízületi"
     ],
     "description": "Alkáli-hidrogénkarbonátos, kloridos, fluoridos gyógyvíz, fő javallat: Nőgyógyászati, ízületi.",
-    "website": "",
-    "phone": "",
-    "sourceUrls": [],
-    "lastVerified": "",
-    "addressVerified": false,
-    "coordinatesVerified": false,
+    "website": "https://szarvasigyogyfurdo.hu",
+    "phone": "+36 66 311 684",
+    "sourceUrls": [
+      "https://szarvasigyogyfurdo.hu",
+      "https://www.openstreetmap.org/search?query=5540%20Szarvas%20Kossuth%20Lajos%20utca%2023%20Szent%20Kl%C3%A1ra%20Gy%C3%B3gyf%C3%BCrd%C5%91"
+    ],
+    "lastVerified": "2026-05-14",
+    "addressVerified": true,
+    "coordinatesVerified": true,
     "statusVerified": false,
-    "dataQuality": "imported_unverified",
-    "verifiedFields": [],
-    "needsReview": [
+    "dataQuality": "verified_location",
+    "verifiedFields": [
       "address",
       "coordinates",
       "website",
-      "phone",
+      "phone"
+    ],
+    "needsReview": [
       "openingHours"
     ]
   },
   {
     "id": "bekesi-gyogyaszati-kozpont",
-    "name": "Békési Gyógyászati Központ",
+    "name": "Békési Gyógyászati Központ és Gyógyfürdő",
     "settlement": "Békés",
     "county": "Békés",
     "sourceCounty": "Békés",
-    "address": "5630 Békés, Jantyik Mátyás u. 23.",
-    "lat": 46.780833,
-    "lon": 21.1325,
+    "address": "5630 Békés, Kőrösi Csoma Sándor u. 6-14.",
+    "lat": 46.767352,
+    "lon": 21.140812,
     "price": 3000,
     "priceLabel": "3000 Ft",
     "priceMin": 3000,
@@ -780,20 +800,24 @@
       "Klinikai rehabilitáció"
     ],
     "description": "NaHCO3 gyógyvíz, fő javallat: Klinikai rehabilitáció.",
-    "website": "",
-    "phone": "",
-    "sourceUrls": [],
-    "lastVerified": "",
-    "addressVerified": false,
-    "coordinatesVerified": false,
+    "website": "https://bekesirendelo.hu/gyogyfurdo/",
+    "phone": "+36 66 411 022",
+    "sourceUrls": [
+      "https://bekesirendelo.hu/gyogyfurdo/",
+      "https://www.openstreetmap.org/search?query=5630%20B%C3%A9k%C3%A9s%20K%C5%91r%C3%B6si%20Csoma%20S%C3%A1ndor%20utca%206-14"
+    ],
+    "lastVerified": "2026-05-14",
+    "addressVerified": true,
+    "coordinatesVerified": true,
     "statusVerified": false,
-    "dataQuality": "imported_unverified",
-    "verifiedFields": [],
-    "needsReview": [
+    "dataQuality": "verified_location",
+    "verifiedFields": [
       "address",
       "coordinates",
       "website",
-      "phone",
+      "phone"
+    ],
+    "needsReview": [
       "openingHours"
     ]
   },

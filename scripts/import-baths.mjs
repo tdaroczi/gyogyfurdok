@@ -236,6 +236,42 @@ const MANUAL_OVERRIDES = new Map([
         ],
         lastVerified: "2026-05-15"
     }],
+    ["aquasziget", {
+        name: "Aquasziget Esztergom",
+        address: "2500 Esztergom, Táncsics Mihály u. 5.",
+        lat: 47.7948035,
+        lon: 18.7371938,
+        phone: "+36 20 473 2404",
+        website: "https://aquasziget.hu",
+        openingHours: "Hétfő: 09:00 - 20:00; Kedd: 09:00 - 20:00; Szerda: 09:00 - 20:00; Csütörtök: 09:00 - 20:00; Péntek: 09:00 - 20:00; Szombat: 09:00 - 20:00; Vasárnap: 09:00 - 20:00",
+        rating: 4.2,
+        ratingLabel: "4.2",
+        addressVerified: true,
+        coordinatesVerified: true,
+        sourceUrls: [
+            "https://aquasziget.hu",
+            "https://aquasziget.hu/en/contact/",
+            "https://www.openstreetmap.org/search?query=Aquasziget%20Esztergom%20T%C3%A1ncsics%20Mih%C3%A1ly%20utca%205"
+        ],
+        lastVerified: "2026-05-15"
+    }],
+    ["brigetio-gyogyfurdo", {
+        name: "Brigetio Gyógyfürdő",
+        address: "2900 Komárom, Táncsics Mihály u. 34-36.",
+        lat: 47.7443188,
+        lon: 18.1301134,
+        phone: "+36 34 342 551",
+        website: "https://www.komaromfurdo.hu",
+        openingHours: "Hétfő: 09:00 - 20:00; Kedd: 09:00 - 20:00; Szerda: 09:00 - 20:00; Csütörtök: 09:00 - 20:00; Péntek: 09:00 - 20:00; Szombat: 09:00 - 20:00; Vasárnap: 09:00 - 20:00",
+        addressVerified: true,
+        coordinatesVerified: true,
+        sourceUrls: [
+            "https://www.furdoszovetseg.hu/furdok/brigetio-gyogyfurdo/",
+            "https://www.nyitvatartas24.hu/uzlet/Kom%25C3%25A1rom-BRIGETIO%2520GY%25C3%2593GYF%25C3%259CRD%25C5%2590%2520KOM%25C3%2581ROM-54621N.html",
+            "https://www.openstreetmap.org/search?query=Brigetio%20Gy%C3%B3gyf%C3%BCrd%C5%91%20Kom%C3%A1rom%20T%C3%A1ncsics%20Mih%C3%A1ly%20utca%2034-36"
+        ],
+        lastVerified: "2026-05-15"
+    }],
     ["kecskemeti-furdo", {
         address: "6000 Kecskemét, Csabay Géza krt. 5.",
         lat: 46.9015642,

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-05-15T05:42:46.595Z",
+  "generatedAt": "2026-05-15T05:50:21.116Z",
   "source": "data/furdok_kesz.csv",
   "header": [
     "Megye",
@@ -39,17 +39,17 @@
     "price": 23,
     "rating": 3,
     "medicalIndications": 2,
-    "openingHours": 19,
-    "website": 10,
-    "phone": 12
+    "openingHours": 17,
+    "website": 8,
+    "phone": 10
   },
   "quality": {
-    "verifiedLocation": 77,
-    "importedUnverified": 9,
-    "addressVerified": 78,
-    "coordinatesVerified": 77,
+    "verifiedLocation": 79,
+    "importedUnverified": 7,
+    "addressVerified": 80,
+    "coordinatesVerified": 79,
     "statusVerified": 8,
-    "reviewQueue": 11
+    "reviewQueue": 9
   },
   "duplicateCoordinates": {},
   "reviewQueue": [
@@ -58,36 +58,6 @@
       "name": "Agárdi Termál és Gyógyfürdő",
       "settlement": "Agárd",
       "county": "Fejér",
-      "dataQuality": "imported_unverified",
-      "needsReview": [
-        "address",
-        "coordinates",
-        "website",
-        "phone",
-        "openingHours"
-      ],
-      "lastVerified": ""
-    },
-    {
-      "id": "aquasziget",
-      "name": "Aquasziget",
-      "settlement": "Esztergom",
-      "county": "Komárom-Esztergom",
-      "dataQuality": "imported_unverified",
-      "needsReview": [
-        "address",
-        "coordinates",
-        "website",
-        "phone",
-        "openingHours"
-      ],
-      "lastVerified": ""
-    },
-    {
-      "id": "brigetio-gyogyfurdo",
-      "name": "Brigetio Gyógyfürdő",
-      "settlement": "Komárom",
-      "county": "Komárom-Esztergom",
       "dataQuality": "imported_unverified",
       "needsReview": [
         "address",

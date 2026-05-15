@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-05-15T05:10:52.034Z",
+  "generatedAt": "2026-05-15T05:18:53.215Z",
   "source": "data/furdok_kesz.csv",
   "header": [
     "Megye",
@@ -39,17 +39,17 @@
     "price": 22,
     "rating": 4,
     "medicalIndications": 2,
-    "openingHours": 35,
-    "website": 23,
-    "phone": 26
+    "openingHours": 32,
+    "website": 19,
+    "phone": 22
   },
   "quality": {
-    "verifiedLocation": 62,
-    "importedUnverified": 24,
-    "addressVerified": 65,
-    "coordinatesVerified": 63,
-    "statusVerified": 7,
-    "reviewQueue": 32
+    "verifiedLocation": 66,
+    "importedUnverified": 20,
+    "addressVerified": 69,
+    "coordinatesVerified": 67,
+    "statusVerified": 8,
+    "reviewQueue": 28
   },
   "duplicateCoordinates": {},
   "reviewQueue": [
@@ -58,66 +58,6 @@
       "name": "Agárdi Termál és Gyógyfürdő",
       "settlement": "Agárd",
       "county": "Fejér",
-      "dataQuality": "imported_unverified",
-      "needsReview": [
-        "address",
-        "coordinates",
-        "website",
-        "phone",
-        "openingHours"
-      ],
-      "lastVerified": ""
-    },
-    {
-      "id": "rq-vizi-elmenypark-raba-quelle",
-      "name": "RQ Vízi Élménypark (Rába-Quelle)",
-      "settlement": "Győr",
-      "county": "Győr-Moson-Sopron",
-      "dataQuality": "imported_unverified",
-      "needsReview": [
-        "address",
-        "coordinates",
-        "website",
-        "phone",
-        "openingHours"
-      ],
-      "lastVerified": ""
-    },
-    {
-      "id": "termal-es-elmenyfurdo-lipot",
-      "name": "Termál és Élményfürdő Lipót",
-      "settlement": "Lipót",
-      "county": "Győr-Moson-Sopron",
-      "dataQuality": "imported_unverified",
-      "needsReview": [
-        "address",
-        "coordinates",
-        "website",
-        "phone",
-        "openingHours"
-      ],
-      "lastVerified": ""
-    },
-    {
-      "id": "flexum-thermal-spa",
-      "name": "Flexum Thermal Spa",
-      "settlement": "Mosonmagyaróvár",
-      "county": "Győr-Moson-Sopron",
-      "dataQuality": "imported_unverified",
-      "needsReview": [
-        "address",
-        "coordinates",
-        "website",
-        "phone",
-        "openingHours"
-      ],
-      "lastVerified": ""
-    },
-    {
-      "id": "balfi-gyogyfurdokorhaz",
-      "name": "Balfi Gyógyfürdőkórház",
-      "settlement": "Sopron-Balf",
-      "county": "Győr-Moson-Sopron",
       "dataQuality": "imported_unverified",
       "needsReview": [
         "address",

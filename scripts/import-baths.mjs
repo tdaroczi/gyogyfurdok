@@ -35,6 +35,75 @@ const MANUAL_OVERRIDES = new Map([
         ],
         lastVerified: "2026-05-14"
     }],
+    ["rq-vizi-elmenypark-raba-quelle", {
+        name: "RQ Vízi Élménypark és Gyógyfürdő",
+        address: "9025 Győr, Palotai Károly tér 1.",
+        lat: 47.6891878,
+        lon: 17.6269857,
+        phone: "+36 96 514 900",
+        website: "https://rabaquelle.hu",
+        openingHours: "Hétfő: 14:00 - 19:00; Kedd: 14:00 - 19:00; Szerda: 14:00 - 21:00; Csütörtök: 14:00 - 19:00; Péntek: 10:00 - 21:00; Szombat: 10:00 - 19:00; Vasárnap: 10:00 - 19:00",
+        addressVerified: true,
+        coordinatesVerified: true,
+        sourceUrls: [
+            "https://rabaquelle.hu/kapcsolat",
+            "https://rabaquelle.hu/nyitvatartas",
+            "https://www.openstreetmap.org/search?query=RQ%20V%C3%ADzi%20%C3%89lm%C3%A9nypark%20%C3%A9s%20Gy%C3%B3gyf%C3%BCrd%C5%91%20Palotai%20K%C3%A1roly%20t%C3%A9r%201"
+        ],
+        lastVerified: "2026-05-15"
+    }],
+    ["termal-es-elmenyfurdo-lipot", {
+        name: "Termál és Élményfürdő Lipót",
+        address: "9233 Lipót, Fő u. 84.",
+        lat: 47.8633455,
+        lon: 17.4549704,
+        phone: "+36 96 215 723",
+        website: "https://lipotfurdo.hu",
+        openingHours: "Hétfő: 09:00 - 20:00; Kedd: 09:00 - 20:00; Szerda: 09:00 - 20:00; Csütörtök: 09:00 - 20:00; Péntek: 09:00 - 20:00; Szombat: 09:00 - 20:00; Vasárnap: 09:00 - 20:00",
+        addressVerified: true,
+        coordinatesVerified: true,
+        sourceUrls: [
+            "https://lipotfurdo.hu/en/elerhetoseg/",
+            "https://lipotfurdo.hu/elerhetoseg/"
+        ],
+        lastVerified: "2026-05-15"
+    }],
+    ["flexum-thermal-spa", {
+        name: "Flexum Thermal Spa",
+        address: "9200 Mosonmagyaróvár, Kolbai Károly utca 10.",
+        lat: 47.8755055,
+        lon: 17.2767986,
+        phone: "+36 96 211 533",
+        website: "https://flexumthermal.hu",
+        openingHours: "Hétfő: 08:00 - 20:00; Kedd: 08:00 - 20:00; Szerda: 08:00 - 20:00; Csütörtök: 08:00 - 20:00; Péntek: 08:00 - 20:00; Szombat: 08:00 - 20:00; Vasárnap: 08:00 - 20:00",
+        addressVerified: true,
+        coordinatesVerified: true,
+        sourceUrls: [
+            "https://flexumthermal.hu/",
+            "https://flexumthermal.hu/nyitvatartas/",
+            "https://www.openstreetmap.org/search?query=Flexum%20Thermal%20Spa%20Kolbai%20K%C3%A1roly%20utca%2010"
+        ],
+        lastVerified: "2026-05-15"
+    }],
+    ["balfi-gyogyfurdokorhaz", {
+        name: "Balfi Gyógyfürdőkórház",
+        address: "9494 Sopron-Balf, Fürdő sor 8.",
+        lat: 47.651031,
+        lon: 16.6624863,
+        phone: "+36 99 314 060",
+        website: "https://www.sopronkorhaz.hu",
+        status: "temporarily_closed",
+        closedNote: "A gyógyfürdő jelenleg külső vendégeket nem fogad.",
+        addressVerified: true,
+        coordinatesVerified: true,
+        statusVerified: true,
+        sourceUrls: [
+            "https://www.sopronkorhaz.hu/",
+            "https://termalonline.hu/balfi-gyogyfurdo-nyitva-tartas",
+            "https://www.openstreetmap.org/search?query=Balfi%20Gy%C3%B3gyf%C3%BCrd%C5%91k%C3%B3rh%C3%A1z%20F%C3%BCrd%C5%91%20sor%208"
+        ],
+        lastVerified: "2026-05-15"
+    }],
     ["kecskemeti-furdo", {
         address: "6000 Kecskemét, Csabay Géza krt. 5.",
         lat: 46.9015642,

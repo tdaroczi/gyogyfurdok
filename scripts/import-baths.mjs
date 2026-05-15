@@ -644,16 +644,23 @@ const MANUAL_OVERRIDES = new Map([
         address: "5000 Szolnok, Verseghy park 2.",
         lat: 47.1718252,
         lon: 20.1969529,
+        price: null,
+        priceLabel: "",
+        priceMin: null,
+        priceMax: null,
         status: "temporarily_closed",
         closedNote: "Jelenleg zárva tart.",
         openingHours: "",
+        addressVerified: true,
         coordinatesVerified: true,
         statusVerified: true,
         sourceUrls: [
             "https://szol24.hu/2026/03/27/ma-kezdodik-a-tisza-szallo-arverese/",
+            "https://thermalhungary.net/en/spa/tisza-szallo-es-gyogyfurdo/",
             "https://www.openstreetmap.org/search?query=Tisza%20Sz%C3%A1ll%C3%B3%20Szolnok"
         ],
-        lastVerified: "2026-05-14"
+        reviewExemptions: ["website", "phone", "price"],
+        lastVerified: "2026-05-15"
     }],
     ["cserkeszolo-gyogy-es-strandfurdo", {
         name: "Cserkeszőlő Fürdő és Gyógyászati Központ",
@@ -708,14 +715,21 @@ const MANUAL_OVERRIDES = new Map([
         address: "5350 Tiszafüred, Poroszlói út 2.",
         lat: 47.626383,
         lon: 20.7526579,
-        website: "https://www.furdoszovetseg.hu/furdo/tiszafuredi-thermal-strand-es-gyogyfurdo/",
+        phone: "+36 20 267 9144",
+        website: "https://www.thermal-camping.hu/szolgaltatas/thermal-strand-es-gyogyfurdo",
+        openingHours: "Hétfő: 10:00 - 18:00; Kedd: 10:00 - 18:00; Szerda: 10:00 - 18:00; Csütörtök: 10:00 - 18:00; Péntek: 10:00 - 18:00; Szombat: 10:00 - 18:00; Vasárnap: 10:00 - 18:00",
+        price: 2750,
+        priceLabel: "2750 Ft",
+        priceMin: 2750,
+        priceMax: 2750,
         addressVerified: true,
-        coordinatesVerified: false,
+        coordinatesVerified: true,
         sourceUrls: [
+            "https://www.thermal-camping.hu/szolgaltatas/thermal-strand-es-gyogyfurdo",
             "https://www.furdoszovetseg.hu/furdo/tiszafuredi-thermal-strand-es-gyogyfurdo/",
             "https://www.openstreetmap.org/search?query=5350%20Tiszaf%C3%BCred%20Poroszl%C3%B3i%20%C3%BAt%202"
         ],
-        lastVerified: "2026-05-14"
+        lastVerified: "2026-05-15"
     }],
     ["berekfurdoi-gyogyfurdo", {
         name: "Berekfürdői Gyógy- és Strandfürdő",

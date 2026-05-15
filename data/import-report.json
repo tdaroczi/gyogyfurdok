@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-05-15T05:41:58.360Z",
+  "generatedAt": "2026-05-15T05:42:46.595Z",
   "source": "data/furdok_kesz.csv",
   "header": [
     "Megye",
@@ -36,20 +36,20 @@
     "Zala": 4
   },
   "missing": {
-    "price": 22,
+    "price": 23,
     "rating": 3,
     "medicalIndications": 2,
-    "openingHours": 20,
+    "openingHours": 19,
     "website": 10,
-    "phone": 13
+    "phone": 12
   },
   "quality": {
-    "verifiedLocation": 75,
-    "importedUnverified": 11,
-    "addressVerified": 77,
-    "coordinatesVerified": 76,
+    "verifiedLocation": 77,
+    "importedUnverified": 9,
+    "addressVerified": 78,
+    "coordinatesVerified": 77,
     "statusVerified": 8,
-    "reviewQueue": 13
+    "reviewQueue": 11
   },
   "duplicateCoordinates": {},
   "reviewQueue": [
@@ -172,32 +172,6 @@
         "openingHours"
       ],
       "lastVerified": ""
-    },
-    {
-      "id": "tisza-szallo-gyogyfurdoje",
-      "name": "Tisza Szálló és Gyógyfürdő",
-      "settlement": "Szolnok",
-      "county": "Jász-Nagykun-Szolnok",
-      "dataQuality": "imported_unverified",
-      "needsReview": [
-        "address",
-        "website",
-        "phone"
-      ],
-      "lastVerified": "2026-05-14"
-    },
-    {
-      "id": "tiszafuredi-gyogyfurdo",
-      "name": "Tiszafüredi Thermal Strand- és Gyógyfürdő",
-      "settlement": "Tiszafüred",
-      "county": "Jász-Nagykun-Szolnok",
-      "dataQuality": "imported_unverified",
-      "needsReview": [
-        "coordinates",
-        "phone",
-        "openingHours"
-      ],
-      "lastVerified": "2026-05-14"
     },
     {
       "id": "abonyi-termal-es-strandfurdo",

@@ -869,13 +869,15 @@ const MANUAL_OVERRIDES = new Map([
         lon: 18.2201925,
         phone: "+36 72 512 936",
         website: "https://www.psnzrt.hu/hullamfurdo/",
+        openingHours: "Hétfő: 09:00 - 19:00; Kedd: 09:00 - 19:00; Szerda: 09:00 - 19:00; Csütörtök: 09:00 - 19:00; Péntek: 09:00 - 19:00; Szombat: 09:00 - 19:00; Vasárnap: 09:00 - 19:00",
         addressVerified: true,
         coordinatesVerified: true,
         sourceUrls: [
             "https://pecs.hu/en/hullamfurdo/",
+            "https://www.psnzrt.hu/abay-nemes-oszkar-sportuszoda/",
             "https://www.openstreetmap.org/search?query=Hull%C3%A1mf%C3%BCrd%C5%91%20P%C3%A9cs%20Szendrey%20J%C3%BAlia%20utca%207"
         ],
-        lastVerified: "2026-05-14"
+        lastVerified: "2026-05-15"
     }],
     ["eva-gyogyhaz", {
         name: "Érted-Veled Baranyában Alapítvány Éva Gyógyház",
@@ -892,18 +894,18 @@ const MANUAL_OVERRIDES = new Map([
     }],
     ["barathegyi-gyogyhaz-gyogyfurdo", {
         address: "7720 Pécsvárad, Várkert köz 10.",
-        lat: 46.1577064,
-        lon: 18.4127332,
+        lat: 46.1573813,
+        lon: 18.4087036,
         phone: "+36 72 465 545",
         website: "https://barathegyigyogyhaz.hu",
         addressVerified: true,
-        coordinatesVerified: false,
+        coordinatesVerified: true,
         sourceUrls: [
             "https://barathegyigyogyhaz.hu/contact/",
             "https://barathegyigyogyhaz.hu/gyogyhaz/",
             "https://www.openstreetmap.org/search?query=7720%20P%C3%A9csv%C3%A1rad%20V%C3%A1rkert%20k%C3%B6z%2010"
         ],
-        lastVerified: "2026-05-14"
+        lastVerified: "2026-05-15"
     }],
     ["harkanyi-gyogy-es-strandfurdo", {
         name: "Harkányi Gyógy- és Strandfürdő",
@@ -912,13 +914,15 @@ const MANUAL_OVERRIDES = new Map([
         lon: 18.238444,
         phone: "+36 72 580 830",
         website: "https://harkanyfurdo.hu",
+        openingHours: "Hétfő: 10:00 - 18:00; Kedd: 10:00 - 18:00; Szerda: 10:00 - 18:00; Csütörtök: 10:00 - 18:00; Péntek: 10:00 - 18:00; Szombat: 10:00 - 18:00; Vasárnap: 10:00 - 18:00",
         addressVerified: true,
         coordinatesVerified: true,
         sourceUrls: [
             "https://harkanyfurdo.hu/impresszum",
+            "https://harkanyfurdo.hu/nyitvatartas",
             "https://www.openstreetmap.org/search?query=Hark%C3%A1nyi%20Gy%C3%B3gy-%20%C3%A9s%20Strandf%C3%BCrd%C5%91"
         ],
-        lastVerified: "2026-05-14"
+        lastVerified: "2026-05-15"
     }],
     ["termal-rehabilitacios-centrum", {
         name: "PTE KK Harkányi Termál Rehabilitációs Kórház",
@@ -934,6 +938,22 @@ const MANUAL_OVERRIDES = new Map([
             "https://www.openstreetmap.org/search?query=7815%20Hark%C3%A1ny%20Zsigmondy%20s%C3%A9t%C3%A1ny%201"
         ],
         lastVerified: "2026-05-14"
+    }],
+    ["szigetvari-gyogyfurdo", {
+        address: "7900 Szigetvár, Tinódi u. 1/1.",
+        lat: 46.0515933,
+        lon: 17.8011935,
+        phone: "+36 73 510 485",
+        website: "https://www.szigetvarigyogyfurdo.hu",
+        openingHours: "Hétfő: 09:00 - 18:00; Kedd: 09:00 - 18:00; Szerda: 09:00 - 18:00; Csütörtök: 09:00 - 18:00; Péntek: 09:00 - 18:00; Szombat: 09:00 - 18:00; Vasárnap: 09:00 - 18:00",
+        addressVerified: true,
+        coordinatesVerified: true,
+        sourceUrls: [
+            "https://www.szigetvarigyogyfurdo.hu/",
+            "https://www.szigetvarigyogyfurdo.hu/kapcsolat",
+            "https://www.openstreetmap.org/search?query=Szigetv%C3%A1ri%20Gy%C3%B3gyf%C3%BCrd%C5%91%20Tin%C3%B3di%20u.%201%2F1"
+        ],
+        lastVerified: "2026-05-15"
     }],
     ["kalocsa-csajda-uszoda-es-gyogyfurdo", {
         address: "6300 Kalocsa, Csajda u. 1.",

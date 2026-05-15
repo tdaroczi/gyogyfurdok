@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-05-14T16:18:53.660Z",
+  "generatedAt": "2026-05-15T04:44:12.302Z",
   "source": "data/furdok_kesz.csv",
   "header": [
     "Megye",
@@ -39,35 +39,20 @@
     "price": 22,
     "rating": 4,
     "medicalIndications": 2,
-    "openingHours": 51,
-    "website": 29,
-    "phone": 33
+    "openingHours": 48,
+    "website": 28,
+    "phone": 32
   },
   "quality": {
-    "verifiedLocation": 55,
-    "importedUnverified": 31,
-    "addressVerified": 59,
-    "coordinatesVerified": 56,
+    "verifiedLocation": 57,
+    "importedUnverified": 29,
+    "addressVerified": 60,
+    "coordinatesVerified": 58,
     "statusVerified": 6,
-    "reviewQueue": 49
+    "reviewQueue": 46
   },
   "duplicateCoordinates": {},
   "reviewQueue": [
-    {
-      "id": "szigetvari-gyogyfurdo",
-      "name": "Szigetvári Gyógyfürdő",
-      "settlement": "Szigetvár",
-      "county": "Baranya",
-      "dataQuality": "imported_unverified",
-      "needsReview": [
-        "address",
-        "coordinates",
-        "website",
-        "phone",
-        "openingHours"
-      ],
-      "lastVerified": ""
-    },
     {
       "id": "agardi-termal-es-gyogyfurdo",
       "name": "Agárdi Termál és Gyógyfürdő",
@@ -458,20 +443,6 @@
       "lastVerified": "2026-05-14"
     },
     {
-      "id": "barathegyi-gyogyhaz-gyogyfurdo",
-      "name": "Baráthegyi Gyógyház Gyógyfürdő",
-      "settlement": "Pécsvárad",
-      "county": "Baranya",
-      "dataQuality": "imported_unverified",
-      "needsReview": [
-        "coordinates",
-        "openingHours",
-        "price",
-        "rating"
-      ],
-      "lastVerified": "2026-05-14"
-    },
-    {
       "id": "tisza-szallo-gyogyfurdoje",
       "name": "Tisza Szálló és Gyógyfürdő",
       "settlement": "Szolnok",
@@ -538,6 +509,19 @@
       "lastVerified": "2026-05-14"
     },
     {
+      "id": "barathegyi-gyogyhaz-gyogyfurdo",
+      "name": "Baráthegyi Gyógyház Gyógyfürdő",
+      "settlement": "Pécsvárad",
+      "county": "Baranya",
+      "dataQuality": "verified_location",
+      "needsReview": [
+        "openingHours",
+        "price",
+        "rating"
+      ],
+      "lastVerified": "2026-05-15"
+    },
+    {
       "id": "racz-gyogyfurdo",
       "name": "Rác fürdő",
       "settlement": "Budapest",
@@ -571,28 +555,6 @@
       "needsReview": [
         "openingHours",
         "price"
-      ],
-      "lastVerified": "2026-05-14"
-    },
-    {
-      "id": "harkanyi-gyogy-es-strandfurdo",
-      "name": "Harkányi Gyógy- és Strandfürdő",
-      "settlement": "Harkány",
-      "county": "Baranya",
-      "dataQuality": "verified_location",
-      "needsReview": [
-        "openingHours"
-      ],
-      "lastVerified": "2026-05-14"
-    },
-    {
-      "id": "hullam-uszoda-strand-es-gyogyfurdo",
-      "name": "Hullámfürdő",
-      "settlement": "Pécs",
-      "county": "Baranya",
-      "dataQuality": "verified_location",
-      "needsReview": [
-        "openingHours"
       ],
       "lastVerified": "2026-05-14"
     },

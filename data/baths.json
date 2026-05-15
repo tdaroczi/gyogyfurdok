@@ -288,7 +288,7 @@
     "priceMax": 3500,
     "rating": 4.3,
     "ratingLabel": "4.3",
-    "openingHours": "",
+    "openingHours": "Hétfő: 09:00 - 19:00; Kedd: 09:00 - 19:00; Szerda: 09:00 - 19:00; Csütörtök: 09:00 - 19:00; Péntek: 09:00 - 19:00; Szombat: 09:00 - 19:00; Vasárnap: 09:00 - 19:00",
     "status": "unknown",
     "closedNote": "",
     "waterComposition": "Nátrium-kloridos, hidrogén-karbonátos",
@@ -301,9 +301,10 @@
     "phone": "+36 72 512 936",
     "sourceUrls": [
       "https://pecs.hu/en/hullamfurdo/",
+      "https://www.psnzrt.hu/abay-nemes-oszkar-sportuszoda/",
       "https://www.openstreetmap.org/search?query=Hull%C3%A1mf%C3%BCrd%C5%91%20P%C3%A9cs%20Szendrey%20J%C3%BAlia%20utca%207"
     ],
-    "lastVerified": "2026-05-14",
+    "lastVerified": "2026-05-15",
     "addressVerified": true,
     "coordinatesVerified": true,
     "statusVerified": false,
@@ -312,11 +313,10 @@
       "address",
       "coordinates",
       "website",
-      "phone"
-    ],
-    "needsReview": [
+      "phone",
       "openingHours"
-    ]
+    ],
+    "needsReview": []
   },
   {
     "id": "eva-gyogyhaz",
@@ -372,8 +372,8 @@
     "county": "Baranya",
     "sourceCounty": "Baranya",
     "address": "7720 Pécsvárad, Várkert köz 10.",
-    "lat": 46.1577064,
-    "lon": 18.4127332,
+    "lat": 46.1573813,
+    "lon": 18.4087036,
     "price": null,
     "priceLabel": "N/A",
     "priceMin": null,
@@ -396,18 +396,18 @@
       "https://barathegyigyogyhaz.hu/gyogyhaz/",
       "https://www.openstreetmap.org/search?query=7720%20P%C3%A9csv%C3%A1rad%20V%C3%A1rkert%20k%C3%B6z%2010"
     ],
-    "lastVerified": "2026-05-14",
+    "lastVerified": "2026-05-15",
     "addressVerified": true,
-    "coordinatesVerified": false,
+    "coordinatesVerified": true,
     "statusVerified": false,
-    "dataQuality": "imported_unverified",
+    "dataQuality": "verified_location",
     "verifiedFields": [
       "address",
+      "coordinates",
       "website",
       "phone"
     ],
     "needsReview": [
-      "coordinates",
       "openingHours",
       "price",
       "rating"
@@ -428,7 +428,7 @@
     "priceMax": 6900,
     "rating": 4.5,
     "ratingLabel": "4.5",
-    "openingHours": "",
+    "openingHours": "Hétfő: 10:00 - 18:00; Kedd: 10:00 - 18:00; Szerda: 10:00 - 18:00; Csütörtök: 10:00 - 18:00; Péntek: 10:00 - 18:00; Szombat: 10:00 - 18:00; Vasárnap: 10:00 - 18:00",
     "status": "unknown",
     "closedNote": "",
     "waterComposition": "Kénes [szulfidion, (Na,Ca)(Cl,HCO3)]",
@@ -442,9 +442,10 @@
     "phone": "+36 72 580 830",
     "sourceUrls": [
       "https://harkanyfurdo.hu/impresszum",
+      "https://harkanyfurdo.hu/nyitvatartas",
       "https://www.openstreetmap.org/search?query=Hark%C3%A1nyi%20Gy%C3%B3gy-%20%C3%A9s%20Strandf%C3%BCrd%C5%91"
     ],
-    "lastVerified": "2026-05-14",
+    "lastVerified": "2026-05-15",
     "addressVerified": true,
     "coordinatesVerified": true,
     "statusVerified": false,
@@ -453,11 +454,10 @@
       "address",
       "coordinates",
       "website",
-      "phone"
-    ],
-    "needsReview": [
+      "phone",
       "openingHours"
-    ]
+    ],
+    "needsReview": []
   },
   {
     "id": "termal-rehabilitacios-centrum",
@@ -512,16 +512,16 @@
     "settlement": "Szigetvár",
     "county": "Baranya",
     "sourceCounty": "Baranya",
-    "address": "7900 Szigetvár, Tinódi Lantos Sebestyén u. 17.",
-    "lat": 46.04,
-    "lon": 17.8,
+    "address": "7900 Szigetvár, Tinódi u. 1/1.",
+    "lat": 46.0515933,
+    "lon": 17.8011935,
     "price": 3800,
     "priceLabel": "3800 Ft",
     "priceMin": 3800,
     "priceMax": 3800,
     "rating": 4.3,
     "ratingLabel": "4.3",
-    "openingHours": "",
+    "openingHours": "Hétfő: 09:00 - 18:00; Kedd: 09:00 - 18:00; Szerda: 09:00 - 18:00; Csütörtök: 09:00 - 18:00; Péntek: 09:00 - 18:00; Szombat: 09:00 - 18:00; Vasárnap: 09:00 - 18:00",
     "status": "unknown",
     "closedNote": "",
     "waterComposition": "Nátrium-kloridos, hidrogén-karbonátos",
@@ -530,22 +530,26 @@
       "Mozgásszervi betegségek"
     ],
     "description": "Nátrium-kloridos, hidrogén-karbonátos gyógyvíz, fő javallat: Mozgásszervi betegségek.",
-    "website": "",
-    "phone": "",
-    "sourceUrls": [],
-    "lastVerified": "",
-    "addressVerified": false,
-    "coordinatesVerified": false,
+    "website": "https://www.szigetvarigyogyfurdo.hu",
+    "phone": "+36 73 510 485",
+    "sourceUrls": [
+      "https://www.szigetvarigyogyfurdo.hu/",
+      "https://www.szigetvarigyogyfurdo.hu/kapcsolat",
+      "https://www.openstreetmap.org/search?query=Szigetv%C3%A1ri%20Gy%C3%B3gyf%C3%BCrd%C5%91%20Tin%C3%B3di%20u.%201%2F1"
+    ],
+    "lastVerified": "2026-05-15",
+    "addressVerified": true,
+    "coordinatesVerified": true,
     "statusVerified": false,
-    "dataQuality": "imported_unverified",
-    "verifiedFields": [],
-    "needsReview": [
+    "dataQuality": "verified_location",
+    "verifiedFields": [
       "address",
       "coordinates",
       "website",
       "phone",
       "openingHours"
-    ]
+    ],
+    "needsReview": []
   },
   {
     "id": "arpad-gyogy-es-strandfurdo",

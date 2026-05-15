@@ -525,14 +525,18 @@ const MANUAL_OVERRIDES = new Map([
         address: "4032 Debrecen, Nagyerdei park 1.",
         lat: 47.5522379,
         lon: 21.6297831,
+        phone: "+36 52 514 174",
         website: "https://www.aquaticum.hu",
+        openingHours: "Hétfő: 07:00 - 21:00; Kedd: 07:00 - 21:00; Szerda: 07:00 - 21:00; Csütörtök: 07:00 - 21:00; Péntek: 07:00 - 21:00; Szombat: 07:00 - 21:00; Vasárnap: 07:00 - 21:00",
         addressVerified: true,
         coordinatesVerified: true,
         sourceUrls: [
             "https://www.aquaticum.hu/hu/termalfurdo",
+            "https://www.aquaticum.hu/hu/spa/arak-nyitvatartas",
+            "https://www.aquaticum.hu/hu/kapcsolat",
             "https://www.openstreetmap.org/search?query=Aquaticum%20Debrecen%20Nagyerdei%20park%201"
         ],
-        lastVerified: "2026-05-14"
+        lastVerified: "2026-05-15"
     }],
     ["hungarospa-gyogyfurdo", {
         name: "Hungarospa Hajdúszoboszló Gyógyfürdő",
@@ -558,13 +562,15 @@ const MANUAL_OVERRIDES = new Map([
         lon: 21.4040928,
         phone: "+36 52 273 274",
         website: "https://www.hunguesthotels.hu/hu/hotel/hajduszoboszlo/hunguest_hotel_beke/",
+        openingHours: "Hétfő: 10:00 - 20:00; Kedd: 10:00 - 20:00; Szerda: 10:00 - 20:00; Csütörtök: 10:00 - 20:00; Péntek: 10:00 - 20:00; Szombat: 10:00 - 20:00; Vasárnap: 10:00 - 20:00",
         addressVerified: true,
         coordinatesVerified: true,
         sourceUrls: [
             "https://www.hunguesthotels.hu/hu/hotel/hajduszoboszlo/hunguest_hotel_beke/",
+            "https://www.hunguesthotels.hu/hu/hotel/hajduszoboszlo/hunguest_hotel_beke/beke_thermal_spa/",
             "https://www.openstreetmap.org/search?query=Hotel%20B%C3%A9ke%20Hajd%C3%BAszoboszl%C3%B3%20M%C3%A1ty%C3%A1s%20kir%C3%A1ly%20s%C3%A9t%C3%A1ny%2010"
         ],
-        lastVerified: "2026-05-14"
+        lastVerified: "2026-05-15"
     }],
     ["puspokladanyi-gyogyfurdo", {
         name: "Sárrét Kincse Püspökladányi Gyógy- és Strandfürdő",
@@ -589,14 +595,16 @@ const MANUAL_OVERRIDES = new Map([
         lat: 47.6127489,
         lon: 21.3460109,
         phone: "+36 52 821 400",
-        website: "https://kamillafurdo.hu",
+        website: "https://www.kamillafurdo.com",
+        openingHours: "Hétfő: 09:00 - 20:00; Kedd: 09:00 - 20:00; Szerda: 09:00 - 20:00; Csütörtök: 09:00 - 20:00; Péntek: 09:00 - 20:00; Szombat: 09:00 - 20:00; Vasárnap: 09:00 - 20:00",
         addressVerified: true,
         coordinatesVerified: true,
         sourceUrls: [
-            "https://kamillafurdo.hu",
+            "https://www.kamillafurdo.com",
+            "https://www.kamillafurdo.com/nyitvatartas/",
             "https://www.openstreetmap.org/search?query=Kamilla%20Gy%C3%B3gyf%C3%BCrd%C5%91%20Balmaz%C3%BAjv%C3%A1ros%20Kast%C3%A9lykert%20utca%201-3"
         ],
-        lastVerified: "2026-05-14"
+        lastVerified: "2026-05-15"
     }],
     ["hajdunanasi-gyogyfurdo", {
         name: "Hajdúnánási Gyógyfürdő",
@@ -605,13 +613,15 @@ const MANUAL_OVERRIDES = new Map([
         lon: 21.415538,
         phone: "+36 30 503 0244",
         website: "https://www.nanasfurdo.hu",
+        openingHours: "Hétfő: 09:00 - 18:45; Kedd: 09:00 - 18:45; Szerda: 09:00 - 19:45; Csütörtök: 09:00 - 19:45; Péntek: 09:00 - 19:45; Szombat: 09:00 - 19:45; Vasárnap: 09:00 - 19:45",
         addressVerified: true,
         coordinatesVerified: true,
         sourceUrls: [
             "https://www.nanasfurdo.hu",
+            "https://termalonline.hu/hajdunanasi-termalfurdo-nyitva-tartas",
             "https://www.openstreetmap.org/search?query=Hajd%C3%BAn%C3%A1n%C3%A1s%20Gy%C3%B3gyf%C3%BCrd%C5%91"
         ],
-        lastVerified: "2026-05-14"
+        lastVerified: "2026-05-15"
     }],
     ["varosi-gyogyfurdo", {
         name: "Kabai Városi Gyógyfürdő",
@@ -637,14 +647,16 @@ const MANUAL_OVERRIDES = new Map([
         lon: 21.160473,
         phone: "+36 54 527 095",
         website: "https://tvgnadudvar.hu/letesitmenyek/gyogyfurdo/",
+        openingHours: "Hétfő: zárva; Kedd: zárva; Szerda: zárva; Csütörtök: zárva; Péntek: 11:00 - 19:00; Szombat: 11:00 - 19:00; Vasárnap: 11:00 - 19:00",
         addressVerified: true,
         coordinatesVerified: true,
         sourceUrls: [
             "https://tvgnadudvar.hu/letesitmenyek/gyogyfurdo/",
             "https://kirandulastervezo.hu/latnivalo/nadudvar/nadudvari-termal-es-strandfurdo",
-            "https://www.eletetazeveknek.hu/partnereink/sport-szabadido/nadudvari-termal-es-gyogyfurdo"
+            "https://www.eletetazeveknek.hu/partnereink/sport-szabadido/nadudvari-termal-es-gyogyfurdo",
+            "https://xn--ndudvar-hwa.cylex.hu/ceg-info/n%C3%A1dudvari-strandf%C3%BCrd%C5%91-885069.html"
         ],
-        lastVerified: "2026-05-14"
+        lastVerified: "2026-05-15"
     }],
     ["bocskai-strand-es-gyogyfurdo", {
         name: "Bocskai Strand- és Gyógyfürdő",

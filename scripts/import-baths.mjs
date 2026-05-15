@@ -24,16 +24,18 @@ const MANUAL_OVERRIDES = new Map([
     ["korhaz-rendelointezet-gyogyfurdo", {
         name: "Kiskunfélegyházi Városi Kórház-Rendelőintézet Gyógyfürdő és Rehabilitációs Központ",
         address: "6100 Kiskunfélegyháza, Fadrusz János u. 4.",
-        lat: 46.716798,
-        lon: 19.844055,
+        lat: 46.711815,
+        lon: 19.837089,
         phone: "+36 76 463 222",
         website: "https://www.kkfhaza-korhaz.hu",
         addressVerified: true,
         coordinatesVerified: true,
         sourceUrls: [
-            "https://www.tudakozo.net/index.php?hid=3890&main=main_details"
+            "https://www.tudakozo.net/index.php?hid=3890&main=main_details",
+            "https://www.openstreetmap.org/search?query=Kiskunf%C3%A9legyh%C3%A1zi%20V%C3%A1rosi%20K%C3%B3rh%C3%A1z%20Fadrusz%20J%C3%A1nos%20u.%204"
         ],
-        lastVerified: "2026-05-14"
+        reviewExemptions: ["openingHours", "price", "rating"],
+        lastVerified: "2026-05-15"
     }],
     ["rq-vizi-elmenypark-raba-quelle", {
         name: "RQ Vízi Élménypark és Gyógyfürdő",
@@ -336,6 +338,40 @@ const MANUAL_OVERRIDES = new Map([
             "https://dunafoldvar.hu/oldal/dunafoldvari-gyogyfurdo/",
             "https://magyarvelemeny.com/gyogyfurdo/dunafoldvar/dunafoldvari-gyogyfurdo/",
             "https://www.openstreetmap.org/search?query=Dunaf%C3%B6ldv%C3%A1ri%20Gy%C3%B3gyf%C3%BCrd%C5%91%20H%C5%91s%C3%B6k%20tere%2026"
+        ],
+        lastVerified: "2026-05-15"
+    }],
+    ["agardi-termal-es-gyogyfurdo", {
+        name: "Agárdi Gyógy- és Termálfürdő",
+        address: "2484 Agárd, Fürdő tér 1.",
+        lat: 47.1893,
+        lon: 18.6243014,
+        phone: "+36 22 579 230",
+        website: "https://www.agarditermal.hu",
+        openingHours: "Hétfő: 08:00 - 19:45; Kedd: 08:00 - 19:45; Szerda: 08:00 - 19:45; Csütörtök: 08:00 - 19:45; Péntek: 08:00 - 19:45; Szombat: 08:00 - 19:45; Vasárnap: 08:00 - 19:45",
+        addressVerified: true,
+        coordinatesVerified: true,
+        sourceUrls: [
+            "https://www.agarditermal.hu/hasznos-informaciok/kapcsolat/",
+            "https://nyitva.hu/g%C3%A1rdony/ag%C3%A1rdi-gy%C3%B3gy-%C3%A9s-termalf%C3%BCrd%C5%91-63487",
+            "https://www.openstreetmap.org/search?query=Ag%C3%A1rdi%20Gy%C3%B3gy-%20%C3%A9s%20Term%C3%A1lf%C3%BCrd%C5%91%20F%C3%BCrd%C5%91%20t%C3%A9r%201"
+        ],
+        lastVerified: "2026-05-15"
+    }],
+    ["varkertfurdo", {
+        name: "Várkertfürdő Pápai Gyógy- és Termálfürdő",
+        address: "8500 Pápa, Várkert út 5.",
+        lat: 47.33808333,
+        lon: 17.47366667,
+        phone: "+36 89 512 600",
+        website: "https://www.varkertfurdo.hu",
+        openingHours: "Hétfő: 09:00 - 20:00; Kedd: 09:00 - 20:00; Szerda: 09:00 - 20:00; Csütörtök: 09:00 - 20:00; Péntek: 09:00 - 20:00; Szombat: 09:00 - 20:00; Vasárnap: 09:00 - 20:00",
+        addressVerified: true,
+        coordinatesVerified: true,
+        sourceUrls: [
+            "https://www.termalfurdo.hu/furdo/varkertfurdo-papai-gyogy-es-termalfurdo-68/nyitva-tartas",
+            "https://www.nyitvatartas24.hu/uzlet/P%25E1pa-V%25E1rkertf%25FCrd%253F-70499G.html",
+            "https://thermalhungary.net/en/spa/varkertfurdo-thermal-and-medicinal-bath/"
         ],
         lastVerified: "2026-05-15"
     }],
@@ -731,16 +767,20 @@ const MANUAL_OVERRIDES = new Map([
         address: "2740 Abony, Kálvin u. 10.",
         lat: 47.180833,
         lon: 20.005833,
+        phone: "+36 53 360 158",
         website: "https://abony.hu/varosunk/varosi-termal-es-strandfurdo",
         status: "temporarily_closed",
         closedNote: "Jelenleg zárva tart. Tervezett nyitás: 2027 májusa.",
         openingHours: "",
         addressVerified: true,
+        coordinatesVerified: true,
         statusVerified: true,
         sourceUrls: [
-            "https://abony.hu/varosunk/varosi-termal-es-strandfurdo"
+            "https://abony.hu/varosunk/varosi-termal-es-strandfurdo",
+            "https://szallas.hu/programok/abonyi-termal-es-strandfurdo-abony-p8928",
+            "https://www.openstreetmap.org/search?query=Abony%20K%C3%A1lvin%20utca%2010%20strand"
         ],
-        lastVerified: "2026-05-14"
+        lastVerified: "2026-05-15"
     }],
     ["tisza-szallo-gyogyfurdoje", {
         name: "Tisza Szálló és Gyógyfürdő",
@@ -1013,14 +1053,16 @@ const MANUAL_OVERRIDES = new Map([
         lon: 20.1452097,
         phone: "+36 63 850 900",
         website: "https://csongradfurdo.hu",
+        openingHours: "Hétfő: 06:00 - 20:00; Kedd: 06:00 - 20:00; Szerda: 06:00 - 20:00; Csütörtök: 06:00 - 20:00; Péntek: 06:00 - 21:00; Szombat: 08:00 - 21:00; Vasárnap: 08:00 - 21:00",
         addressVerified: true,
         coordinatesVerified: true,
         sourceUrls: [
             "https://csongradfurdo.hu/kapcsolat/",
             "https://csongradfurdo.hu/uj-nyitvatartas/",
+            "https://cs3.hu/2026/04/23/zajlik-az-eves-karbantartas-a-csongradi-uszodaban/",
             "https://www.openstreetmap.org/search?query=Csongr%C3%A1di%20Gy%C3%B3gyf%C3%BCrd%C5%91"
         ],
-        lastVerified: "2026-05-14"
+        lastVerified: "2026-05-15"
     }],
     ["hagymatikum-gyogyfurdo", {
         name: "Hagymatikum Gyógyfürdő",

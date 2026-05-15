@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-05-15T05:52:38.275Z",
+  "generatedAt": "2026-05-15T05:57:28.039Z",
   "source": "data/furdok_kesz.csv",
   "header": [
     "Megye",
@@ -39,87 +39,20 @@
     "price": 23,
     "rating": 3,
     "medicalIndications": 2,
-    "openingHours": 13,
-    "website": 4,
-    "phone": 6
+    "openingHours": 10,
+    "website": 2,
+    "phone": 3
   },
   "quality": {
-    "verifiedLocation": 83,
-    "importedUnverified": 3,
-    "addressVerified": 84,
-    "coordinatesVerified": 83,
+    "verifiedLocation": 86,
+    "importedUnverified": 0,
+    "addressVerified": 86,
+    "coordinatesVerified": 86,
     "statusVerified": 8,
-    "reviewQueue": 5
+    "reviewQueue": 0
   },
   "duplicateCoordinates": {},
-  "reviewQueue": [
-    {
-      "id": "agardi-termal-es-gyogyfurdo",
-      "name": "Agárdi Termál és Gyógyfürdő",
-      "settlement": "Agárd",
-      "county": "Fejér",
-      "dataQuality": "imported_unverified",
-      "needsReview": [
-        "address",
-        "coordinates",
-        "website",
-        "phone",
-        "openingHours"
-      ],
-      "lastVerified": ""
-    },
-    {
-      "id": "varkertfurdo",
-      "name": "Várkertfürdő",
-      "settlement": "Pápa",
-      "county": "Veszprém",
-      "dataQuality": "imported_unverified",
-      "needsReview": [
-        "address",
-        "coordinates",
-        "website",
-        "phone",
-        "openingHours"
-      ],
-      "lastVerified": ""
-    },
-    {
-      "id": "abonyi-termal-es-strandfurdo",
-      "name": "Abony Városi Strand- és Termálfürdő",
-      "settlement": "Abony",
-      "county": "Pest",
-      "dataQuality": "imported_unverified",
-      "needsReview": [
-        "coordinates",
-        "phone"
-      ],
-      "lastVerified": "2026-05-14"
-    },
-    {
-      "id": "korhaz-rendelointezet-gyogyfurdo",
-      "name": "Kiskunfélegyházi Városi Kórház-Rendelőintézet Gyógyfürdő és Rehabilitációs Központ",
-      "settlement": "Kiskunfélegyháza",
-      "county": "Bács-Kiskun",
-      "dataQuality": "verified_location",
-      "needsReview": [
-        "openingHours",
-        "price",
-        "rating"
-      ],
-      "lastVerified": "2026-05-14"
-    },
-    {
-      "id": "varosi-gyogy-es-strandfurdo",
-      "name": "Csongrádi Gyógyfürdő és Uszoda",
-      "settlement": "Csongrád",
-      "county": "Csongrád-Csanád",
-      "dataQuality": "verified_location",
-      "needsReview": [
-        "openingHours"
-      ],
-      "lastVerified": "2026-05-14"
-    }
-  ],
+  "reviewQueue": [],
   "warnings": [
     {
       "line": 25,

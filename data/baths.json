@@ -97,8 +97,8 @@
     "county": "Bács-Kiskun",
     "sourceCounty": "Bács-Kiskun",
     "address": "6100 Kiskunfélegyháza, Fadrusz János u. 4.",
-    "lat": 46.716798,
-    "lon": 19.844055,
+    "lat": 46.711815,
+    "lon": 19.837089,
     "price": null,
     "priceLabel": "N/A",
     "priceMin": null,
@@ -117,9 +117,10 @@
     "website": "https://www.kkfhaza-korhaz.hu",
     "phone": "+36 76 463 222",
     "sourceUrls": [
-      "https://www.tudakozo.net/index.php?hid=3890&main=main_details"
+      "https://www.tudakozo.net/index.php?hid=3890&main=main_details",
+      "https://www.openstreetmap.org/search?query=Kiskunf%C3%A9legyh%C3%A1zi%20V%C3%A1rosi%20K%C3%B3rh%C3%A1z%20Fadrusz%20J%C3%A1nos%20u.%204"
     ],
-    "lastVerified": "2026-05-14",
+    "lastVerified": "2026-05-15",
     "addressVerified": true,
     "coordinatesVerified": true,
     "statusVerified": false,
@@ -130,7 +131,8 @@
       "website",
       "phone"
     ],
-    "needsReview": [
+    "needsReview": [],
+    "reviewExemptions": [
       "openingHours",
       "price",
       "rating"
@@ -1388,7 +1390,7 @@
     "priceMax": 3200,
     "rating": 4.3,
     "ratingLabel": "4.3",
-    "openingHours": "",
+    "openingHours": "Hétfő: 06:00 - 20:00; Kedd: 06:00 - 20:00; Szerda: 06:00 - 20:00; Csütörtök: 06:00 - 20:00; Péntek: 06:00 - 21:00; Szombat: 08:00 - 21:00; Vasárnap: 08:00 - 21:00",
     "status": "unknown",
     "closedNote": "",
     "waterComposition": "NaHCO3",
@@ -1403,9 +1405,10 @@
     "sourceUrls": [
       "https://csongradfurdo.hu/kapcsolat/",
       "https://csongradfurdo.hu/uj-nyitvatartas/",
+      "https://cs3.hu/2026/04/23/zajlik-az-eves-karbantartas-a-csongradi-uszodaban/",
       "https://www.openstreetmap.org/search?query=Csongr%C3%A1di%20Gy%C3%B3gyf%C3%BCrd%C5%91"
     ],
-    "lastVerified": "2026-05-14",
+    "lastVerified": "2026-05-15",
     "addressVerified": true,
     "coordinatesVerified": true,
     "statusVerified": false,
@@ -1414,11 +1417,10 @@
       "address",
       "coordinates",
       "website",
-      "phone"
-    ],
-    "needsReview": [
+      "phone",
       "openingHours"
-    ]
+    ],
+    "needsReview": []
   },
   {
     "id": "hagymatikum-gyogyfurdo",
@@ -1692,20 +1694,20 @@
   },
   {
     "id": "agardi-termal-es-gyogyfurdo",
-    "name": "Agárdi Termál és Gyógyfürdő",
+    "name": "Agárdi Gyógy- és Termálfürdő",
     "settlement": "Agárd",
     "county": "Fejér",
     "sourceCounty": "Fejér",
-    "address": "2484 Agárd, Fürdő u. 1.",
-    "lat": 47.19,
-    "lon": 18.6,
+    "address": "2484 Agárd, Fürdő tér 1.",
+    "lat": 47.1893,
+    "lon": 18.6243014,
     "price": null,
     "priceLabel": "Változó",
     "priceMin": null,
     "priceMax": null,
     "rating": 4.3,
     "ratingLabel": "4.3",
-    "openingHours": "",
+    "openingHours": "Hétfő: 08:00 - 19:45; Kedd: 08:00 - 19:45; Szerda: 08:00 - 19:45; Csütörtök: 08:00 - 19:45; Péntek: 08:00 - 19:45; Szombat: 08:00 - 19:45; Vasárnap: 08:00 - 19:45",
     "status": "unknown",
     "closedNote": "",
     "waterComposition": "Nátrium-hidrogén-karbonátos, kloridos, fluoridos",
@@ -1715,22 +1717,26 @@
       "nőgyógyászati"
     ],
     "description": "Nátrium-hidrogén-karbonátos, kloridos, fluoridos gyógyvíz, fő javallat: Mozgásszervi, nőgyógyászati.",
-    "website": "",
-    "phone": "",
-    "sourceUrls": [],
-    "lastVerified": "",
-    "addressVerified": false,
-    "coordinatesVerified": false,
+    "website": "https://www.agarditermal.hu",
+    "phone": "+36 22 579 230",
+    "sourceUrls": [
+      "https://www.agarditermal.hu/hasznos-informaciok/kapcsolat/",
+      "https://nyitva.hu/g%C3%A1rdony/ag%C3%A1rdi-gy%C3%B3gy-%C3%A9s-termalf%C3%BCrd%C5%91-63487",
+      "https://www.openstreetmap.org/search?query=Ag%C3%A1rdi%20Gy%C3%B3gy-%20%C3%A9s%20Term%C3%A1lf%C3%BCrd%C5%91%20F%C3%BCrd%C5%91%20t%C3%A9r%201"
+    ],
+    "lastVerified": "2026-05-15",
+    "addressVerified": true,
+    "coordinatesVerified": true,
     "statusVerified": false,
-    "dataQuality": "imported_unverified",
-    "verifiedFields": [],
-    "needsReview": [
+    "dataQuality": "verified_location",
+    "verifiedFields": [
       "address",
       "coordinates",
       "website",
       "phone",
       "openingHours"
-    ]
+    ],
+    "needsReview": []
   },
   {
     "id": "balfi-gyogyfurdokorhaz",
@@ -3084,25 +3090,26 @@
     ],
     "description": "NaHCO3 gyógyvíz, fő javallat: Általános rekreáció.",
     "website": "https://abony.hu/varosunk/varosi-termal-es-strandfurdo",
-    "phone": "",
+    "phone": "+36 53 360 158",
     "sourceUrls": [
-      "https://abony.hu/varosunk/varosi-termal-es-strandfurdo"
+      "https://abony.hu/varosunk/varosi-termal-es-strandfurdo",
+      "https://szallas.hu/programok/abonyi-termal-es-strandfurdo-abony-p8928",
+      "https://www.openstreetmap.org/search?query=Abony%20K%C3%A1lvin%20utca%2010%20strand"
     ],
-    "lastVerified": "2026-05-14",
+    "lastVerified": "2026-05-15",
     "addressVerified": true,
-    "coordinatesVerified": false,
+    "coordinatesVerified": true,
     "statusVerified": true,
-    "dataQuality": "imported_unverified",
+    "dataQuality": "verified_location",
     "verifiedFields": [
       "address",
+      "coordinates",
       "status",
       "website",
+      "phone",
       "openingStatus"
     ],
-    "needsReview": [
-      "coordinates",
-      "phone"
-    ]
+    "needsReview": []
   },
   {
     "id": "barcsi-gyogyfurdo",
@@ -3692,20 +3699,20 @@
   },
   {
     "id": "varkertfurdo",
-    "name": "Várkertfürdő",
+    "name": "Várkertfürdő Pápai Gyógy- és Termálfürdő",
     "settlement": "Pápa",
     "county": "Veszprém",
     "sourceCounty": "Veszprém",
-    "address": "8500 Pápa, Várkert u. 5.",
-    "lat": 47.333333,
-    "lon": 17.466667,
+    "address": "8500 Pápa, Várkert út 5.",
+    "lat": 47.33808333,
+    "lon": 17.47366667,
     "price": null,
     "priceLabel": "Változó",
     "priceMin": null,
     "priceMax": null,
     "rating": 4.4,
     "ratingLabel": "4.4",
-    "openingHours": "",
+    "openingHours": "Hétfő: 09:00 - 20:00; Kedd: 09:00 - 20:00; Szerda: 09:00 - 20:00; Csütörtök: 09:00 - 20:00; Péntek: 09:00 - 20:00; Szombat: 09:00 - 20:00; Vasárnap: 09:00 - 20:00",
     "status": "unknown",
     "closedNote": "",
     "waterComposition": "Nátrium-hidrogén-karbonátos, kloridos, fluoridos",
@@ -3715,22 +3722,26 @@
       "emésztő"
     ],
     "description": "Nátrium-hidrogén-karbonátos, kloridos, fluoridos gyógyvíz, fő javallat: Neurológiai (Parkinson), emésztő.",
-    "website": "",
-    "phone": "",
-    "sourceUrls": [],
-    "lastVerified": "",
-    "addressVerified": false,
-    "coordinatesVerified": false,
+    "website": "https://www.varkertfurdo.hu",
+    "phone": "+36 89 512 600",
+    "sourceUrls": [
+      "https://www.termalfurdo.hu/furdo/varkertfurdo-papai-gyogy-es-termalfurdo-68/nyitva-tartas",
+      "https://www.nyitvatartas24.hu/uzlet/P%25E1pa-V%25E1rkertf%25FCrd%253F-70499G.html",
+      "https://thermalhungary.net/en/spa/varkertfurdo-thermal-and-medicinal-bath/"
+    ],
+    "lastVerified": "2026-05-15",
+    "addressVerified": true,
+    "coordinatesVerified": true,
     "statusVerified": false,
-    "dataQuality": "imported_unverified",
-    "verifiedFields": [],
-    "needsReview": [
+    "dataQuality": "verified_location",
+    "verifiedFields": [
       "address",
       "coordinates",
       "website",
       "phone",
       "openingHours"
-    ]
+    ],
+    "needsReview": []
   },
   {
     "id": "hevizi-tofurdo",

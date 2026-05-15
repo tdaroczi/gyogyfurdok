@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-05-15T05:26:42.621Z",
+  "generatedAt": "2026-05-15T05:32:43.278Z",
   "source": "data/furdok_kesz.csv",
   "header": [
     "Megye",
@@ -39,17 +39,17 @@
     "price": 22,
     "rating": 4,
     "medicalIndications": 2,
-    "openingHours": 28,
-    "website": 15,
-    "phone": 18
+    "openingHours": 24,
+    "website": 11,
+    "phone": 14
   },
   "quality": {
-    "verifiedLocation": 70,
-    "importedUnverified": 16,
-    "addressVerified": 73,
-    "coordinatesVerified": 71,
+    "verifiedLocation": 74,
+    "importedUnverified": 12,
+    "addressVerified": 77,
+    "coordinatesVerified": 75,
     "statusVerified": 8,
-    "reviewQueue": 24
+    "reviewQueue": 20
   },
   "duplicateCoordinates": {},
   "reviewQueue": [
@@ -163,66 +163,6 @@
       "name": "Várkertfürdő",
       "settlement": "Pápa",
       "county": "Veszprém",
-      "dataQuality": "imported_unverified",
-      "needsReview": [
-        "address",
-        "coordinates",
-        "website",
-        "phone",
-        "openingHours"
-      ],
-      "lastVerified": ""
-    },
-    {
-      "id": "hevizi-tofurdo",
-      "name": "Hévízi Tófürdő",
-      "settlement": "Hévíz",
-      "county": "Zala",
-      "dataQuality": "imported_unverified",
-      "needsReview": [
-        "address",
-        "coordinates",
-        "website",
-        "phone",
-        "openingHours"
-      ],
-      "lastVerified": ""
-    },
-    {
-      "id": "kehida-termal-gyogyfurdo",
-      "name": "Kehida Termál Gyógyfürdő",
-      "settlement": "Kehidakustány",
-      "county": "Zala",
-      "dataQuality": "imported_unverified",
-      "needsReview": [
-        "address",
-        "coordinates",
-        "website",
-        "phone",
-        "openingHours"
-      ],
-      "lastVerified": ""
-    },
-    {
-      "id": "lenti-termalfurdo-szent-gyorgy",
-      "name": "Lenti Termálfürdő (Szent György)",
-      "settlement": "Lenti",
-      "county": "Zala",
-      "dataQuality": "imported_unverified",
-      "needsReview": [
-        "address",
-        "coordinates",
-        "website",
-        "phone",
-        "openingHours"
-      ],
-      "lastVerified": ""
-    },
-    {
-      "id": "zalakarosi-furdo-granit",
-      "name": "Zalakarosi Fürdő (Gránit)",
-      "settlement": "Zalakaros",
-      "county": "Zala",
       "dataQuality": "imported_unverified",
       "needsReview": [
         "address",

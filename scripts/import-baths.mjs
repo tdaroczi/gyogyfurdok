@@ -169,6 +169,73 @@ const MANUAL_OVERRIDES = new Map([
         ],
         lastVerified: "2026-05-15"
     }],
+    ["hevizi-tofurdo", {
+        name: "Hévízi Tófürdő",
+        address: "8380 Hévíz, Dr. Schulhof Vilmos sétány 1.",
+        lat: 46.7864656,
+        lon: 17.1911,
+        phone: "+36 30 959 1002",
+        website: "https://www.heviz.hu/hu/a-hevizi-to/tofurdo-arak-es-nyitvatartas",
+        openingHours: "Hétfő: 09:00 - 18:30; Kedd: 09:00 - 18:30; Szerda: 09:00 - 18:30; Csütörtök: 09:00 - 18:30; Péntek: 09:00 - 18:30; Szombat: 09:00 - 18:30; Vasárnap: 09:00 - 18:30",
+        addressVerified: true,
+        coordinatesVerified: true,
+        sourceUrls: [
+            "https://www.heviz.hu/hu/a-hevizi-to/tofurdo-arak-es-nyitvatartas",
+            "https://www.openstreetmap.org/search?query=H%C3%A9v%C3%ADzi%20T%C3%B3f%C3%BCrd%C5%91%20Dr.%20Schulhof%20Vilmos%20s%C3%A9t%C3%A1ny%201"
+        ],
+        lastVerified: "2026-05-15"
+    }],
+    ["kehida-termal-gyogyfurdo", {
+        name: "Kehida Termál Gyógyfürdő",
+        address: "8784 Kehidakustány, Kossuth u. 62.",
+        lat: 46.8328683,
+        lon: 17.1063473,
+        phone: "+36 83 534 500",
+        website: "https://kehidatermal.hu",
+        openingHours: "Hétfő: 09:00 - 20:00; Kedd: 09:00 - 20:00; Szerda: 09:00 - 20:00; Csütörtök: 09:00 - 20:00; Péntek: 09:00 - 20:00; Szombat: 09:00 - 20:00; Vasárnap: 09:00 - 20:00",
+        addressVerified: true,
+        coordinatesVerified: true,
+        sourceUrls: [
+            "https://kehidatermal.hu/kapcsolat",
+            "https://kehidatermal.hu/nyitva-tartas",
+            "https://www.openstreetmap.org/search?query=Kehida%20Term%C3%A1l%20Kossuth%20u.%2062"
+        ],
+        lastVerified: "2026-05-15"
+    }],
+    ["lenti-termalfurdo-szent-gyorgy", {
+        name: "Lenti Termálfürdő és Szent György Energiapark",
+        address: "8960 Lenti, Táncsics M. u. 2/A.",
+        lat: 46.6195741,
+        lon: 16.5335661,
+        phone: "+36 92 351 320",
+        website: "https://voucher.balanceresort.hu/nyitvatartas",
+        openingHours: "Hétfő: 09:00 - 19:00; Kedd: 09:00 - 19:00; Szerda: 09:00 - 19:00; Csütörtök: 09:00 - 19:00; Péntek: 09:00 - 19:00; Szombat: 09:00 - 19:00; Vasárnap: 09:00 - 19:00",
+        addressVerified: true,
+        coordinatesVerified: true,
+        sourceUrls: [
+            "https://voucher.balanceresort.hu/nyitvatartas",
+            "https://www.lenti.hu/index.php?aktiv=turista_informacio&nyelv=hu",
+            "https://www.openstreetmap.org/search?query=Lenti%20Term%C3%A1lf%C3%BCrd%C5%91%20T%C3%A1ncsics%20M.%20u.%202%2FA"
+        ],
+        lastVerified: "2026-05-15"
+    }],
+    ["zalakarosi-furdo-granit", {
+        name: "Zalakarosi Fürdő",
+        address: "8749 Zalakaros, Termál út 4.",
+        lat: 46.548989,
+        lon: 17.124127,
+        phone: "+36 93 340 420",
+        website: "https://zkf.hu",
+        openingHours: "Hétfő: 09:00 - 19:00; Kedd: 09:00 - 19:00; Szerda: 09:00 - 19:00; Csütörtök: 09:00 - 19:00; Péntek: 09:00 - 19:00; Szombat: 09:00 - 19:00; Vasárnap: 09:00 - 19:00",
+        addressVerified: true,
+        coordinatesVerified: true,
+        sourceUrls: [
+            "https://zkf.hu/elerhetosegek",
+            "https://www.hunguesthotels.hu/hu/hotel/zalakaros/hunguest_hotel_freya/zalakarosi_furdo/zalakarosi_furdo_nyitvatartasa/",
+            "https://west-balaton.hu/zalakaros/zalakaros-granit-gyogy-elmeny-strandfurdo"
+        ],
+        lastVerified: "2026-05-15"
+    }],
     ["kecskemeti-furdo", {
         address: "6000 Kecskemét, Csabay Géza krt. 5.",
         lat: 46.9015642,

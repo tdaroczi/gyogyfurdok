@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-05-15T05:51:28.196Z",
+  "generatedAt": "2026-05-15T05:52:38.275Z",
   "source": "data/furdok_kesz.csv",
   "header": [
     "Megye",
@@ -39,17 +39,17 @@
     "price": 23,
     "rating": 3,
     "medicalIndications": 2,
-    "openingHours": 15,
-    "website": 6,
-    "phone": 8
+    "openingHours": 13,
+    "website": 4,
+    "phone": 6
   },
   "quality": {
-    "verifiedLocation": 81,
-    "importedUnverified": 5,
-    "addressVerified": 82,
-    "coordinatesVerified": 81,
+    "verifiedLocation": 83,
+    "importedUnverified": 3,
+    "addressVerified": 84,
+    "coordinatesVerified": 83,
     "statusVerified": 8,
-    "reviewQueue": 7
+    "reviewQueue": 5
   },
   "duplicateCoordinates": {},
   "reviewQueue": [
@@ -58,36 +58,6 @@
       "name": "Agárdi Termál és Gyógyfürdő",
       "settlement": "Agárd",
       "county": "Fejér",
-      "dataQuality": "imported_unverified",
-      "needsReview": [
-        "address",
-        "coordinates",
-        "website",
-        "phone",
-        "openingHours"
-      ],
-      "lastVerified": ""
-    },
-    {
-      "id": "gunarasi-gyogyfurdo",
-      "name": "Gunarasi Gyógyfürdő",
-      "settlement": "Dombóvár",
-      "county": "Tolna",
-      "dataQuality": "imported_unverified",
-      "needsReview": [
-        "address",
-        "coordinates",
-        "website",
-        "phone",
-        "openingHours"
-      ],
-      "lastVerified": ""
-    },
-    {
-      "id": "dunafoldvari-gyogyfurdo",
-      "name": "Dunaföldvári Gyógyfürdő",
-      "settlement": "Dunaföldvár",
-      "county": "Tolna",
       "dataQuality": "imported_unverified",
       "needsReview": [
         "address",

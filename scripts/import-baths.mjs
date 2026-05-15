@@ -305,6 +305,40 @@ const MANUAL_OVERRIDES = new Map([
         ],
         lastVerified: "2026-05-15"
     }],
+    ["gunarasi-gyogyfurdo", {
+        name: "Gunarasfürdő",
+        address: "7200 Dombóvár, Kernen tér 1.",
+        lat: 46.4027275,
+        lon: 18.1678382,
+        phone: "+36 74 465 335",
+        website: "https://www.gunarasfurdo.hu",
+        openingHours: "Hétfő: 08:00 - 19:00; Kedd: 08:00 - 19:00; Szerda: 08:00 - 19:00; Csütörtök: 08:00 - 19:00; Péntek: 08:00 - 19:00; Szombat: 09:00 - 19:00; Vasárnap: 09:00 - 19:00",
+        addressVerified: true,
+        coordinatesVerified: true,
+        sourceUrls: [
+            "https://xn--dombvr-tta6l.cylex.hu/ceg-info/gunarasf%C3%BCrd%C5%91-1248261.html",
+            "https://www.nyitvatartas24.hu/uzlet/Domb%25C3%25B3v%25C3%25A1r-Gunaras%2520Gy%25C3%25B3gyfuerd%25C5%2591-71992I.html",
+            "https://www.openstreetmap.org/search?query=Gunarasf%C3%BCrd%C5%91%20Domb%C3%B3v%C3%A1r%20Kernen%20t%C3%A9r%201"
+        ],
+        lastVerified: "2026-05-15"
+    }],
+    ["dunafoldvari-gyogyfurdo", {
+        name: "Dunaföldvári Gyógyfürdő",
+        address: "7020 Dunaföldvár, Hősök tere 26.",
+        lat: 46.8091061,
+        lon: 18.9296594,
+        phone: "+36 75 541 108",
+        website: "https://dunafoldvar.hu/oldal/dunafoldvari-gyogyfurdo/",
+        openingHours: "Hétfő: 08:30 - 17:30; Kedd: 08:30 - 17:30; Szerda: 08:30 - 17:30; Csütörtök: 08:30 - 17:30; Péntek: 08:30 - 17:30; Szombat: 08:30 - 17:30; Vasárnap: 08:30 - 17:30",
+        addressVerified: true,
+        coordinatesVerified: true,
+        sourceUrls: [
+            "https://dunafoldvar.hu/oldal/dunafoldvari-gyogyfurdo/",
+            "https://magyarvelemeny.com/gyogyfurdo/dunafoldvar/dunafoldvari-gyogyfurdo/",
+            "https://www.openstreetmap.org/search?query=Dunaf%C3%B6ldv%C3%A1ri%20Gy%C3%B3gyf%C3%BCrd%C5%91%20H%C5%91s%C3%B6k%20tere%2026"
+        ],
+        lastVerified: "2026-05-15"
+    }],
     ["kecskemeti-furdo", {
         address: "6000 Kecskemét, Csabay Géza krt. 5.",
         lat: 46.9015642,

@@ -955,6 +955,87 @@ const MANUAL_OVERRIDES = new Map([
         ],
         lastVerified: "2026-05-15"
     }],
+    ["barcsi-gyogyfurdo", {
+        address: "7570 Barcs, Május 1. u. 2.",
+        lat: 45.9592215,
+        lon: 17.4502522,
+        phone: "+36 82 565 500",
+        website: "https://www.gyogyfurdo-barcs.hu",
+        openingHours: "Hétfő: 10:00 - 20:00; Kedd: 10:00 - 20:00; Szerda: 10:00 - 20:00; Csütörtök: 10:00 - 20:00; Péntek: 10:00 - 20:00; Szombat: 09:00 - 20:00; Vasárnap: 09:00 - 20:00",
+        addressVerified: true,
+        coordinatesVerified: true,
+        sourceUrls: [
+            "https://www.gyogyfurdo-barcs.hu/hirek",
+            "https://www.openstreetmap.org/search?query=Barcsi%20Gy%C3%B3gyf%C3%BCrd%C5%91%20M%C3%A1jus%201.%20u.%202"
+        ],
+        lastVerified: "2026-05-15"
+    }],
+    ["csokonyavisontai-gyogyfurdo", {
+        name: "Csokonya Thermal",
+        address: "7555 Csokonyavisonta, Fürdő tér 1.",
+        lat: 46.1062246,
+        lon: 17.4369927,
+        phone: "+36 70 385 0889",
+        website: "https://www.csokonyathermal.hu",
+        openingHours: "Hétfő: 09:00 - 19:00; Kedd: 09:00 - 19:00; Szerda: 09:00 - 19:00; Csütörtök: 09:00 - 19:00; Péntek: 09:00 - 19:00; Szombat: 09:00 - 19:00; Vasárnap: 09:00 - 19:00",
+        priceLabel: "3990 Ft",
+        addressVerified: true,
+        coordinatesVerified: true,
+        sourceUrls: [
+            "https://www.csokonyathermal.hu/kapcsolat",
+            "https://www.csokonyathermal.hu/gyogyfurdo-arak",
+            "https://www.openstreetmap.org/search?query=Csokonya%20Thermal%20F%C3%BCrd%C5%91%20t%C3%A9r%201"
+        ],
+        lastVerified: "2026-05-15"
+    }],
+    ["igali-gyogyfurdo", {
+        address: "7275 Igal, Rákóczi tér 30.",
+        lat: 46.5420475,
+        lon: 17.9436869,
+        phone: "+36 70 338 6446",
+        website: "https://igalfurdo.hu",
+        openingHours: "Hétfő: 09:00 - 18:00; Kedd: 09:00 - 18:00; Szerda: 09:00 - 18:00; Csütörtök: 09:00 - 18:00; Péntek: 09:00 - 18:00; Szombat: 09:00 - 19:00; Vasárnap: 09:00 - 19:00",
+        addressVerified: true,
+        coordinatesVerified: true,
+        sourceUrls: [
+            "https://igalfurdo.hu/contact",
+            "https://igalfurdo.hu/nyitvatartas-arak",
+            "https://www.openstreetmap.org/search?query=Igali%20Gy%C3%B3gyf%C3%BCrd%C5%91%20R%C3%A1k%C3%B3czi%20t%C3%A9r%2030"
+        ],
+        lastVerified: "2026-05-15"
+    }],
+    ["kaposvari-gyogyfurdo", {
+        name: "Virágfürdő Kaposvár",
+        address: "7400 Kaposvár, Csík Ferenc sétány 1.",
+        lat: 46.3500522,
+        lon: 17.8000613,
+        phone: "+36 82 321 044",
+        website: "https://www.viragfurdo.hu",
+        openingHours: "Hétfő: 09:00 - 20:00; Kedd: 09:00 - 20:00; Szerda: 09:00 - 20:00; Csütörtök: 09:00 - 20:00; Péntek: 09:00 - 20:00; Szombat: 09:00 - 20:00; Vasárnap: 09:00 - 20:00",
+        addressVerified: true,
+        coordinatesVerified: true,
+        sourceUrls: [
+            "https://www.viragfurdo.hu/kapcsolat",
+            "https://www.viragfurdo.hu/nyitvatartas",
+            "https://www.openstreetmap.org/search?query=Vir%C3%A1gf%C3%BCrd%C5%91%20Kaposv%C3%A1r%20Cs%C3%ADk%20Ferenc%20s%C3%A9t%C3%A1ny%201"
+        ],
+        lastVerified: "2026-05-15"
+    }],
+    ["nagyatadi-termal-es-gyogyfurdo", {
+        address: "7500 Nagyatád, Széchenyi tér 11.",
+        lat: 46.2287865,
+        lon: 17.3645652,
+        phone: "+36 82 351 802",
+        website: "https://nagyatad.hu/turizmus/nagyatadi-furdok/",
+        openingHours: "Hétfő: 08:00 - 18:00; Kedd: 08:00 - 18:00; Szerda: 08:00 - 18:00; Csütörtök: 08:00 - 18:00; Péntek: 08:00 - 18:00; Szombat: 08:00 - 18:00; Vasárnap: 08:00 - 18:00",
+        addressVerified: true,
+        coordinatesVerified: true,
+        sourceUrls: [
+            "https://nagyatad.hu/turizmus/nagyatadi-furdok/",
+            "https://www.openstreetmap.org/search?query=Nagyat%C3%A1di%20Term%C3%A1l-%20%C3%A9s%20Gy%C3%B3gyf%C3%BCrd%C5%91%20Sz%C3%A9chenyi%20t%C3%A9r%2011"
+        ],
+        lastVerified: "2026-05-15"
+    }],
     ["kalocsa-csajda-uszoda-es-gyogyfurdo", {
         address: "6300 Kalocsa, Csajda u. 1.",
         lat: 46.5325371,

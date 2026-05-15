@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-05-15T04:44:12.302Z",
+  "generatedAt": "2026-05-15T04:57:18.534Z",
   "source": "data/furdok_kesz.csv",
   "header": [
     "Megye",
@@ -39,17 +39,17 @@
     "price": 22,
     "rating": 4,
     "medicalIndications": 2,
-    "openingHours": 48,
-    "website": 28,
-    "phone": 32
+    "openingHours": 43,
+    "website": 23,
+    "phone": 27
   },
   "quality": {
-    "verifiedLocation": 57,
-    "importedUnverified": 29,
-    "addressVerified": 60,
-    "coordinatesVerified": 58,
+    "verifiedLocation": 62,
+    "importedUnverified": 24,
+    "addressVerified": 65,
+    "coordinatesVerified": 63,
     "statusVerified": 6,
-    "reviewQueue": 46
+    "reviewQueue": 41
   },
   "duplicateCoordinates": {},
   "reviewQueue": [
@@ -148,81 +148,6 @@
       "name": "Brigetio Gyógyfürdő",
       "settlement": "Komárom",
       "county": "Komárom-Esztergom",
-      "dataQuality": "imported_unverified",
-      "needsReview": [
-        "address",
-        "coordinates",
-        "website",
-        "phone",
-        "openingHours"
-      ],
-      "lastVerified": ""
-    },
-    {
-      "id": "barcsi-gyogyfurdo",
-      "name": "Barcsi Gyógyfürdő",
-      "settlement": "Barcs",
-      "county": "Somogy",
-      "dataQuality": "imported_unverified",
-      "needsReview": [
-        "address",
-        "coordinates",
-        "website",
-        "phone",
-        "openingHours"
-      ],
-      "lastVerified": ""
-    },
-    {
-      "id": "csokonyavisontai-gyogyfurdo",
-      "name": "Csokonyavisontai Gyógyfürdő",
-      "settlement": "Csokonyavisonta",
-      "county": "Somogy",
-      "dataQuality": "imported_unverified",
-      "needsReview": [
-        "address",
-        "coordinates",
-        "website",
-        "phone",
-        "openingHours"
-      ],
-      "lastVerified": ""
-    },
-    {
-      "id": "igali-gyogyfurdo",
-      "name": "Igali Gyógyfürdő",
-      "settlement": "Igal",
-      "county": "Somogy",
-      "dataQuality": "imported_unverified",
-      "needsReview": [
-        "address",
-        "coordinates",
-        "website",
-        "phone",
-        "openingHours"
-      ],
-      "lastVerified": ""
-    },
-    {
-      "id": "kaposvari-gyogyfurdo",
-      "name": "Kaposvári Gyógyfürdő",
-      "settlement": "Kaposvár",
-      "county": "Somogy",
-      "dataQuality": "imported_unverified",
-      "needsReview": [
-        "address",
-        "coordinates",
-        "website",
-        "phone",
-        "openingHours"
-      ],
-      "lastVerified": ""
-    },
-    {
-      "id": "nagyatadi-termal-es-gyogyfurdo",
-      "name": "Nagyatádi Termál- és Gyógyfürdő",
-      "settlement": "Nagyatád",
-      "county": "Somogy",
       "dataQuality": "imported_unverified",
       "needsReview": [
         "address",

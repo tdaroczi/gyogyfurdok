@@ -1076,13 +1076,14 @@
     "medicalIndications": "",
     "indications": [],
     "description": "Jelenleg nem üzemel.",
-    "website": "",
+    "website": "https://www.budapestgyogyfurdoi.hu/informaciok-a-rac-furdorol",
     "phone": "",
     "sourceUrls": [
+      "https://www.budapestgyogyfurdoi.hu/informaciok-a-rac-furdorol",
       "https://www.budapestinfo.eu/furdozes/koer_utcai_uszoda",
       "https://www.openstreetmap.org/search?query=R%C3%A1c%20f%C3%BCrd%C5%91%20Budapest%20Hadnagy%20utca%208-10"
     ],
-    "lastVerified": "2026-05-14",
+    "lastVerified": "2026-05-15",
     "addressVerified": true,
     "coordinatesVerified": true,
     "statusVerified": true,
@@ -1091,10 +1092,11 @@
       "address",
       "coordinates",
       "status",
+      "website",
       "openingStatus"
     ],
-    "needsReview": [
-      "website",
+    "needsReview": [],
+    "reviewExemptions": [
       "phone",
       "price"
     ]
@@ -1260,12 +1262,13 @@
     ],
     "description": "(Na, Ca, Mg)(Cl, SO4, HCO3) gyógyvíz, fő javallat: Gerincbetegségek, arthrosis.",
     "website": "https://www.gellertfurdo.hu",
-    "phone": "",
+    "phone": "+36 20 254 9516",
     "sourceUrls": [
+      "https://www.gellertfurdo.hu/?lang=hu",
       "https://www.gellertfurdo.hu/elerhetosegek",
       "https://www.openstreetmap.org/search?query=Gell%C3%A9rt%20Gy%C3%B3gyf%C3%BCrd%C5%91%20Kelenhegyi%20%C3%BAt%202"
     ],
-    "lastVerified": "2026-05-14",
+    "lastVerified": "2026-05-15",
     "addressVerified": true,
     "coordinatesVerified": true,
     "statusVerified": true,
@@ -1275,11 +1278,10 @@
       "coordinates",
       "status",
       "website",
+      "phone",
       "openingStatus"
     ],
-    "needsReview": [
-      "phone"
-    ]
+    "needsReview": []
   },
   {
     "id": "szechenyi-gyogyfurdo",

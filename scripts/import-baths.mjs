@@ -541,6 +541,7 @@ const MANUAL_OVERRIDES = new Map([
         address: "1114 Budapest, Kelenhegyi út 2.",
         lat: 47.4838163,
         lon: 19.0509525,
+        phone: "+36 20 254 9516",
         website: "https://www.gellertfurdo.hu",
         status: "temporarily_closed",
         closedNote: "Felújítás miatt zárva. Várható nyitás 2028-ban.",
@@ -549,10 +550,11 @@ const MANUAL_OVERRIDES = new Map([
         coordinatesVerified: true,
         statusVerified: true,
         sourceUrls: [
+            "https://www.gellertfurdo.hu/?lang=hu",
             "https://www.gellertfurdo.hu/elerhetosegek",
             "https://www.openstreetmap.org/search?query=Gell%C3%A9rt%20Gy%C3%B3gyf%C3%BCrd%C5%91%20Kelenhegyi%20%C3%BAt%202"
         ],
-        lastVerified: "2026-05-14"
+        lastVerified: "2026-05-15"
     }],
     ["szechenyi-gyogyfurdo", {
         name: "Széchenyi Gyógyfürdő és Uszoda",
@@ -1294,6 +1296,7 @@ const MANUAL_OVERRIDES = new Map([
         address: "1013 Budapest, Hadnagy u. 8-10.",
         lat: 47.4905615,
         lon: 19.0433271,
+        website: "https://www.budapestgyogyfurdoi.hu/informaciok-a-rac-furdorol",
         status: "closed",
         closedNote: "Jelenleg nem üzemel.",
         openingHours: "",
@@ -1304,10 +1307,12 @@ const MANUAL_OVERRIDES = new Map([
         indications: [],
         description: "Jelenleg nem üzemel.",
         sourceUrls: [
+            "https://www.budapestgyogyfurdoi.hu/informaciok-a-rac-furdorol",
             "https://www.budapestinfo.eu/furdozes/koer_utcai_uszoda",
             "https://www.openstreetmap.org/search?query=R%C3%A1c%20f%C3%BCrd%C5%91%20Budapest%20Hadnagy%20utca%208-10"
         ],
-        lastVerified: "2026-05-14"
+        reviewExemptions: ["phone", "price"],
+        lastVerified: "2026-05-15"
     }],
     ["allami-gyogyfurdo-korhaz", {
         name: "Parádfürdői Állami Kórház",

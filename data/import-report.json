@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-05-15T05:40:28.920Z",
+  "generatedAt": "2026-05-15T05:41:14.575Z",
   "source": "data/furdok_kesz.csv",
   "header": [
     "Megye",
@@ -40,8 +40,8 @@
     "rating": 3,
     "medicalIndications": 2,
     "openingHours": 22,
-    "website": 11,
-    "phone": 14
+    "website": 10,
+    "phone": 13
   },
   "quality": {
     "verifiedLocation": 75,
@@ -49,7 +49,7 @@
     "addressVerified": 77,
     "coordinatesVerified": 76,
     "statusVerified": 8,
-    "reviewQueue": 17
+    "reviewQueue": 15
   },
   "duplicateCoordinates": {},
   "reviewQueue": [
@@ -225,19 +225,6 @@
       "lastVerified": "2026-05-14"
     },
     {
-      "id": "racz-gyogyfurdo",
-      "name": "Rác fürdő",
-      "settlement": "Budapest",
-      "county": "Budapest",
-      "dataQuality": "verified_location",
-      "needsReview": [
-        "website",
-        "phone",
-        "price"
-      ],
-      "lastVerified": "2026-05-14"
-    },
-    {
       "id": "allami-gyogyfurdo-korhaz",
       "name": "Parádfürdői Állami Kórház",
       "settlement": "Parádfürdő",
@@ -246,17 +233,6 @@
       "needsReview": [
         "openingHours",
         "price"
-      ],
-      "lastVerified": "2026-05-14"
-    },
-    {
-      "id": "gellert-gyogyfurdo",
-      "name": "Szent Gellért Gyógyfürdő és Uszoda",
-      "settlement": "Budapest",
-      "county": "Budapest",
-      "dataQuality": "verified_location",
-      "needsReview": [
-        "phone"
       ],
       "lastVerified": "2026-05-14"
     },

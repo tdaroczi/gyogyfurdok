@@ -206,12 +206,15 @@ const MANUAL_OVERRIDES = new Map([
         lon: 20.523484,
         phone: "+36 49 412 844",
         website: "https://zsory-furdo.hu",
+        openingHours: "Hétfő: 08:30 - 18:00; Kedd: 08:30 - 18:00; Szerda: 08:30 - 18:00; Csütörtök: 08:30 - 18:00; Péntek: 08:30 - 18:00; Szombat: 08:30 - 19:00; Vasárnap: 08:30 - 18:00",
         addressVerified: true,
         coordinatesVerified: true,
         sourceUrls: [
-            "https://zsory-furdo.hu/kapcsolat/"
+            "https://zsory-furdo.hu/kapcsolat/",
+            "https://zsory-furdo.hu/opening-hours/",
+            "https://zsory-furdo.hu/evcms_medias/upload/images/nyitvatartas-ikergyogy.png"
         ],
-        lastVerified: "2026-05-14"
+        lastVerified: "2026-05-15"
     }],
     ["barlang-es-gyogyfurdo-ellipsum", {
         name: "Miskolctapolca Barlangfürdő",
@@ -220,12 +223,16 @@ const MANUAL_OVERRIDES = new Map([
         lon: 20.7467384,
         phone: "+36 46 560 030",
         website: "https://barlangfurdo.hu",
+        status: "temporarily_closed",
+        closedNote: "A Barlangfürdő belső medencéi és az Aquaterápia ideiglenesen zárva; a Kagyló Strandfürdő szezonálisan üzemel.",
         addressVerified: true,
         coordinatesVerified: true,
+        statusVerified: true,
         sourceUrls: [
-            "https://barlangfurdo.hu/kapcsolat"
+            "https://barlangfurdo.hu/kapcsolat",
+            "https://barlangfurdo.hu/nyitva-tartas"
         ],
-        lastVerified: "2026-05-14"
+        lastVerified: "2026-05-15"
     }],
     ["gyogyfurdo-tiszaujvaros", {
         name: "Tiszaújvárosi Gyógy- és Strandfürdő",
@@ -234,27 +241,31 @@ const MANUAL_OVERRIDES = new Map([
         lon: 21.0491717,
         phone: "+36 49 540 460",
         website: "https://termal.tiszaujvaros.hu",
+        openingHours: "Hétfő: 09:30 - 20:00; Kedd: 09:30 - 20:00; Szerda: 09:30 - 20:00; Csütörtök: 09:30 - 20:00; Péntek: 09:30 - 20:00; Szombat: 09:30 - 20:00; Vasárnap: 09:30 - 20:00",
         addressVerified: true,
         coordinatesVerified: true,
         sourceUrls: [
             "https://termal.tiszaujvaros.hu",
+            "https://www.termal.tiszaujvaros.hu/hu/nyitvatartas",
             "https://www.openstreetmap.org/search?query=Tisza%C3%BAjv%C3%A1rosi%20Gy%C3%B3gy-%20%C3%A9s%20Strandf%C3%BCrd%C5%91%20Szederk%C3%A9nyi%20%C3%BAt%2012"
         ],
-        lastVerified: "2026-05-14"
+        lastVerified: "2026-05-15"
     }],
     ["bogacsi-gyogy-es-strandfurdo", {
         address: "3412 Bogács, Dózsa György u. 16.",
         lat: 47.9092683,
         lon: 20.5280165,
         phone: "+36 49 534 410",
-        website: "https://bogacsitermalfurdo.hu",
+        website: "https://bogacsigyogyfurdo.hu",
+        openingHours: "Hétfő: 09:00 - 19:00; Kedd: 09:00 - 19:00; Szerda: 09:00 - 19:00; Csütörtök: 09:00 - 19:00; Péntek: 09:00 - 19:00; Szombat: 09:00 - 19:00; Vasárnap: 09:00 - 19:00",
         addressVerified: true,
         coordinatesVerified: true,
         sourceUrls: [
-            "https://bogacsitermalfurdo.hu",
+            "https://bogacsigyogyfurdo.hu",
+            "https://bogacsigyogyfurdo.hu/nyitvatartas-terkep.html",
             "https://www.openstreetmap.org/search?query=Bog%C3%A1csi%20Gy%C3%B3gy-%20%C3%A9s%20Strandf%C3%BCrd%C5%91%20D%C3%B3zsa%20Gy%C3%B6rgy%20u.%2016"
         ],
-        lastVerified: "2026-05-14"
+        lastVerified: "2026-05-15"
     }],
     ["rudas-gyogyfurdo-es-uszoda", {
         address: "1013 Budapest, Döbrentei tér 9.",

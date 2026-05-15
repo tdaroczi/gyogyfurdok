@@ -840,7 +840,7 @@
     "priceMax": 4900,
     "rating": 4.4,
     "ratingLabel": "4.4",
-    "openingHours": "",
+    "openingHours": "Hétfő: 08:30 - 18:00; Kedd: 08:30 - 18:00; Szerda: 08:30 - 18:00; Csütörtök: 08:30 - 18:00; Péntek: 08:30 - 18:00; Szombat: 08:30 - 19:00; Vasárnap: 08:30 - 18:00",
     "status": "unknown",
     "closedNote": "",
     "waterComposition": "Kénes, magas ásványianyag",
@@ -853,9 +853,11 @@
     "website": "https://zsory-furdo.hu",
     "phone": "+36 49 412 844",
     "sourceUrls": [
-      "https://zsory-furdo.hu/kapcsolat/"
+      "https://zsory-furdo.hu/kapcsolat/",
+      "https://zsory-furdo.hu/opening-hours/",
+      "https://zsory-furdo.hu/evcms_medias/upload/images/nyitvatartas-ikergyogy.png"
     ],
-    "lastVerified": "2026-05-14",
+    "lastVerified": "2026-05-15",
     "addressVerified": true,
     "coordinatesVerified": true,
     "statusVerified": false,
@@ -864,11 +866,10 @@
       "address",
       "coordinates",
       "website",
-      "phone"
-    ],
-    "needsReview": [
+      "phone",
       "openingHours"
-    ]
+    ],
+    "needsReview": []
   },
   {
     "id": "barlang-es-gyogyfurdo-ellipsum",
@@ -886,8 +887,8 @@
     "rating": 4.4,
     "ratingLabel": "4.4",
     "openingHours": "",
-    "status": "unknown",
-    "closedNote": "",
+    "status": "temporarily_closed",
+    "closedNote": "A Barlangfürdő belső medencéi és az Aquaterápia ideiglenesen zárva; a Kagyló Strandfürdő szezonálisan üzemel.",
     "waterComposition": "Karsztvíz (egyedi mikroklíma)",
     "medicalIndications": "Légzőszervi, mozgásszervi",
     "indications": [
@@ -898,22 +899,23 @@
     "website": "https://barlangfurdo.hu",
     "phone": "+36 46 560 030",
     "sourceUrls": [
-      "https://barlangfurdo.hu/kapcsolat"
+      "https://barlangfurdo.hu/kapcsolat",
+      "https://barlangfurdo.hu/nyitva-tartas"
     ],
-    "lastVerified": "2026-05-14",
+    "lastVerified": "2026-05-15",
     "addressVerified": true,
     "coordinatesVerified": true,
-    "statusVerified": false,
+    "statusVerified": true,
     "dataQuality": "verified_location",
     "verifiedFields": [
       "address",
       "coordinates",
+      "status",
       "website",
-      "phone"
+      "phone",
+      "openingStatus"
     ],
-    "needsReview": [
-      "openingHours"
-    ]
+    "needsReview": []
   },
   {
     "id": "gyogyfurdo-tiszaujvaros",
@@ -930,7 +932,7 @@
     "priceMax": 4500,
     "rating": 4.4,
     "ratingLabel": "4.4",
-    "openingHours": "",
+    "openingHours": "Hétfő: 09:30 - 20:00; Kedd: 09:30 - 20:00; Szerda: 09:30 - 20:00; Csütörtök: 09:30 - 20:00; Péntek: 09:30 - 20:00; Szombat: 09:30 - 20:00; Vasárnap: 09:30 - 20:00",
     "status": "unknown",
     "closedNote": "",
     "waterComposition": "Alkáli-kloridos, hidrogénkarbonátos, jódos, brómos",
@@ -944,9 +946,10 @@
     "phone": "+36 49 540 460",
     "sourceUrls": [
       "https://termal.tiszaujvaros.hu",
+      "https://www.termal.tiszaujvaros.hu/hu/nyitvatartas",
       "https://www.openstreetmap.org/search?query=Tisza%C3%BAjv%C3%A1rosi%20Gy%C3%B3gy-%20%C3%A9s%20Strandf%C3%BCrd%C5%91%20Szederk%C3%A9nyi%20%C3%BAt%2012"
     ],
-    "lastVerified": "2026-05-14",
+    "lastVerified": "2026-05-15",
     "addressVerified": true,
     "coordinatesVerified": true,
     "statusVerified": false,
@@ -955,11 +958,10 @@
       "address",
       "coordinates",
       "website",
-      "phone"
-    ],
-    "needsReview": [
+      "phone",
       "openingHours"
-    ]
+    ],
+    "needsReview": []
   },
   {
     "id": "bogacsi-gyogy-es-strandfurdo",
@@ -976,7 +978,7 @@
     "priceMax": 3800,
     "rating": 4.3,
     "ratingLabel": "4.3",
-    "openingHours": "",
+    "openingHours": "Hétfő: 09:00 - 19:00; Kedd: 09:00 - 19:00; Szerda: 09:00 - 19:00; Csütörtök: 09:00 - 19:00; Péntek: 09:00 - 19:00; Szombat: 09:00 - 19:00; Vasárnap: 09:00 - 19:00",
     "status": "unknown",
     "closedNote": "",
     "waterComposition": "(Ca, Mg)HCO3 vagy (Na, Ca)HCO3",
@@ -985,13 +987,14 @@
       "Mozgásszervi degenerációk"
     ],
     "description": "(Ca, Mg)HCO3 vagy (Na, Ca)HCO3 gyógyvíz, fő javallat: Mozgásszervi degenerációk.",
-    "website": "https://bogacsitermalfurdo.hu",
+    "website": "https://bogacsigyogyfurdo.hu",
     "phone": "+36 49 534 410",
     "sourceUrls": [
-      "https://bogacsitermalfurdo.hu",
+      "https://bogacsigyogyfurdo.hu",
+      "https://bogacsigyogyfurdo.hu/nyitvatartas-terkep.html",
       "https://www.openstreetmap.org/search?query=Bog%C3%A1csi%20Gy%C3%B3gy-%20%C3%A9s%20Strandf%C3%BCrd%C5%91%20D%C3%B3zsa%20Gy%C3%B6rgy%20u.%2016"
     ],
-    "lastVerified": "2026-05-14",
+    "lastVerified": "2026-05-15",
     "addressVerified": true,
     "coordinatesVerified": true,
     "statusVerified": false,
@@ -1000,11 +1003,10 @@
       "address",
       "coordinates",
       "website",
-      "phone"
-    ],
-    "needsReview": [
+      "phone",
       "openingHours"
-    ]
+    ],
+    "needsReview": []
   },
   {
     "id": "rudas-gyogyfurdo-es-uszoda",

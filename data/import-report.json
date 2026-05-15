@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-05-15T05:05:39.217Z",
+  "generatedAt": "2026-05-15T05:10:52.034Z",
   "source": "data/furdok_kesz.csv",
   "header": [
     "Megye",
@@ -39,7 +39,7 @@
     "price": 22,
     "rating": 4,
     "medicalIndications": 2,
-    "openingHours": 38,
+    "openingHours": 35,
     "website": 23,
     "phone": 26
   },
@@ -48,8 +48,8 @@
     "importedUnverified": 24,
     "addressVerified": 65,
     "coordinatesVerified": 63,
-    "statusVerified": 6,
-    "reviewQueue": 36
+    "statusVerified": 7,
+    "reviewQueue": 32
   },
   "duplicateCoordinates": {},
   "reviewQueue": [
@@ -468,50 +468,6 @@
       "needsReview": [
         "openingHours",
         "price"
-      ],
-      "lastVerified": "2026-05-14"
-    },
-    {
-      "id": "bogacsi-gyogy-es-strandfurdo",
-      "name": "Bogácsi Gyógy- és Strandfürdő",
-      "settlement": "Bogács",
-      "county": "Borsod-Abaúj-Zemplén",
-      "dataQuality": "verified_location",
-      "needsReview": [
-        "openingHours"
-      ],
-      "lastVerified": "2026-05-14"
-    },
-    {
-      "id": "zsory-gyogy-es-strandfurdo",
-      "name": "Zsóry Gyógy- és Strandfürdő",
-      "settlement": "Mezőkövesd",
-      "county": "Borsod-Abaúj-Zemplén",
-      "dataQuality": "verified_location",
-      "needsReview": [
-        "openingHours"
-      ],
-      "lastVerified": "2026-05-14"
-    },
-    {
-      "id": "barlang-es-gyogyfurdo-ellipsum",
-      "name": "Miskolctapolca Barlangfürdő",
-      "settlement": "Miskolctapolca",
-      "county": "Borsod-Abaúj-Zemplén",
-      "dataQuality": "verified_location",
-      "needsReview": [
-        "openingHours"
-      ],
-      "lastVerified": "2026-05-14"
-    },
-    {
-      "id": "gyogyfurdo-tiszaujvaros",
-      "name": "Tiszaújvárosi Gyógy- és Strandfürdő",
-      "settlement": "Tiszaújváros",
-      "county": "Borsod-Abaúj-Zemplén",
-      "dataQuality": "verified_location",
-      "needsReview": [
-        "openingHours"
       ],
       "lastVerified": "2026-05-14"
     },

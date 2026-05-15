@@ -2434,7 +2434,7 @@
     "priceMax": 10800,
     "rating": 4.5,
     "ratingLabel": "4.5",
-    "openingHours": "",
+    "openingHours": "Hétfő: 10:00 - 20:00; Kedd: 10:00 - 20:00; Szerda: 10:00 - 20:00; Csütörtök: 10:00 - 20:00; Péntek: 10:00 - 21:00; Szombat: 10:00 - 21:00; Vasárnap: 10:00 - 20:00",
     "status": "unknown",
     "closedNote": "",
     "waterComposition": "Kénes, ásványi anyagokban gazdag",
@@ -2445,13 +2445,14 @@
       "ekcéma"
     ],
     "description": "Kénes, ásványi anyagokban gazdag gyógyvíz, fő javallat: Mozgásszervi, keringési, ekcéma.",
-    "website": "https://www.hunguesthotels.hu/hu/hotel/egerszalok/hunguest_saliris/hunguest_saliris/",
+    "website": "https://www.salirisfurdo.hu",
     "phone": "+36 36 688 600",
     "sourceUrls": [
+      "https://www.salirisfurdo.hu/nyitvatartas",
       "https://www.hunguesthotels.hu/hu/hotel/egerszalok/hunguest_saliris/hunguest_saliris/",
       "https://www.openstreetmap.org/search?query=Saliris%20Resort%20Spa%20Conference%20Hotel"
     ],
-    "lastVerified": "2026-05-14",
+    "lastVerified": "2026-05-15",
     "addressVerified": true,
     "coordinatesVerified": true,
     "statusVerified": false,
@@ -2460,11 +2461,10 @@
       "address",
       "coordinates",
       "website",
-      "phone"
-    ],
-    "needsReview": [
+      "phone",
       "openingHours"
-    ]
+    ],
+    "needsReview": []
   },
   {
     "id": "szendioxid-gyogygazfurdo-mofetta",
@@ -2522,12 +2522,12 @@
     "lat": 47.9262559,
     "lon": 20.0597328,
     "price": null,
-    "priceLabel": "N/A",
+    "priceLabel": "NEAK/beutaló alapján",
     "priceMin": null,
     "priceMax": null,
     "rating": 4.4,
     "ratingLabel": "4.4",
-    "openingHours": "",
+    "openingHours": "Hétfő: 00:00 - 24:00; Kedd: 00:00 - 24:00; Szerda: 00:00 - 24:00; Csütörtök: 00:00 - 24:00; Péntek: 00:00 - 24:00; Szombat: 00:00 - 24:00; Vasárnap: 00:00 - 24:00",
     "status": "unknown",
     "closedNote": "",
     "waterComposition": "Kénes, vasas, szénsavas",
@@ -2541,9 +2541,11 @@
     "phone": "+36 36 544 800",
     "sourceUrls": [
       "https://www.paradfurdo.hu",
+      "https://magyarvelemeny.com/korhaz/parad/paradfurdoi-korhaz/",
+      "https://foglaljorvost.hu/paradfurdoi-allami-korhaz/",
       "https://www.openstreetmap.org/search?query=Par%C3%A1df%C3%BCrd%C5%91i%20%C3%81llami%20K%C3%B3rh%C3%A1z%20Kossuth%20Lajos%20%C3%BAt%20221"
     ],
-    "lastVerified": "2026-05-14",
+    "lastVerified": "2026-05-15",
     "addressVerified": true,
     "coordinatesVerified": true,
     "statusVerified": false,
@@ -2552,12 +2554,10 @@
       "address",
       "coordinates",
       "website",
-      "phone"
+      "phone",
+      "openingHours"
     ],
-    "needsReview": [
-      "openingHours",
-      "price"
-    ]
+    "needsReview": []
   },
   {
     "id": "bukkszek-gyogy-es-strandfurdo",

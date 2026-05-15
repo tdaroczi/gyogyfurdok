@@ -1045,14 +1045,16 @@ const MANUAL_OVERRIDES = new Map([
         lat: 47.8540082,
         lon: 20.3356255,
         phone: "+36 36 688 600",
-        website: "https://www.hunguesthotels.hu/hu/hotel/egerszalok/hunguest_saliris/hunguest_saliris/",
+        website: "https://www.salirisfurdo.hu",
+        openingHours: "Hétfő: 10:00 - 20:00; Kedd: 10:00 - 20:00; Szerda: 10:00 - 20:00; Csütörtök: 10:00 - 20:00; Péntek: 10:00 - 21:00; Szombat: 10:00 - 21:00; Vasárnap: 10:00 - 20:00",
         addressVerified: true,
         coordinatesVerified: true,
         sourceUrls: [
+            "https://www.salirisfurdo.hu/nyitvatartas",
             "https://www.hunguesthotels.hu/hu/hotel/egerszalok/hunguest_saliris/hunguest_saliris/",
             "https://www.openstreetmap.org/search?query=Saliris%20Resort%20Spa%20Conference%20Hotel"
         ],
-        lastVerified: "2026-05-14"
+        lastVerified: "2026-05-15"
     }],
     ["szendioxid-gyogygazfurdo-mofetta", {
         name: "Mátraderecskei Széndioxid Gyógygázfürdő",
@@ -1321,13 +1323,17 @@ const MANUAL_OVERRIDES = new Map([
         lon: 20.0597328,
         phone: "+36 36 544 800",
         website: "https://www.paradfurdo.hu",
+        openingHours: "Hétfő: 00:00 - 24:00; Kedd: 00:00 - 24:00; Szerda: 00:00 - 24:00; Csütörtök: 00:00 - 24:00; Péntek: 00:00 - 24:00; Szombat: 00:00 - 24:00; Vasárnap: 00:00 - 24:00",
+        priceLabel: "NEAK/beutaló alapján",
         addressVerified: true,
         coordinatesVerified: true,
         sourceUrls: [
             "https://www.paradfurdo.hu",
+            "https://magyarvelemeny.com/korhaz/parad/paradfurdoi-korhaz/",
+            "https://foglaljorvost.hu/paradfurdoi-allami-korhaz/",
             "https://www.openstreetmap.org/search?query=Par%C3%A1df%C3%BCrd%C5%91i%20%C3%81llami%20K%C3%B3rh%C3%A1z%20Kossuth%20Lajos%20%C3%BAt%20221"
         ],
-        lastVerified: "2026-05-14"
+        lastVerified: "2026-05-15"
     }]
 ]);
 

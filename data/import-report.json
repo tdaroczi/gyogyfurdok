@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-05-15T05:41:14.575Z",
+  "generatedAt": "2026-05-15T05:41:58.360Z",
   "source": "data/furdok_kesz.csv",
   "header": [
     "Megye",
@@ -39,7 +39,7 @@
     "price": 22,
     "rating": 3,
     "medicalIndications": 2,
-    "openingHours": 22,
+    "openingHours": 20,
     "website": 10,
     "phone": 13
   },
@@ -49,7 +49,7 @@
     "addressVerified": 77,
     "coordinatesVerified": 76,
     "statusVerified": 8,
-    "reviewQueue": 15
+    "reviewQueue": 13
   },
   "duplicateCoordinates": {},
   "reviewQueue": [
@@ -225,33 +225,10 @@
       "lastVerified": "2026-05-14"
     },
     {
-      "id": "allami-gyogyfurdo-korhaz",
-      "name": "Parádfürdői Állami Kórház",
-      "settlement": "Parádfürdő",
-      "county": "Heves",
-      "dataQuality": "verified_location",
-      "needsReview": [
-        "openingHours",
-        "price"
-      ],
-      "lastVerified": "2026-05-14"
-    },
-    {
       "id": "varosi-gyogy-es-strandfurdo",
       "name": "Csongrádi Gyógyfürdő és Uszoda",
       "settlement": "Csongrád",
       "county": "Csongrád-Csanád",
-      "dataQuality": "verified_location",
-      "needsReview": [
-        "openingHours"
-      ],
-      "lastVerified": "2026-05-14"
-    },
-    {
-      "id": "saliris-resort-spa-gyogyfurdo",
-      "name": "Saliris Resort Gyógy és Wellness Fürdő",
-      "settlement": "Egerszalók",
-      "county": "Heves",
       "dataQuality": "verified_location",
       "needsReview": [
         "openingHours"

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-05-15T05:50:21.116Z",
+  "generatedAt": "2026-05-15T05:51:28.196Z",
   "source": "data/furdok_kesz.csv",
   "header": [
     "Megye",
@@ -39,17 +39,17 @@
     "price": 23,
     "rating": 3,
     "medicalIndications": 2,
-    "openingHours": 17,
-    "website": 8,
-    "phone": 10
+    "openingHours": 15,
+    "website": 6,
+    "phone": 8
   },
   "quality": {
-    "verifiedLocation": 79,
-    "importedUnverified": 7,
-    "addressVerified": 80,
-    "coordinatesVerified": 79,
+    "verifiedLocation": 81,
+    "importedUnverified": 5,
+    "addressVerified": 82,
+    "coordinatesVerified": 81,
     "statusVerified": 8,
-    "reviewQueue": 9
+    "reviewQueue": 7
   },
   "duplicateCoordinates": {},
   "reviewQueue": [
@@ -58,36 +58,6 @@
       "name": "Agárdi Termál és Gyógyfürdő",
       "settlement": "Agárd",
       "county": "Fejér",
-      "dataQuality": "imported_unverified",
-      "needsReview": [
-        "address",
-        "coordinates",
-        "website",
-        "phone",
-        "openingHours"
-      ],
-      "lastVerified": ""
-    },
-    {
-      "id": "kisvardai-varfurdo",
-      "name": "Kisvárdai Várfürdő",
-      "settlement": "Kisvárda",
-      "county": "Szabolcs-Szatmár-Bereg",
-      "dataQuality": "imported_unverified",
-      "needsReview": [
-        "address",
-        "coordinates",
-        "website",
-        "phone",
-        "openingHours"
-      ],
-      "lastVerified": ""
-    },
-    {
-      "id": "aquarius-elmenyfurdo",
-      "name": "Aquarius Élményfürdő",
-      "settlement": "Nyíregyháza",
-      "county": "Szabolcs-Szatmár-Bereg",
       "dataQuality": "imported_unverified",
       "needsReview": [
         "address",

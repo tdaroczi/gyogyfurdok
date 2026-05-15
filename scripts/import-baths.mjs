@@ -272,6 +272,39 @@ const MANUAL_OVERRIDES = new Map([
         ],
         lastVerified: "2026-05-15"
     }],
+    ["kisvardai-varfurdo", {
+        name: "Kisvárdai Várfürdő",
+        address: "4600 Kisvárda, Városmajor u. 43.",
+        lat: 48.2312928,
+        lon: 22.0689127,
+        phone: "+36 45 506 042",
+        website: "https://www.termalfurdo.hu/furdo/kisvardai-varfurdo-101",
+        openingHours: "Hétfő: 09:00 - 19:00; Kedd: 09:00 - 19:00; Szerda: 09:00 - 19:00; Csütörtök: 09:00 - 19:00; Péntek: 09:00 - 19:00; Szombat: 09:00 - 19:00; Vasárnap: 09:00 - 19:00",
+        addressVerified: true,
+        coordinatesVerified: true,
+        sourceUrls: [
+            "https://www.nyitvatartas24.hu/uzlet/Kisv%25C3%25A1rda-Kisv%25C3%25A1rdai%2520V%25C3%25A1rf%25C3%25BCrd%25C5%2591-99750B.html",
+            "https://www.openstreetmap.org/search?query=Kisv%C3%A1rda%20V%C3%A1rosmajor%20utca%2043"
+        ],
+        lastVerified: "2026-05-15"
+    }],
+    ["aquarius-elmenyfurdo", {
+        name: "Aquarius Élményfürdő",
+        address: "4431 Nyíregyháza-Sóstógyógyfürdő, Fürdőház tér 2.",
+        lat: 48.0064461,
+        lon: 21.7267429,
+        phone: "+36 30 539 8031",
+        website: "https://www.aquariusspa.hu",
+        openingHours: "Hétfő: 09:00 - 20:00; Kedd: 09:00 - 20:00; Szerda: 09:00 - 20:00; Csütörtök: 09:00 - 20:00; Péntek: 09:00 - 20:00; Szombat: 09:00 - 20:00; Vasárnap: 09:00 - 20:00",
+        addressVerified: true,
+        coordinatesVerified: true,
+        sourceUrls: [
+            "https://aquariusspa.hu/public/hu/bath/aquarius-elmenyfurdo",
+            "https://www.aquariusspa.hu/sk/nyitvatartas",
+            "https://www.openstreetmap.org/search?query=Aquarius%20%C3%89lm%C3%A9nyf%C3%BCrd%C5%91%20Ny%C3%ADregyh%C3%A1za%20F%C3%BCrd%C5%91h%C3%A1z%20t%C3%A9r%202"
+        ],
+        lastVerified: "2026-05-15"
+    }],
     ["kecskemeti-furdo", {
         address: "6000 Kecskemét, Csabay Géza krt. 5.",
         lat: 46.9015642,

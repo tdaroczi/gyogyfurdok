@@ -60,6 +60,10 @@ function hasVerifiedLocation(bath) {
         || (bath.addressVerified === true && bath.coordinatesVerified === true);
 }
 
+function hasClosedStatus(bath) {
+    return bath.status === 'closed' || bath.status === 'temporarily_closed';
+}
+
 document.addEventListener('DOMContentLoaded', async () => {
     await loadBathData();
     initMap();
@@ -485,8 +489,9 @@ function matchesIndication(bath) {
 
 function applySort(baths, criteria) {
     const sorted = [...baths];
-    if (criteria === 'price-asc') sorted.sort((a, b) => (a.price ?? Infinity) - (b.price ?? Infinity));
-    else if (criteria === 'price-desc') sorted.sort((a, b) => (b.price ?? -Infinity) - (a.price ?? -Infinity));
+    const sortablePrice = (bath) => hasClosedStatus(bath) ? null : bath.price;
+    if (criteria === 'price-asc') sorted.sort((a, b) => (sortablePrice(a) ?? Infinity) - (sortablePrice(b) ?? Infinity));
+    else if (criteria === 'price-desc') sorted.sort((a, b) => (sortablePrice(b) ?? -Infinity) - (sortablePrice(a) ?? -Infinity));
     else if (criteria === 'rating-desc') sorted.sort((a, b) => (b.rating ?? -Infinity) - (a.rating ?? -Infinity));
     else if (criteria === 'distance-asc' && state.userLocation) {
         sorted.sort((a, b) => (a.distance || Infinity) - (b.distance || Infinity));
@@ -495,6 +500,7 @@ function applySort(baths, criteria) {
 }
 
 function formatPrice(bath) {
+    if (hasClosedStatus(bath)) return null;
     if (hasKnownValue(bath.priceLabel)) return bath.priceLabel;
     if (typeof bath.price === 'number') return `${bath.price.toLocaleString('hu-HU')} Ft`;
     return null;
@@ -593,7 +599,7 @@ function calculateHaversine(lat1, lon1, lat2, lon2) {
 function getOpenStatus(hoursString, closedNote, status = 'unknown') {
     // Example: "07:00 - 19:00" OR "06:00 - 12:00, 15:00 - 21:00"
     // Or day-specific: "Hétfő: ZÁRVA; Kedd: 10:00 - 20:00; ..."
-    if (closedNote || status === 'closed' || status === 'temporarily_closed') return { isOpen: false, text: 'Zárva', className: 'status-closed' };
+    if (status === 'closed' || status === 'temporarily_closed') return { isOpen: false, text: 'Zárva', className: 'status-closed' };
     if (!hoursString) return { isOpen: false, text: 'Nyitvatartás nem ismert', className: 'status-unknown' };
 
     const now = new Date();

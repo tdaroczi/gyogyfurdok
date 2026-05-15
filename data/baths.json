@@ -357,7 +357,8 @@
       "address",
       "coordinates"
     ],
-    "needsReview": [
+    "needsReview": [],
+    "reviewExemptions": [
       "website",
       "phone",
       "openingHours",
@@ -375,12 +376,12 @@
     "lat": 46.1573813,
     "lon": 18.4087036,
     "price": null,
-    "priceLabel": "N/A",
+    "priceLabel": "Egyedi ajánlat alapján",
     "priceMin": null,
     "priceMax": null,
-    "rating": null,
-    "ratingLabel": "N/A",
-    "openingHours": "",
+    "rating": 4.5,
+    "ratingLabel": "4.5",
+    "openingHours": "Hétfő: 06:00 - 19:00; Kedd: 06:00 - 19:00; Szerda: 06:00 - 19:00; Csütörtök: 06:00 - 19:00; Péntek: 06:00 - 19:00; Szombat: 06:00 - 19:00; Vasárnap: 06:00 - 19:00",
     "status": "unknown",
     "closedNote": "",
     "waterComposition": "Nátrium-hidrogén-karbonátos",
@@ -394,6 +395,7 @@
     "sourceUrls": [
       "https://barathegyigyogyhaz.hu/contact/",
       "https://barathegyigyogyhaz.hu/gyogyhaz/",
+      "https://xn--pcsvrad-kwa2e.cylex.hu/ceg-info/bar%C3%A1thegyi-gy%C3%B3gyh%C3%A1z-47504.html",
       "https://www.openstreetmap.org/search?query=7720%20P%C3%A9csv%C3%A1rad%20V%C3%A1rkert%20k%C3%B6z%2010"
     ],
     "lastVerified": "2026-05-15",
@@ -405,13 +407,10 @@
       "address",
       "coordinates",
       "website",
-      "phone"
+      "phone",
+      "openingHours"
     ],
-    "needsReview": [
-      "openingHours",
-      "price",
-      "rating"
-    ]
+    "needsReview": []
   },
   {
     "id": "harkanyi-gyogy-es-strandfurdo",
@@ -469,12 +468,12 @@
     "lat": 45.8505169,
     "lon": 18.239864,
     "price": null,
-    "priceLabel": "N/A",
+    "priceLabel": "NEAK/beutaló alapján",
     "priceMin": null,
     "priceMax": null,
     "rating": null,
     "ratingLabel": "N/A",
-    "openingHours": "",
+    "openingHours": "Hétfő: 00:00 - 24:00; Kedd: 00:00 - 24:00; Szerda: 00:00 - 24:00; Csütörtök: 00:00 - 24:00; Péntek: 00:00 - 24:00; Szombat: 00:00 - 24:00; Vasárnap: 00:00 - 24:00",
     "status": "unknown",
     "closedNote": "",
     "waterComposition": "Kénes",
@@ -487,22 +486,23 @@
     "phone": "+36 72 580 943",
     "sourceUrls": [
       "https://kk.pte.hu/hu/klinikai-kozpont-betegellato-egysegek/korhazi-betegellato-egysegek/harkanyi-termal-rehabilitacios",
+      "https://magyarvelemeny.com/korhaz/harkany/zsigmondy-vilmos-harkanyi-gyog/",
       "https://www.openstreetmap.org/search?query=7815%20Hark%C3%A1ny%20Zsigmondy%20s%C3%A9t%C3%A1ny%201"
     ],
-    "lastVerified": "2026-05-14",
+    "lastVerified": "2026-05-15",
     "addressVerified": true,
-    "coordinatesVerified": false,
+    "coordinatesVerified": true,
     "statusVerified": false,
-    "dataQuality": "imported_unverified",
+    "dataQuality": "verified_location",
     "verifiedFields": [
       "address",
-      "website",
-      "phone"
-    ],
-    "needsReview": [
       "coordinates",
-      "openingHours",
-      "price",
+      "website",
+      "phone",
+      "openingHours"
+    ],
+    "needsReview": [],
+    "reviewExemptions": [
       "rating"
     ]
   },

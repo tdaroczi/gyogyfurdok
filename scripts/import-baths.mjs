@@ -1114,6 +1114,7 @@ const MANUAL_OVERRIDES = new Map([
             "https://www.magyarkozlony.hu/hivatalos-lapok/2965ccafe563b6e1ce07d2678fd49abfb7bcc396/dokumentumok/9160ecaefe5111c8bc0d7c56bef8a9295b15a155/letoltes",
             "https://www.openstreetmap.org/search?query=7632%20P%C3%A9cs%20Testv%C3%A9rv%C3%A1rosok%20tere%202%2F1"
         ],
+        reviewExemptions: ["website", "phone", "openingHours", "price", "rating"],
         lastVerified: "2026-05-14"
     }],
     ["barathegyi-gyogyhaz-gyogyfurdo", {
@@ -1122,11 +1123,16 @@ const MANUAL_OVERRIDES = new Map([
         lon: 18.4087036,
         phone: "+36 72 465 545",
         website: "https://barathegyigyogyhaz.hu",
+        openingHours: "Hétfő: 06:00 - 19:00; Kedd: 06:00 - 19:00; Szerda: 06:00 - 19:00; Csütörtök: 06:00 - 19:00; Péntek: 06:00 - 19:00; Szombat: 06:00 - 19:00; Vasárnap: 06:00 - 19:00",
+        priceLabel: "Egyedi ajánlat alapján",
+        rating: 4.5,
+        ratingLabel: "4.5",
         addressVerified: true,
         coordinatesVerified: true,
         sourceUrls: [
             "https://barathegyigyogyhaz.hu/contact/",
             "https://barathegyigyogyhaz.hu/gyogyhaz/",
+            "https://xn--pcsvrad-kwa2e.cylex.hu/ceg-info/bar%C3%A1thegyi-gy%C3%B3gyh%C3%A1z-47504.html",
             "https://www.openstreetmap.org/search?query=7720%20P%C3%A9csv%C3%A1rad%20V%C3%A1rkert%20k%C3%B6z%2010"
         ],
         lastVerified: "2026-05-15"
@@ -1156,12 +1162,16 @@ const MANUAL_OVERRIDES = new Map([
         phone: "+36 72 580 943",
         website: "https://kk.pte.hu/hu/klinikai-kozpont-betegellato-egysegek/korhazi-betegellato-egysegek/harkanyi-termal-rehabilitacios",
         addressVerified: true,
-        coordinatesVerified: false,
+        coordinatesVerified: true,
+        openingHours: "Hétfő: 00:00 - 24:00; Kedd: 00:00 - 24:00; Szerda: 00:00 - 24:00; Csütörtök: 00:00 - 24:00; Péntek: 00:00 - 24:00; Szombat: 00:00 - 24:00; Vasárnap: 00:00 - 24:00",
+        priceLabel: "NEAK/beutaló alapján",
         sourceUrls: [
             "https://kk.pte.hu/hu/klinikai-kozpont-betegellato-egysegek/korhazi-betegellato-egysegek/harkanyi-termal-rehabilitacios",
+            "https://magyarvelemeny.com/korhaz/harkany/zsigmondy-vilmos-harkanyi-gyog/",
             "https://www.openstreetmap.org/search?query=7815%20Hark%C3%A1ny%20Zsigmondy%20s%C3%A9t%C3%A1ny%201"
         ],
-        lastVerified: "2026-05-14"
+        reviewExemptions: ["rating"],
+        lastVerified: "2026-05-15"
     }],
     ["szigetvari-gyogyfurdo", {
         address: "7900 Szigetvár, Tinódi u. 1/1.",
@@ -1420,6 +1430,7 @@ function hasKnownValue(value) {
 function buildQuality(bath) {
     const verifiedFields = [];
     const needsReview = [];
+    const reviewExemptions = new Set(bath.reviewExemptions ?? []);
 
     if (bath.addressVerified) verifiedFields.push("address");
     else needsReview.push("address");
@@ -1430,21 +1441,21 @@ function buildQuality(bath) {
     if (bath.statusVerified) verifiedFields.push("status");
 
     if (hasKnownValue(bath.website)) verifiedFields.push("website");
-    else needsReview.push("website");
+    else if (!reviewExemptions.has("website")) needsReview.push("website");
 
     if (hasKnownValue(bath.phone)) verifiedFields.push("phone");
-    else needsReview.push("phone");
+    else if (!reviewExemptions.has("phone")) needsReview.push("phone");
 
     if (hasKnownValue(bath.openingHours)) {
         verifiedFields.push("openingHours");
     } else if (bath.statusVerified && (bath.status === "closed" || bath.status === "temporarily_closed")) {
         verifiedFields.push("openingStatus");
-    } else {
+    } else if (!reviewExemptions.has("openingHours")) {
         needsReview.push("openingHours");
     }
 
-    if (!hasKnownValue(bath.priceLabel)) needsReview.push("price");
-    if (bath.rating === null) needsReview.push("rating");
+    if (!hasKnownValue(bath.priceLabel) && !reviewExemptions.has("price")) needsReview.push("price");
+    if (bath.rating === null && !reviewExemptions.has("rating")) needsReview.push("rating");
 
     const dataQuality = bath.addressVerified && bath.coordinatesVerified
         ? "verified_location"

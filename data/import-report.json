@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-05-15T05:18:53.215Z",
+  "generatedAt": "2026-05-15T05:26:42.621Z",
   "source": "data/furdok_kesz.csv",
   "header": [
     "Megye",
@@ -39,17 +39,17 @@
     "price": 22,
     "rating": 4,
     "medicalIndications": 2,
-    "openingHours": 32,
-    "website": 19,
-    "phone": 22
+    "openingHours": 28,
+    "website": 15,
+    "phone": 18
   },
   "quality": {
-    "verifiedLocation": 66,
-    "importedUnverified": 20,
-    "addressVerified": 69,
-    "coordinatesVerified": 67,
+    "verifiedLocation": 70,
+    "importedUnverified": 16,
+    "addressVerified": 73,
+    "coordinatesVerified": 71,
     "statusVerified": 8,
-    "reviewQueue": 28
+    "reviewQueue": 24
   },
   "duplicateCoordinates": {},
   "reviewQueue": [
@@ -148,66 +148,6 @@
       "name": "Dunaföldvári Gyógyfürdő",
       "settlement": "Dunaföldvár",
       "county": "Tolna",
-      "dataQuality": "imported_unverified",
-      "needsReview": [
-        "address",
-        "coordinates",
-        "website",
-        "phone",
-        "openingHours"
-      ],
-      "lastVerified": ""
-    },
-    {
-      "id": "bukfurdo-thermal-spa",
-      "name": "Bükfürdő Thermal & Spa",
-      "settlement": "Bükfürdő",
-      "county": "Vas",
-      "dataQuality": "imported_unverified",
-      "needsReview": [
-        "address",
-        "coordinates",
-        "website",
-        "phone",
-        "openingHours"
-      ],
-      "lastVerified": ""
-    },
-    {
-      "id": "vulkan-gyogy-es-elmenyfurdo",
-      "name": "Vulkán Gyógy- és Élményfürdő",
-      "settlement": "Celldömölk",
-      "county": "Vas",
-      "dataQuality": "imported_unverified",
-      "needsReview": [
-        "address",
-        "coordinates",
-        "website",
-        "phone",
-        "openingHours"
-      ],
-      "lastVerified": ""
-    },
-    {
-      "id": "sarvari-gyogy-es-wellnessfurdo",
-      "name": "Sárvári Gyógy- és Wellnessfürdő",
-      "settlement": "Sárvár",
-      "county": "Vas",
-      "dataQuality": "imported_unverified",
-      "needsReview": [
-        "address",
-        "coordinates",
-        "website",
-        "phone",
-        "openingHours"
-      ],
-      "lastVerified": ""
-    },
-    {
-      "id": "st-gotthard-spa-wellness",
-      "name": "St. Gotthard Spa & Wellness",
-      "settlement": "Szentgotthárd",
-      "county": "Vas",
       "dataQuality": "imported_unverified",
       "needsReview": [
         "address",

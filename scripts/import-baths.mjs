@@ -104,6 +104,71 @@ const MANUAL_OVERRIDES = new Map([
         ],
         lastVerified: "2026-05-15"
     }],
+    ["bukfurdo-thermal-spa", {
+        name: "Bükfürdő Thermal & Spa",
+        address: "9740 Bük, Termál krt. 2/a.",
+        lat: 47.3808599,
+        lon: 16.7814264,
+        phone: "+36 94 558 080",
+        website: "https://bukfurdo.hu",
+        openingHours: "Hétfő: 09:00 - 18:00; Kedd: 09:00 - 18:00; Szerda: 09:00 - 18:00; Csütörtök: 09:00 - 18:00; Péntek: 09:00 - 19:00; Szombat: 09:00 - 20:00; Vasárnap: 09:00 - 19:00",
+        addressVerified: true,
+        coordinatesVerified: true,
+        sourceUrls: [
+            "https://bukfurdo.hu/en/contact",
+            "https://bukfurdo.hu/en/opening-hours",
+            "https://www.openstreetmap.org/search?query=B%C3%BCkf%C3%BCrd%C5%91%20Thermal%20Spa%20Term%C3%A1l%20krt.%202%2Fa"
+        ],
+        lastVerified: "2026-05-15"
+    }],
+    ["vulkan-gyogy-es-elmenyfurdo", {
+        name: "Vulkán Gyógy- és Élményfürdő",
+        address: "9500 Celldömölk, Sport u. 8.",
+        lat: 47.244335,
+        lon: 17.146441,
+        phone: "+36 95 525 070",
+        website: "https://vulkanfurdo.hu",
+        openingHours: "Hétfő: 10:00 - 19:00; Kedd: 10:00 - 19:00; Szerda: 10:00 - 19:00; Csütörtök: 10:00 - 19:00; Péntek: 10:00 - 19:00; Szombat: 10:00 - 19:00; Vasárnap: 10:00 - 19:00",
+        addressVerified: true,
+        coordinatesVerified: true,
+        sourceUrls: [
+            "https://vulkanfurdo.hu/kapcsolat/"
+        ],
+        lastVerified: "2026-05-15"
+    }],
+    ["sarvari-gyogy-es-wellnessfurdo", {
+        name: "Sárvári Gyógy- és Wellnessfürdő",
+        address: "9600 Sárvár, Vadkert u. 1.",
+        lat: 47.2469365,
+        lon: 16.9465447,
+        phone: "+36 95 523 600",
+        website: "https://sarvarfurdo.hu",
+        openingHours: "Hétfő: 09:00 - 21:00; Kedd: 09:00 - 21:00; Szerda: 09:00 - 21:00; Csütörtök: 09:00 - 21:00; Péntek: 09:00 - 21:00; Szombat: 09:00 - 21:00; Vasárnap: 09:00 - 21:00",
+        addressVerified: true,
+        coordinatesVerified: true,
+        sourceUrls: [
+            "https://sarvarfurdo.hu/elerhetosegek",
+            "https://sarvarfurdo.hu/nyitvatartas"
+        ],
+        lastVerified: "2026-05-15"
+    }],
+    ["st-gotthard-spa-wellness", {
+        name: "Szentgotthárd Spa & Wellness",
+        address: "9970 Szentgotthárd, Füzesi út 3/A.",
+        lat: 46.9554601,
+        lon: 16.2789747,
+        phone: "+36 30 648 0047",
+        website: "https://gotthardfurdo.hu",
+        openingHours: "Hétfő: 09:00 - 20:00; Kedd: 09:00 - 20:00; Szerda: 09:00 - 20:00; Csütörtök: 09:00 - 20:00; Péntek: 09:00 - 20:00; Szombat: 09:00 - 20:00; Vasárnap: 09:00 - 20:00",
+        addressVerified: true,
+        coordinatesVerified: true,
+        sourceUrls: [
+            "https://gotthardfurdo.hu/impresszum",
+            "https://gotthardfurdo.hu/nyitvatartas",
+            "https://www.openstreetmap.org/search?query=Szentgotth%C3%A1rd%20Spa%20Wellness%20F%C3%BCzesi%20%C3%BAt%203%2FA"
+        ],
+        lastVerified: "2026-05-15"
+    }],
     ["kecskemeti-furdo", {
         address: "6000 Kecskemét, Csabay Géza krt. 5.",
         lat: 46.9015642,

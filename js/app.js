@@ -64,6 +64,10 @@ function hasClosedStatus(bath) {
     return bath.status === 'closed' || bath.status === 'temporarily_closed';
 }
 
+function compactVerifiedLabel() {
+    return window.matchMedia(MOBILE_QUERY).matches ? 'Ellenőrzött' : 'Ellenőrzött helyszín';
+}
+
 document.addEventListener('DOMContentLoaded', async () => {
     await loadBathData();
     initMap();
@@ -229,7 +233,7 @@ function renderList(baths) {
             ? `<div class="bath-tag rating-tag"><i class="fa-solid fa-star" aria-hidden="true"></i> ${escapeHtml(rating)}</div>`
             : '';
         const verifiedLocationTag = hasVerifiedLocation(bath)
-            ? '<div class="bath-tag verified-tag"><i class="fa-solid fa-circle-check" aria-hidden="true"></i> Ellenőrzött helyszín</div>'
+            ? `<div class="bath-tag verified-tag"><i class="fa-solid fa-circle-check" aria-hidden="true"></i> ${compactVerifiedLabel()}</div>`
             : '';
         const indicationsText = bath.indications && bath.indications.length > 0
             ? bath.indications.slice(0, 3).map(escapeHtml).join(', ') + (bath.indications.length > 3 ? '...' : '')
@@ -237,7 +241,7 @@ function renderList(baths) {
         const closedText = bath.closedNote
             ? `<p class="closed-note"><i class="fa-solid fa-triangle-exclamation" style="color:var(--accent);margin-right:0.35rem;" aria-hidden="true"></i>${escapeHtml(bath.closedNote)}</p>`
             : '';
-        const descriptionText = bath.description && bath.description !== bath.closedNote
+        const descriptionText = bath.description && bath.description !== bath.closedNote && !(window.matchMedia(MOBILE_QUERY).matches && bath.closedNote)
             ? `<p class="description">${escapeHtml(bath.description)}</p>`
             : '';
         const card = document.createElement('div');

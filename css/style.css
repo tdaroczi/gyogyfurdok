@@ -426,7 +426,7 @@ input[type="text"]:focus {
 
     .controls {
         padding: 0.75rem 1rem;
-        max-height: 31dvh;
+        max-height: 36dvh;
     }
 
     .control-group {
@@ -436,13 +436,17 @@ input[type="text"]:focus {
     .filter-heading {
         align-items: flex-start;
         gap: 0.5rem;
+        display: block;
     }
 
     .county-toggle {
         display: inline-flex;
         align-items: center;
-        margin-left: auto;
+        justify-content: center;
+        margin-left: 0;
+        margin-top: 0.35rem;
         white-space: nowrap;
+        width: 100%;
     }
 
     .filter-actions {
@@ -450,10 +454,10 @@ input[type="text"]:focus {
     }
 
     .map-container {
-        height: 36vh;
-        height: 36dvh;
+        height: 30vh;
+        height: 30dvh;
         order: 1;
-        flex: 0 0 36dvh;
+        flex: 0 0 30dvh;
         /* Fixed height, no grow/shrink */
     }
 
@@ -511,13 +515,13 @@ input[type="text"]:focus {
 
 @media (max-width: 480px) {
     .map-container {
-        height: 32vh;
-        height: 32dvh;
-        flex-basis: 32dvh;
+        height: 24vh;
+        height: 24dvh;
+        flex-basis: 24dvh;
     }
 
     .controls {
-        max-height: 29dvh;
+        max-height: 44dvh;
     }
 
     .filter-heading {

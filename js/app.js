@@ -437,7 +437,9 @@ function updateCountyPanel() {
     const selectedCount = state.activeCounties.size;
     const totalCount = state.allCounties.length;
     const actionText = state.countiesExpanded ? 'elrejtése' : 'mutatása';
-    toggleCounties.textContent = `Megyék ${actionText} (${selectedCount}/${totalCount})`;
+    toggleCounties.textContent = isMobile
+        ? `${state.countiesExpanded ? 'Elrejtés' : 'Mutatás'} (${selectedCount}/${totalCount})`
+        : `Megyék ${actionText} (${selectedCount}/${totalCount})`;
 }
 
 function applyFiltersAndRender() {

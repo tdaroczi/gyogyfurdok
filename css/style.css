@@ -118,7 +118,9 @@ body {
 }
 
 .county-toggle {
-    display: none;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
     border: none;
     background: #e0f2fe;
     color: var(--primary-dark);
@@ -145,6 +147,14 @@ body {
     display: flex;
     gap: 0.5rem;
     flex-wrap: wrap;
+}
+
+.county-filters.collapsed {
+    display: none;
+}
+
+.county-group.counties-collapsed .filter-actions {
+    display: none;
 }
 
 .chip {
@@ -713,4 +723,104 @@ input[type="text"]:focus {
 
 .scroll-indicator.hidden {
     opacity: 0;
+}
+
+@media (max-width: 768px) {
+    .controls {
+        padding: 0.65rem 0.9rem;
+    }
+
+    .control-group {
+        margin-bottom: 0.55rem;
+    }
+
+    .control-group label {
+        margin-bottom: 0.35rem;
+    }
+
+    .list-summary {
+        padding: 0.55rem 1rem;
+    }
+
+    .bath-list {
+        padding: 0.7rem;
+        gap: 0.65rem;
+    }
+
+    .bath-card {
+        border-radius: 14px;
+        padding: 0.9rem;
+    }
+
+    .bath-card h3 {
+        font-size: 1rem;
+        line-height: 1.18;
+        margin-bottom: 0;
+    }
+
+    .bath-card .meta {
+        gap: 0.35rem;
+        margin: 0.55rem 0 0.45rem;
+        font-size: 0.78rem;
+    }
+
+    .bath-tag {
+        gap: 0.22rem;
+        padding: 0.2rem 0.42rem;
+        border-radius: 999px;
+    }
+
+    .indications,
+    .closed-note {
+        margin: 0.35rem 0;
+        font-size: 0.78rem;
+        line-height: 1.35;
+    }
+
+    .bath-card .description {
+        font-size: 0.8rem;
+        line-height: 1.35;
+        -webkit-line-clamp: 1;
+    }
+
+    .action-buttons {
+        gap: 0.4rem;
+        margin-top: 0.7rem;
+    }
+
+    .btn-action {
+        min-height: 40px;
+        padding: 0.42rem;
+        font-size: 0.82rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .map-container {
+        height: 22vh;
+        height: 22dvh;
+        flex-basis: 22dvh;
+    }
+
+    .header {
+        padding: 0.9rem 1rem 0.75rem;
+    }
+
+    .controls {
+        max-height: 40dvh;
+    }
+
+    select,
+    input[type="text"] {
+        padding: 0.58rem 0.8rem;
+    }
+
+    .input-wrapper button {
+        border-radius: 10px;
+        padding: 0 0.85rem;
+    }
+
+    .search-wrapper button {
+        flex-basis: 40px;
+    }
 }

@@ -349,6 +349,8 @@ function setupEventListeners() {
         state.sortCriteria = e.target.value;
         if (e.target.value === 'distance-asc') {
             distanceGroup.style.display = 'block';
+            state.countiesExpanded = false;
+            updateCountyPanel();
             applyFiltersAndRender();
         } else {
             distanceGroup.style.display = 'none';
@@ -428,22 +430,18 @@ function updateCountyPanel() {
     const clearCounties = document.getElementById('clear-counties');
     if (!countyFilters || !toggleCounties) return;
 
-    const isMobile = window.matchMedia(MOBILE_QUERY).matches;
-    countyFilters.classList.toggle('collapsed', isMobile && !state.countiesExpanded);
-    countyGroup?.classList.toggle('counties-collapsed', isMobile && !state.countiesExpanded);
+    const isCollapsed = !state.countiesExpanded;
+    countyFilters.classList.toggle('collapsed', isCollapsed);
+    countyGroup?.classList.toggle('counties-collapsed', isCollapsed);
     if (selectAllCounties && clearCounties) {
-        const hideBulkActions = isMobile && !state.countiesExpanded;
-        selectAllCounties.hidden = hideBulkActions;
-        clearCounties.hidden = hideBulkActions;
+        selectAllCounties.hidden = isCollapsed;
+        clearCounties.hidden = isCollapsed;
     }
     toggleCounties.setAttribute('aria-expanded', String(state.countiesExpanded));
 
     const selectedCount = state.activeCounties.size;
     const totalCount = state.allCounties.length;
-    const actionText = state.countiesExpanded ? 'elrejtése' : 'mutatása';
-    toggleCounties.textContent = isMobile
-        ? `${state.countiesExpanded ? 'Elrejtés' : 'Mutatás'} (${selectedCount}/${totalCount})`
-        : `Megyék ${actionText} (${selectedCount}/${totalCount})`;
+    toggleCounties.textContent = `${state.countiesExpanded ? 'Elrejtés' : 'Mutatás'} (${selectedCount}/${totalCount})`;
 }
 
 function applyFiltersAndRender() {

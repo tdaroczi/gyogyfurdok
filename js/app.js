@@ -259,14 +259,6 @@ function accessNotice(bath) {
     return '';
 }
 
-function photoMarkup(photo, first) {
-    if (!photo) return '';
-    return `<figure class="card-photo">
-        <img src="${escapeHtml(photo.src)}" alt="${escapeHtml(photo.alt)}" loading="${first ? 'eager' : 'lazy'}" decoding="async">
-        <figcaption><a href="${escapeHtml(photo.sourceUrl)}" target="_blank" rel="noopener noreferrer">Fotó: ${escapeHtml(photo.author)}</a> · <a href="${escapeHtml(photo.licenseUrl)}" target="_blank" rel="noopener noreferrer">${escapeHtml(photo.license)}</a></figcaption>
-    </figure>`;
-}
-
 function renderList(baths) {
     const list = document.getElementById('bath-list');
     list.replaceChildren();
@@ -288,7 +280,7 @@ function renderList(baths) {
         const hoursSummary = bathInfo.current(hours) && !notice && hours.value?.length <= 98 ? hours.value : '';
         const status = renderStatusBadge(getOpenStatus(bath.operations?.hours));
         const place = [bath.settlement, bath.county !== bath.settlement ? bath.county : '', bath.distance != null ? bath.distance.toFixed(1) + ' km' : ''].filter(Boolean).join(' · ');
-        card.innerHTML = `${photoMarkup(window.bathPhotos?.[bath.id], index === 0)}
+        card.innerHTML = `
             <div class="card-body">
                 <div class="card-place"><span>${escapeHtml(place)}</span>${status}</div>
                 <h3>${escapeHtml(bath.name)}</h3>
@@ -304,6 +296,8 @@ function renderList(baths) {
                     ${bathActions(bath)}
                 </div>
             </div>`;
+        const photo = createBathPhotoFigure(bath.id, 'card-photo', index === 0 ? 'eager' : 'lazy');
+        if (photo) card.prepend(photo);
         card.addEventListener('click', event => {
             if (event.target.closest('a,button')) return;
             if (window.matchMedia(MOBILE_QUERY).matches) window.openBathDetails(bath, card.querySelector('[data-details]'));

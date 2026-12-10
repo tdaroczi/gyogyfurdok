@@ -33,6 +33,8 @@
 
     <!-- Custom CSS -->
     <link rel="stylesheet" href="css/style.css?v=20260522">
+    <link rel="stylesheet" href="css/diary.css">
+    <link rel="stylesheet" href="css/bath-details.css">
 </head>
 
 <body>
@@ -42,9 +44,18 @@
             <header class="header">
                 <h1>Gyógyfürdők <span class="highlight">Térkép</span></h1>
                 <p>Magyarországi gyógyfürdők kereshető térképe</p>
+                <button type="button" class="diary-open" id="open-diary">Fürdőnaplóm</button>
             </header>
 
             <div class="controls">
+                <div class="control-group" id="visit-filter-group" hidden>
+                    <label for="visit-filter">Saját látogatások</label>
+                    <select id="visit-filter">
+                        <option value="all">Minden fürdő</option>
+                        <option value="visited">Már jártam itt</option>
+                        <option value="unvisited">Még nem jártam itt</option>
+                    </select>
+                </div>
                 <div class="control-group">
                     <label for="search-input">Keresés:</label>
                     <div class="input-wrapper search-wrapper">
@@ -103,6 +114,45 @@
         <div id="map" class="map-container"></div>
     </div>
 
+    <dialog id="diary-dialog" class="diary-dialog" aria-labelledby="diary-title">
+        <div class="diary-top">
+            <h2 id="diary-title" tabindex="-1">Fürdőnaplóm</h2>
+            <button type="button" id="diary-close" aria-label="Napló bezárása">✕</button>
+        </div>
+        <p id="diary-status" role="status"></p>
+        <section id="diary-guest" hidden>
+            <p>A privát naplódba több eszközről is beléphetsz ugyanazzal a személyes kóddal.</p>
+            <button type="button" id="diary-register" class="diary-primary">Új napló létrehozása</button>
+            <form id="diary-login" class="diary-form">
+                <label for="login-code">Meglévő naplóm belépőkódja</label>
+                <input id="login-code" type="password" autocomplete="current-password" required spellcheck="false">
+                <button>Belépés</button>
+            </form>
+        </section>
+        <section id="diary-recovery" hidden>
+            <p>Mentsd el ezt a kódot a jelszókezelődbe. Ezzel nyithatod meg a naplót másik eszközön is. Ha elveszíted, a hozzáférésedet nem tudjuk helyreállítani.</p>
+            <label for="recovery-code">Belépőkód</label>
+            <input id="recovery-code" type="text" readonly autocomplete="off" spellcheck="false">
+            <div class="diary-actions">
+                <button type="button" id="diary-copy">Kód másolása</button>
+                <button type="button" id="diary-ack" class="diary-primary">Elmentettem a kódot</button>
+            </div>
+        </section>
+        <form id="diary-add" class="diary-form" hidden>
+            <h3 id="visit-bath-name"></h3>
+            <label for="visit-date">Látogatás dátuma</label>
+            <input id="visit-date" type="date" required>
+            <button class="diary-primary">Látogatás mentése</button>
+        </form>
+        <section id="diary-history" hidden>
+            <h3>Látogatásaim</h3>
+            <ul id="diary-visits"></ul>
+            <p id="diary-empty">Még nincs bejegyzésed. Egy fürdőnél az „Itt jártam” gombbal rögzítheted az első látogatásodat.</p>
+        </section>
+        <button type="button" id="diary-retry" hidden>Újrapróbálás</button>
+        <button type="button" id="diary-logout" hidden>Kijelentkezés</button>
+    </dialog>
+
     <!-- Leaflet JS -->
     <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
         integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
@@ -111,7 +161,9 @@
         crossorigin="anonymous"></script>
 
     <!-- App Data and Logic -->
-    <script src="js/app.js?v=20260522"></script>
+    <script src="js/bath-details.js"></script>
+    <script src="js/diary.js"></script>
+    <script src="js/app.js?v=20261210"></script>
 </body>
 
 </html>

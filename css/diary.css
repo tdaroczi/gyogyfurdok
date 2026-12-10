@@ -1,0 +1,58 @@
+.diary-open, .diary-dialog button {
+    font: 600 .88rem var(--font-body);
+    color: #155e75;
+    background: #ecfeff;
+    border: 1px solid #a5d9de;
+    border-radius: .65rem;
+    padding: .55rem .85rem;
+    cursor: pointer;
+}
+.diary-open { margin-top: .55rem; }
+.diary-dialog {
+    margin: auto;
+    width: min(94vw, 29rem);
+    max-height: 88dvh;
+    padding: clamp(1.15rem, 4vw, 1.65rem);
+    color: var(--text-dark);
+    border: 1px solid #d5e5e9;
+    border-radius: 1.15rem;
+    box-shadow: 0 16px 70px #0f172a35;
+    overflow-y: auto;
+}
+.diary-dialog::backdrop { background: #102b38a6; }
+.diary-dialog [hidden], #visit-filter-group[hidden] { display: none; }
+.diary-top, .diary-actions, #diary-visits li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: .65rem;
+}
+.diary-actions { flex-wrap: wrap; }
+.diary-dialog h2, .diary-dialog h3 { font-family: var(--font-heading); }
+.diary-dialog p { margin: .85rem 0; line-height: 1.5; }
+#diary-status:empty { margin: 0; }
+.diary-dialog label { display: block; font-weight: 600; margin-bottom: .35rem; }
+.diary-dialog input {
+    font: inherit;
+    width: 100%;
+    min-width: 0;
+    border: 1px solid #94a3b8;
+    border-radius: .55rem;
+    padding: .65rem .7rem;
+    margin: 0 0 .7rem;
+}
+.diary-dialog button:disabled { opacity: .6; cursor: wait; }
+.diary-dialog .diary-primary { background: #075e72; border-color: #075e72; color: white; }
+.diary-form, #diary-history { margin: 1rem 0; }
+.diary-form h3 { margin-bottom: .7rem; }
+#diary-visits { list-style: none; padding: 0; }
+#diary-visits li { border-bottom: 1px solid #dbe5e8; padding: .7rem 0; }
+#diary-visits time { display: block; font-size: .88rem; color: #465e68; }
+#diary-visits button { flex-shrink: 0; }
+#diary-logout { margin-top: .5rem; }
+.diary-bath-actions { display: flex; flex-wrap: wrap; gap: .4rem; margin-top: .55rem; }
+.diary-bath-actions button { min-height: 38px; font-family: inherit; }
+@media (max-width: 768px) {
+    .header { position: relative; }
+    .header .diary-open { font-size: .79rem; padding: .45rem .65rem; }
+}

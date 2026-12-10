@@ -241,6 +241,15 @@
     const openedBaths = new Map();
     let dialog;
     let opener;
+    // A full reload starts on the catalogue. An old dialog entry must not make
+    // the next card inherit an invisible diary or skip its own history entry.
+    if (history.state?.bathDetailsId || history.state?.diaryOpen) {
+        const state = {...history.state};
+        delete state.bathDetailsId;
+        delete state.diaryOpen;
+        delete state.diaryBathId;
+        history.replaceState(state, '');
+    }
 
     function closeDetails(restoreFocus = true) {
         if (!dialog?.open) return;

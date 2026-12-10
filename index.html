@@ -85,12 +85,12 @@
                     <div class="county-filters" id="county-filters"></div>
                 </div>
                 <div class="control-group">
-                    <label>Rendezés:</label>
+                    <label for="sort-select">Rendezés</label>
                     <select id="sort-select">
                         <option value="default">Alapértelmezett</option>
-                        <option value="price-asc">Legolcsóbb elöl</option>
-                        <option value="price-desc">Legdrágább elöl</option>
-                        <option value="rating-desc">Legjobb értékelés</option>
+                        <option value="price-asc">Felnőtt napijegy minimumára · növekvő</option>
+                        <option value="price-desc">Felnőtt napijegy minimumára · csökkenő</option>
+                        <option value="rating-desc">Vendégpontszám szerint</option>
                         <option value="distance-asc">Távolság szerint (címtől)</option>
                     </select>
                 </div>
@@ -161,6 +161,7 @@
         crossorigin="anonymous"></script>
 
     <!-- App Data and Logic -->
+    <script src="js/bath-info.js"></script>
     <script src="js/bath-details.js"></script>
     <script src="js/diary.js"></script>
     <script src="js/app.js?v=20261210"></script>

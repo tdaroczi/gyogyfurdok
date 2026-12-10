@@ -1,0 +1,148 @@
+{
+  "kecskemeti-furdo": {
+    "price": {
+      "url": "https://kecskemetifurdo.hu/arak/belepojegyek/",
+      "checks": [
+        "A Kecskeméti Fürdő aktuális belépőjegy árai:"
+      ],
+      "value": "A 18 év felettiek teljes árú napijegye 4 700 Ft. A versenyuszodába, az élményfürdőbe és a termálfürdőbe érvényes. A szauna és a szabadtéri strand külön kiegészítő jeggyel látogatható.",
+      "validFrom": "2026-07-01",
+      "amountHuf": 4700,
+      "assetUrl": "https://kecskemetifurdo.hu/wp-content/uploads/2026/06/Jegyarak-Furdo-2026-724x1024.jpg",
+      "assetSha256": "e98a7156e85470b59dff56fbef238608961069ce4431e90518e4c0e4a88b98d4"
+    }
+  },
+  "halasthermal-gyogyfurdo": {
+    "price": {
+      "url": "https://halasthermal.hu/arak/",
+      "checks": [
+        "ÁRAK - Halasthermál"
+      ],
+      "value": "A felnőtt napijegy 2 600 Ft, a szauna és a gőzkabin használatával. A pénteki és szombati éjszakai fürdőzésre külön jegy váltható.",
+      "validFrom": "2025-02-01",
+      "amountHuf": 2600,
+      "assetUrl": "https://halasthermal.hu/wp-content/uploads/Halasthermal-Strand-arjegyzek-2025-februar-01-tol-768x1012.jpg",
+      "assetSha256": "ecac05b4c511c6bed4d81ad1f3c95081225f9d341e4da498258b34f5ec2a136a"
+    },
+    "hours": {
+      "url": "https://halasthermal.hu/arak/",
+      "checks": [
+        "ÁRAK - Halasthermál"
+      ],
+      "value": "Hétfőtől csütörtökig és vasárnap 6:00–21:00. Pénteken és szombaton 6:00–20:00, az éjszakai fürdőzés 20:30–23:00.",
+      "validFrom": "2025-02-01",
+      "assetUrl": "https://halasthermal.hu/wp-content/uploads/Halasthermal-Strand-arjegyzek-2025-februar-01-tol-768x1012.jpg",
+      "assetSha256": "ecac05b4c511c6bed4d81ad1f3c95081225f9d341e4da498258b34f5ec2a136a"
+    }
+  },
+  "hullam-uszoda-strand-es-gyogyfurdo": {
+    "hours": {
+      "url": "https://www.psnzrt.hu/abay-nemes-oszkar-sportuszoda/",
+      "checks": [
+        "Uszoda nyitvatartás: 06:00–21:30",
+        "Sportmedence zárva: 2026. 12. 18. (péntek) 21:30-tól 2027. 01. 04. (hétfő) 06:00-ig.",
+        "2026. december 24–26. TELJES LÉTESÍTMÉNY ZÁRVA",
+        "2026. dec. 31. – 2027. jan. 1. TELJES LÉTESÍTMÉNY ZÁRVA",
+        "2026.12.12-én 8:00-11:15-ig a tanmedence zárva tart",
+        "2026.12.12-én 11:15-12:15-ig az 50m sportmedence zárva tart",
+        "2026.12.12-én 14:00-20:00-ig az 50m sportmedence zárva tart"
+      ],
+      "value": "Az uszoda általában 6:00–21:30 között látogatható. December 12-én versenyek miatt részleges korlátozások lesznek. Az 50 méteres medence december 18-án 21:30-tól január 4-én 6:00-ig zárva. December 24–26-án, december 31-én és január 1-jén az egész létesítmény zárva tart.",
+      "validFrom": "2026-12-01",
+      "validThrough": "2027-01-03"
+    },
+    "price": {
+      "url": "https://www.psnzrt.hu/wp-content/uploads/2026/08/Hullamfurdo-arlista_2026_08.pdf",
+      "checks": [
+        "HULLÁMFÜRDŐ ÁRLISTA",
+        "37.500 .– Uszoda vagy strandbelépő 2.500 .– ÉVES USZODA/STRAND BÉRLETEK",
+        "Kombinált uszoda+strandbelépő 3.600 .–"
+      ],
+      "value": "A teljes árú uszoda- vagy strandbelépő 2 500 Ft. A strandszezonban a két részlegre együtt érvényes kombinált belépő 3 600 Ft.",
+      "amountHuf": 2500,
+      "linkedFrom": "https://www.psnzrt.hu/abay-nemes-oszkar-sportuszoda/"
+    }
+  },
+  "arpad-gyogy-es-strandfurdo": {
+    "domains": [
+      "visitbekescsaba.com"
+    ],
+    "hours": {
+      "url": "https://visitbekescsaba.com/hu/l/arpad-gyogy-es-strandfurdo",
+      "checks": [
+        "Nyitvatartás Hétfő 06:00 - 20:00 Kedd 06:00 - 20:00 Szerda 06:00 - 20:00 Csütörtök 06:00 - 20:00 Péntek 06:00 - 20:00 Szombat 06:00 - 20:00 Vasárnap 06:00 - 20:00"
+      ],
+      "value": "A fürdő hétfőtől vasárnapig 6:00–20:00 között tart nyitva."
+    }
+  },
+  "szent-klara-gyogyfurdo": {
+    "hours": {
+      "url": "https://szarvasigyogyfurdo.hu/furdo-nyitvatartas/",
+      "checks": [
+        "Fürdő nyitva tartása: Szauna nyitva tartása: Pezsgő medence működési ideje:",
+        "Hétfő: 14:00 – 20.00",
+        "Kedd: (reggeli úszás) 6:30 – 20:00",
+        "Szerda: 8:00 – 21:00",
+        "Csütörtök: (reggeli úszás) 6:30 – 20:00",
+        "Péntek: 8:00 – 22:00",
+        "Szombat: 10:00 – 21:00",
+        "Vasárnap: 10:00 – 20:00",
+        "Ünnepnapokon: (kivéve: dec 25; jan 1) 10:00 – 20:00"
+      ],
+      "value": "Hétfő 14:00–20:00, kedd és csütörtök 6:30–20:00, szerda 8:00–21:00, péntek 8:00–22:00, szombat 10:00–21:00, vasárnap 10:00–20:00. Ünnepnapokon 10:00–20:00, december 25. és január 1. kivételével."
+    }
+  },
+  "zsory-gyogy-es-strandfurdo": {
+    "price": {
+      "url": "https://zsory-furdo.hu/evcms_medias/upload/images/arjegyzek-2026.pdf",
+      "checks": [
+        "2026. SZEPTEMBER 14-TŐL VISSZAVONÁSIG FELNŐTT belépőjegy 5 200 Ft NYUGDÍJAS belépőjegy"
+      ],
+      "value": "A teljes árú felnőtt belépőjegy 5 200 Ft.",
+      "validFrom": "2026-09-14",
+      "amountHuf": 5200,
+      "linkedFrom": "https://zsory-furdo.hu/arak/"
+    },
+    "hours": {
+      "url": "https://zsory-furdo.hu/nyitvatartas/",
+      "checks": [
+        "Üzemelő medencéink",
+        "A fedett részben: Gyógyvizes medencék"
+      ],
+      "value": "A fedett gyógyfürdő és a nyitva tartó szabadtéri medencék szombaton 8:30–19:00, a többi napon 8:30–18:00 között látogathatók. A fedett élményfürdő és az uszoda 10:00-kor nyit, és ugyanakkor zár.",
+      "validFrom": "2026-12-01",
+      "assetUrl": "https://zsory-furdo.hu/evcms_medias/upload/images/2.png",
+      "assetSha256": "69d6880053aebcedc4c1ea5759487506b332fdb209d782d21d67bd74789eeb65"
+    }
+  },
+  "rudas-gyogyfurdo-es-uszoda": {
+    "hours": {
+      "url": "https://www.rudasfurdo.hu/nyitvatartas",
+      "checks": [
+        "ÜNNEPI NYITVATARTÁS: december 24.: 6:00-13:00 december 25-26.: 10:00-20:00 december 31.: 6:00-18:00, 21:00-3:00 január 1.: 10:00-20:00 2026. december 14. - január 6. között a fürdő koedukált (nincs kötényes fürdőzés).",
+        "Hétfő Kedd Szerda Csütörtök Péntek Szombat Vasárnap",
+        "Wellness 6:00 - 22:00 6:00 - 20:00 6:00 - 20:00 6:00 - 20:00 6:00 - 20:00 6:00 - 20:00 6:00 - 20:00 Szaunavilág"
+      ],
+      "value": "A wellnessrészleg hétfőn 6:00–22:00, keddtől vasárnapig 6:00–20:00 között látogatható. December 24-én 6:00–13:00, december 25–26-án és január 1-jén 10:00–20:00, december 31-én 6:00–18:00 és 21:00–3:00 a fürdő nyitvatartása. December 14-től január 6-ig a törökfürdő mindennap koedukált.",
+      "validThrough": "2027-01-06"
+    }
+  },
+  "racz-gyogyfurdo": {
+    "hours": {
+      "url": "https://www.budapestgyogyfurdoi.hu/informaciok-a-rac-furdorol",
+      "checks": [
+        "a fürdő nem nyitott meg, hosszú évek óta zárva tart.",
+        "A kivitelezési közbeszerzési pályázat ajánlattételi határideje 2026. április 10., 12:00 volt, melyre ajánlatok érkeztek."
+      ],
+      "value": "A Rác fürdő zárva tart."
+    },
+    "price": {
+      "url": "https://www.budapestgyogyfurdoi.hu/informaciok-a-rac-furdorol",
+      "checks": [
+        "a fürdő nem nyitott meg, hosszú évek óta zárva tart.",
+        "A kivitelezési közbeszerzési pályázat ajánlattételi határideje 2026. április 10., 12:00 volt, melyre ajánlatok érkeztek."
+      ],
+      "value": "A fürdő zárva tart, fürdőzésre napijegy nem váltható."
+    }
+  }
+}

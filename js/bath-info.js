@@ -1,0 +1,71 @@
+// Merge independently refreshed sources without altering the imported catalogue.
+const bathInfo = (() => {
+    const huDate = new Intl.DateTimeFormat('hu-HU', { dateStyle: 'medium', timeZone: 'Europe/Budapest' });
+    function date(value) {
+        const stamp = Date.parse(value);
+        return Number.isFinite(stamp) ? huDate.format(stamp) : '';
+    }
+    function recent(value, maxDays) {
+        const age = Date.now() - Date.parse(value);
+        return Number.isFinite(age) && age >= -86400000 && age <= maxDays * 86400000;
+    }
+    const localDay = new Intl.DateTimeFormat('sv-SE', { timeZone: 'Europe/Budapest' });
+    function current(field) {
+        return field && ['verified', 'changed'].includes(field.status) && recent(field.verifiedAt, 14)
+            && (!field.validThrough || field.validThrough >= localDay.format(new Date()));
+    }
+    async function read(name) {
+        try {
+            const response = await fetch('data/' + name + '.json', {cache: 'no-cache'});
+            if (!response.ok) throw new Error(String(response.status));
+            return await response.json();
+        } catch {
+            console.warn('Fürdőadat nem tölthető be:', name);
+            return {};
+        }
+    }
+    async function load(baths) {
+        const [operations, reviews, profiles, links, tickets] = await Promise.all(
+            ['operations', 'reviews', 'profiles', 'review-links', 'day-ticket-basis'].map(read)
+        );
+        for (const bath of baths) {
+            bath.operations = operations.records?.[bath.id];
+            bath.dayTicketBasis = tickets.records?.[bath.id];
+            bath.operationsChecked = operations.checkedAt;
+            bath.profile = profiles.records?.[bath.id];
+            bath.feedback = reviews.baths?.[bath.id];
+            bath.feedbackLicense = reviews.licenseUrl;
+            bath.feedbackProvider = reviews.provider;
+            const link = links.records?.[bath.id];
+            bath.feedbackLink = link?.status === 'moved' ? null : link;
+        }
+    }
+    function dayTicketPrice(bath) {
+        const price = bath.operations?.price;
+        const basis = bath.dayTicketBasis;
+        const template = basis?.template;
+        if (!current(price) || typeof price.value !== 'string' || typeof template !== 'string') return null;
+
+        // The placeholder selects the reviewed adult tariff. All other wording and prices must still match.
+        const parts = template.split('{ár}');
+        if (parts.length !== 2 || !price.value.startsWith(parts[0]) || !price.value.endsWith(parts[1])) return null;
+        const raw = price.value.slice(parts[0].length, price.value.length - parts[1].length);
+        if (!/^(?:[1-9]\d*|[1-9]\d{0,2}(?:[ \u00a0\u202f]\d{3})+)$/.test(raw)) return null;
+        const amount = Number(raw.replace(/\s/g, ''));
+        // Multi-tier sources without a machine-confirmed amount need the exact reviewed minimum.
+        const confirmedAmount = price.amountHuf ?? basis.reviewedHuf;
+        if (!Number.isSafeInteger(amount) || amount !== confirmedAmount) return null;
+        return amount;
+    }
+    function reviewScore(bath) {
+        const feedback = bath.feedback;
+        if (!feedback || feedback.status !== 'verified' || !recent(feedback.checkedAt, 45)
+            || !Number.isFinite(feedback.averageOutOf5) || !feedback.ratedCount) return null;
+        return feedback.averageOutOf5;
+    }
+    function externalReviews(bath) {
+        return bath.feedbackLink?.url || 'https://www.google.com/maps/search/?api=1&query='
+            + encodeURIComponent([bath.name, bath.settlement, bath.address].join(', '));
+    }
+    return { date, recent, current, load, dayTicketPrice, reviewScore, externalReviews };
+})();

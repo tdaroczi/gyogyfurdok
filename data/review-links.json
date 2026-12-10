@@ -1,0 +1,476 @@
+{
+  "records": {
+    "kalocsa-csajda-uszoda-es-gyogyfurdo": {
+      "url": "https://szallas.hu/programok/kalocsai-csajda-gyogyfurdo-es-uszoda-kalocsa-p130",
+      "provider": "Szallas.hu",
+      "checkedAt": "2026-12-10",
+      "status": "restricted"
+    },
+    "kecskemeti-furdo": {
+      "url": "https://www.ittjartam.hu/kecskemet/termalfurdok/kecskemeti-furdo/",
+      "provider": "IttJártam.hu",
+      "checkedAt": "2026-12-10",
+      "status": "reachable",
+      "lastReachedAt": "2026-12-10"
+    },
+    "halasthermal-gyogyfurdo": {
+      "url": "https://szallas.hu/programok/halasthermal-gyogyfurdo-kiskunhalas-p2952",
+      "provider": "Szallas.hu",
+      "checkedAt": "2026-12-10",
+      "status": "restricted"
+    },
+    "jonathermal-gyogy-es-elmenyfurdo": {
+      "url": "https://szallas.hu/programok/jonathermal-gyogy-es-elmenyfurdo-kiskunmajsa-p3287",
+      "provider": "Szallas.hu",
+      "checkedAt": "2026-12-10",
+      "status": "restricted"
+    },
+    "barack-thermal-resort": {
+      "url": "https://szallas.hu/programok/barack-gyogy-es-elmenyfurdo-tiszakecske-p2755",
+      "provider": "Szallas.hu",
+      "checkedAt": "2026-12-10",
+      "status": "restricted"
+    },
+    "hullam-uszoda-strand-es-gyogyfurdo": {
+      "url": "https://szallas.hu/programok/hullamfurdo-pecs-p4637",
+      "provider": "Szallas.hu",
+      "checkedAt": "2026-12-10",
+      "status": "restricted"
+    },
+    "harkanyi-gyogy-es-strandfurdo": {
+      "url": "https://szallas.hu/programok/harkanyi-gyogyfurdo-harkany-p97",
+      "provider": "Szallas.hu",
+      "checkedAt": "2026-12-10",
+      "status": "restricted"
+    },
+    "szigetvari-gyogyfurdo": {
+      "url": "https://szallas.hu/programok/szigetvari-gyogyfurdo-szigetvar-p110",
+      "provider": "Szallas.hu",
+      "checkedAt": "2026-12-10",
+      "status": "restricted"
+    },
+    "arpad-gyogy-es-strandfurdo": {
+      "url": "https://szallas.hu/programok/arpad-gyogy-es-strandfurdo-bekescsaba-p467",
+      "provider": "Szallas.hu",
+      "checkedAt": "2026-12-10",
+      "status": "restricted"
+    },
+    "gyulai-varfurdo": {
+      "url": "https://szallas.hu/programok/gyulai-varfurdo-gyula-p3313",
+      "provider": "Szallas.hu",
+      "checkedAt": "2026-12-10",
+      "status": "restricted"
+    },
+    "liget-gyogyfurdo": {
+      "url": "https://szallas.hu/programok/liget-gyogyfurdo-es-kemping-gyomaendrod-p679",
+      "provider": "Szallas.hu",
+      "checkedAt": "2026-12-10",
+      "status": "restricted"
+    },
+    "gyoparosfurdo-gyogy-es-elmenyfurdo": {
+      "url": "https://szallas.hu/programok/gyoparosfurdo-gyogy-park-es-elmenyfurdo-oroshaza-p2868",
+      "provider": "Szallas.hu",
+      "checkedAt": "2026-12-10",
+      "status": "restricted"
+    },
+    "szent-klara-gyogyfurdo": {
+      "url": "https://www.ittjartam.hu/szarvas/termalfurdok/szarvasi-szent-klara-gyogyfurdo/",
+      "provider": "IttJártam.hu",
+      "checkedAt": "2026-12-10",
+      "status": "reachable",
+      "lastReachedAt": "2026-12-10"
+    },
+    "bekesi-gyogyaszati-kozpont": {
+      "url": "https://szallas.hu/programok/bekesi-gyogyfurdo-bekes-p126",
+      "provider": "Szallas.hu",
+      "checkedAt": "2026-12-10",
+      "status": "restricted"
+    },
+    "zsory-gyogy-es-strandfurdo": {
+      "url": "https://szallas.hu/programok/zsory-gyogy-es-strandfurdo-mezokovesd-p2800",
+      "provider": "Szallas.hu",
+      "checkedAt": "2026-12-10",
+      "status": "restricted"
+    },
+    "barlang-es-gyogyfurdo-ellipsum": {
+      "url": "https://szallas.hu/programok/miskolctapolca-barlangfurdo-miskolctapolca-p73",
+      "provider": "Szallas.hu",
+      "checkedAt": "2026-12-10",
+      "status": "restricted"
+    },
+    "gyogyfurdo-tiszaujvaros": {
+      "url": "https://szallas.hu/programok/tiszaujvarosi-gyogy-es-strandfurdo-tiszaujvaros-p89",
+      "provider": "Szallas.hu",
+      "checkedAt": "2026-12-10",
+      "status": "restricted"
+    },
+    "bogacsi-gyogy-es-strandfurdo": {
+      "url": "https://szallas.hu/programok/bogacsi-gyogy-es-strandfurdo-bogacs-p134",
+      "provider": "Szallas.hu",
+      "checkedAt": "2026-12-10",
+      "status": "restricted"
+    },
+    "rudas-gyogyfurdo-es-uszoda": {
+      "url": "https://szallas.hu/programok/rudas-gyogyfurdo-budapest-p3815",
+      "provider": "Szallas.hu",
+      "checkedAt": "2026-12-10",
+      "status": "restricted"
+    },
+    "szt-lukacs-gyogyfurdo": {
+      "url": "https://szallas.hu/programok/lukacs-gyogyfurdo-es-uszoda-budapest-p4469",
+      "provider": "Szallas.hu",
+      "checkedAt": "2026-12-10",
+      "status": "restricted"
+    },
+    "kiraly-gyogyfurdo": {
+      "url": "https://www.ittjartam.hu/budapest/termalfurdok/kiraly-gyogyfurdo/",
+      "provider": "IttJártam.hu",
+      "checkedAt": "2026-12-10",
+      "status": "reachable",
+      "lastReachedAt": "2026-12-10"
+    },
+    "dandar-gyogyfurdo": {
+      "url": "https://szallas.hu/programok/dandar-gyogyfurdo-budapest-p4170",
+      "provider": "Szallas.hu",
+      "checkedAt": "2026-12-10",
+      "status": "restricted"
+    },
+    "gellert-gyogyfurdo": {
+      "url": "https://szallas.hu/programok/gellert-gyogyfurdo-budapest-p41",
+      "provider": "Szallas.hu",
+      "checkedAt": "2026-12-10",
+      "status": "restricted"
+    },
+    "szechenyi-gyogyfurdo": {
+      "url": "https://szallas.hu/programok/szechenyi-gyogyfurdo-es-uszoda-budapest-p42",
+      "provider": "Szallas.hu",
+      "checkedAt": "2026-12-10",
+      "status": "restricted"
+    },
+    "paskal-gyogy-es-strandfurdo": {
+      "url": "https://szallas.hu/programok/paskal-gyogy-es-strandfurdo-budapest-p4181",
+      "provider": "Szallas.hu",
+      "checkedAt": "2026-12-10",
+      "status": "restricted"
+    },
+    "varosi-gyogy-es-strandfurdo": {
+      "url": "https://szallas.hu/programok/csongradi-gyogyfurdo-es-uszoda-csongrad-p124",
+      "provider": "Szallas.hu",
+      "checkedAt": "2026-12-10",
+      "status": "restricted"
+    },
+    "hagymatikum-gyogyfurdo": {
+      "url": "https://szallas.hu/programok/makoi-hagymatikum-furdo-mako-p100",
+      "provider": "Szallas.hu",
+      "checkedAt": "2026-12-10",
+      "status": "restricted"
+    },
+    "szent-erzsebet-gyogyfurdo": {
+      "url": "https://szallas.hu/programok/szent-erzsebet-morahalmi-gyogyfurdo-morahalom-p2729",
+      "provider": "Szallas.hu",
+      "checkedAt": "2026-12-10",
+      "status": "restricted"
+    },
+    "anna-gyogy-termal-es-elmenyfurdo": {
+      "url": "https://szallas.hu/programok/anna-gyogy-termal-es-elmenyfurdo-szeged-p95",
+      "provider": "Szallas.hu",
+      "checkedAt": "2026-12-10",
+      "status": "restricted"
+    },
+    "napfenyfurdo-aquapolis": {
+      "url": "https://szallas.hu/programok/napfenyfurdo-aquapolis-szeged-p235",
+      "provider": "Szallas.hu",
+      "checkedAt": "2026-12-10",
+      "status": "restricted"
+    },
+    "borbala-gyogyfurdo": {
+      "url": "https://szallas.hu/programok/borbala-furdo-algyo-p4463",
+      "provider": "Szallas.hu",
+      "checkedAt": "2026-12-10",
+      "status": "restricted"
+    },
+    "agardi-termal-es-gyogyfurdo": {
+      "url": "https://szallas.hu/programok/agardi-gyogy-es-termalfurdo-agard-p553",
+      "provider": "Szallas.hu",
+      "checkedAt": "2026-12-10",
+      "status": "restricted"
+    },
+    "balfi-gyogyfurdokorhaz": {
+      "url": "https://www.ittjartam.hu/sopron/termalfurdok/soproni-balfi-gyogyfurdokorhaz/",
+      "provider": "IttJártam.hu",
+      "checkedAt": "2026-12-10",
+      "status": "reachable",
+      "lastReachedAt": "2026-12-10"
+    },
+    "rq-vizi-elmenypark-raba-quelle": {
+      "url": "https://szallas.hu/programok/rq-vizi-elmenypark-es-gyogyfurdo-gyor-p80",
+      "provider": "Szallas.hu",
+      "checkedAt": "2026-12-10",
+      "status": "restricted"
+    },
+    "flexum-thermal-spa": {
+      "url": "https://szallas.hu/programok/flexum-thermal-spa-mosonmagyarovar-p77",
+      "provider": "Szallas.hu",
+      "checkedAt": "2026-12-10",
+      "status": "restricted"
+    },
+    "termal-es-elmenyfurdo-lipot": {
+      "url": "https://szallas.hu/programok/lipoti-termal-es-elmenyfurdo-lipot-p86",
+      "provider": "Szallas.hu",
+      "checkedAt": "2026-12-10",
+      "status": "restricted"
+    },
+    "aquaticum-spa-debreceni-gyogyfurdo": {
+      "url": "https://szallas.hu/programok/aquaticum-debrecen-debrecen-p75",
+      "provider": "Szallas.hu",
+      "checkedAt": "2026-12-10",
+      "status": "restricted"
+    },
+    "hungarospa-gyogyfurdo": {
+      "url": "https://szallas.hu/programok/hajduszoboszloi-gyogyfurdo-hajduszoboszlo-p84",
+      "provider": "Szallas.hu",
+      "checkedAt": "2026-12-10",
+      "status": "restricted"
+    },
+    "puspokladanyi-gyogyfurdo": {
+      "url": "https://szallas.hu/programok/sarret-kincse-gyogy-es-strandfurdo-puspokladany-p3279",
+      "provider": "Szallas.hu",
+      "checkedAt": "2026-12-10",
+      "status": "restricted"
+    },
+    "kamilla-gyogy-termal-es-strandfurdo": {
+      "url": "https://szallas.hu/programok/kamilla-gyogyfurdo-balmazujvaros-p98",
+      "provider": "Szallas.hu",
+      "checkedAt": "2026-12-10",
+      "status": "restricted"
+    },
+    "hajdunanasi-gyogyfurdo": {
+      "url": "https://szallas.hu/programok/hajdunanasi-gyogyfurdo-hajdunanas-p723",
+      "provider": "Szallas.hu",
+      "checkedAt": "2026-12-10",
+      "status": "restricted"
+    },
+    "varosi-gyogyfurdo": {
+      "url": "https://szallas.hu/programok/kabai-varosi-gyogyfurdo-kaba-p4117",
+      "provider": "Szallas.hu",
+      "checkedAt": "2026-12-10",
+      "status": "restricted"
+    },
+    "nadudvari-gyogyfurdo": {
+      "url": "https://szallas.hu/programok/nadudvari-strandfurdo-nadudvar-p127",
+      "provider": "Szallas.hu",
+      "checkedAt": "2026-12-10",
+      "status": "restricted"
+    },
+    "bocskai-strand-es-gyogyfurdo": {
+      "url": "https://szallas.hu/programok/bocskai-strand-es-gyogyfurdo-hajduboszormeny-p775",
+      "provider": "Szallas.hu",
+      "checkedAt": "2026-12-10",
+      "status": "restricted"
+    },
+    "demjeni-thermal-spa": {
+      "url": "https://szallas.hu/programok/demjen-piramis-furdo-es-udulopark-demjen-p3267",
+      "provider": "Szallas.hu",
+      "checkedAt": "2026-12-10",
+      "status": "restricted"
+    },
+    "varosi-egri-termalfurdo": {
+      "url": "https://szallas.hu/programok/egri-termal-es-strandfurdo-eger-p3306",
+      "provider": "Szallas.hu",
+      "checkedAt": "2026-12-10",
+      "status": "restricted"
+    },
+    "saliris-resort-spa-gyogyfurdo": {
+      "url": "https://szallas.hu/programok/saliris-gyogy-es-wellnessfurdo-egerszalok-p107",
+      "provider": "Szallas.hu",
+      "checkedAt": "2026-12-10",
+      "status": "restricted"
+    },
+    "szendioxid-gyogygazfurdo-mofetta": {
+      "url": "https://www.ittjartam.hu/matraderecske/termalfurdok/matraderecskei-szendioxid-gyogygazfurdo/",
+      "provider": "IttJártam.hu",
+      "checkedAt": "2026-12-10",
+      "status": "reachable",
+      "lastReachedAt": "2026-12-10"
+    },
+    "bukkszek-gyogy-es-strandfurdo": {
+      "url": "https://szallas.hu/programok/bukkszekfurdo-gyogy-es-strandfurdo-bukkszek-p684",
+      "provider": "Szallas.hu",
+      "checkedAt": "2026-12-10",
+      "status": "restricted"
+    },
+    "cserkeszolo-gyogy-es-strandfurdo": {
+      "url": "https://szallas.hu/programok/cserkeszolo-furdo-es-gyogyaszati-kozpont-cserkeszolo-p117",
+      "provider": "Szallas.hu",
+      "checkedAt": "2026-12-10",
+      "status": "restricted"
+    },
+    "kumania-gyogy-es-standfurdo": {
+      "url": "https://szallas.hu/programok/kumania-gyogy-es-strandfurdo-kisujszallas-p4488",
+      "provider": "Szallas.hu",
+      "checkedAt": "2026-12-10",
+      "status": "restricted"
+    },
+    "akacliget-gyogy-es-strandfurdo": {
+      "url": "https://szallas.hu/programok/akacliget-gyogy-es-strandfurdo-karcag-p889",
+      "provider": "Szallas.hu",
+      "checkedAt": "2026-12-10",
+      "status": "restricted"
+    },
+    "tiszafuredi-gyogyfurdo": {
+      "url": "https://szallas.hu/programok/thermal-strand-es-gyogyfurdo-tiszafured-p139",
+      "provider": "Szallas.hu",
+      "checkedAt": "2026-12-10",
+      "status": "restricted"
+    },
+    "berekfurdoi-gyogyfurdo": {
+      "url": "https://szallas.hu/programok/berekfurdoi-gyogy-es-strandfurdo-berekfurdo-p74",
+      "provider": "Szallas.hu",
+      "checkedAt": "2026-12-10",
+      "status": "restricted"
+    },
+    "brigetio-gyogyfurdo": {
+      "url": "https://szallas.hu/programok/brigetio-gyogyfurdo-komarom-p3077",
+      "provider": "Szallas.hu",
+      "checkedAt": "2026-12-10",
+      "status": "restricted"
+    },
+    "aquasziget": {
+      "url": "https://www.ittjartam.hu/esztergom/termalfurdok/aquasziget-esztergom/",
+      "provider": "IttJártam.hu",
+      "checkedAt": "2026-12-10",
+      "status": "reachable",
+      "lastReachedAt": "2026-12-10"
+    },
+    "cegledi-gyogy-es-strandfurdo": {
+      "url": "https://szallas.hu/programok/cegledi-gyogyfurdo-es-szabadidokozpont-cegled-p76",
+      "provider": "Szallas.hu",
+      "checkedAt": "2026-12-10",
+      "status": "restricted"
+    },
+    "thermal-hotel-lepence-spa": {
+      "url": "https://szallas.hu/programok/lepence-spa-visegrad-p7004",
+      "provider": "Szallas.hu",
+      "checkedAt": "2026-12-10",
+      "status": "restricted"
+    },
+    "abonyi-termal-es-strandfurdo": {
+      "url": "https://szallas.hu/programok/abonyi-termal-es-strandfurdo-abony-p8928",
+      "provider": "Szallas.hu",
+      "checkedAt": "2026-12-10",
+      "status": "restricted"
+    },
+    "barcsi-gyogyfurdo": {
+      "url": "https://szallas.hu/programok/barcsi-gyogyfurdo-es-rekreacios-kozpont-barcs-p1040",
+      "provider": "Szallas.hu",
+      "checkedAt": "2026-12-10",
+      "status": "restricted"
+    },
+    "csokonyavisontai-gyogyfurdo": {
+      "url": "https://szallas.hu/programok/csokonyavisontai-termal-es-strandfurdo-csokonyavisonta-p79",
+      "provider": "Szallas.hu",
+      "checkedAt": "2026-12-10",
+      "status": "restricted"
+    },
+    "igali-gyogyfurdo": {
+      "url": "https://www.ittjartam.hu/igal/termalfurdok/igali-gyogyfurdo/",
+      "provider": "IttJártam.hu",
+      "checkedAt": "2026-12-10",
+      "status": "reachable",
+      "lastReachedAt": "2026-12-10"
+    },
+    "kaposvari-gyogyfurdo": {
+      "url": "https://szallas.hu/programok/viragfurdo-kaposvar-p2745",
+      "provider": "Szallas.hu",
+      "checkedAt": "2026-12-10",
+      "status": "restricted"
+    },
+    "nagyatadi-termal-es-gyogyfurdo": {
+      "url": "https://szallas.hu/programok/nagyatadi-termal-es-gyogyfurdo-nagyatad-p103",
+      "provider": "Szallas.hu",
+      "checkedAt": "2026-12-10",
+      "status": "restricted"
+    },
+    "kisvardai-varfurdo": {
+      "url": "https://www.ittjartam.hu/kisvarda/termalfurdok/kisvardai-varfurdo/",
+      "provider": "IttJártam.hu",
+      "checkedAt": "2026-12-10",
+      "status": "reachable",
+      "lastReachedAt": "2026-12-10"
+    },
+    "aquarius-elmenyfurdo": {
+      "url": "https://szallas.hu/programok/aquarius-elmeny-es-parkfurdo-nyiregyhaza-p3066",
+      "provider": "Szallas.hu",
+      "checkedAt": "2026-12-10",
+      "status": "restricted"
+    },
+    "gunarasi-gyogyfurdo": {
+      "url": "https://szallas.hu/programok/gunaras-gyogyfurdo-dombovar-p78",
+      "provider": "Szallas.hu",
+      "checkedAt": "2026-12-10",
+      "status": "restricted"
+    },
+    "dunafoldvari-gyogyfurdo": {
+      "url": "https://szallas.hu/programok/dunafoldvari-gyogy-es-strandfurdo-dunafoldvar-p4320",
+      "provider": "Szallas.hu",
+      "checkedAt": "2026-12-10",
+      "status": "restricted"
+    },
+    "bukfurdo-thermal-spa": {
+      "url": "https://szallas.hu/programok/bukfurdo-thermal-spa-buk-p3311",
+      "provider": "Szallas.hu",
+      "checkedAt": "2026-12-10",
+      "status": "restricted"
+    },
+    "vulkan-gyogy-es-elmenyfurdo": {
+      "url": "https://szallas.hu/programok/vulkan-gyogy-es-elmenyfurdo-celldomolk-p93",
+      "provider": "Szallas.hu",
+      "checkedAt": "2026-12-10",
+      "status": "restricted"
+    },
+    "sarvari-gyogy-es-wellnessfurdo": {
+      "url": "https://szallas.hu/programok/sarvari-gyogy-es-wellnessfurdo-sarvar-p87",
+      "provider": "Szallas.hu",
+      "checkedAt": "2026-12-10",
+      "status": "restricted"
+    },
+    "st-gotthard-spa-wellness": {
+      "url": "https://www.ittjartam.hu/szentgotthard/termalfurdok/st-gotthard-spa-wellness/",
+      "provider": "IttJártam.hu",
+      "checkedAt": "2026-12-10",
+      "status": "reachable",
+      "lastReachedAt": "2026-12-10"
+    },
+    "varkertfurdo": {
+      "url": "https://szallas.hu/programok/papai-varkertfurdo-papa-p163",
+      "provider": "Szallas.hu",
+      "checkedAt": "2026-12-10",
+      "status": "restricted"
+    },
+    "hevizi-tofurdo": {
+      "url": "https://szallas.hu/programok/hevizi-to-heviz-p104",
+      "provider": "Szallas.hu",
+      "checkedAt": "2026-12-10",
+      "status": "restricted"
+    },
+    "lenti-termalfurdo-szent-gyorgy": {
+      "url": "https://www.ittjartam.hu/lenti/termalfurdok/lenti-termalfurdo-szent-gyorgy-energiapark/",
+      "provider": "IttJártam.hu",
+      "checkedAt": "2026-12-10",
+      "status": "reachable",
+      "lastReachedAt": "2026-12-10"
+    },
+    "zalakarosi-furdo-granit": {
+      "url": "https://szallas.hu/programok/zalakarosi-furdo-zalakaros-p81",
+      "provider": "Szallas.hu",
+      "checkedAt": "2026-12-10",
+      "status": "restricted"
+    },
+    "kehida-termal-gyogyfurdo": {
+      "url": "https://szallas.hu/programok/kehida-termal-gyogy-es-elmenyfurdo-kehidakustany-p2719",
+      "provider": "Szallas.hu",
+      "checkedAt": "2026-12-10",
+      "status": "restricted"
+    }
+  }
+}

@@ -133,3 +133,12 @@
     .bd-footer { padding: .65rem 1rem max(.65rem, env(safe-area-inset-bottom)); }
     .bd-header h2 { font-size: 1.3rem; }
 }
+
+.bd-current-value { font-weight: 600; }
+.bd-check-status {
+    padding: .55rem .75rem;
+    border-left: .2rem solid #b45309;
+    border-radius: .2rem;
+    background: #fffbeb;
+    color: #78350f;
+}

@@ -60,14 +60,6 @@ function hasVerifiedLocation(bath) {
         || (bath.addressVerified === true && bath.coordinatesVerified === true);
 }
 
-function hasClosedStatus(bath) {
-    return bath.status === 'closed' || bath.status === 'temporarily_closed';
-}
-
-function compactVerifiedLabel() {
-    return window.matchMedia(MOBILE_QUERY).matches ? 'Ellenőrzött' : 'Ellenőrzött helyszín';
-}
-
 document.addEventListener('DOMContentLoaded', async () => {
     await loadBathData();
     if (window.L?.markerClusterGroup) {
@@ -86,6 +78,9 @@ async function loadBathData() {
     const response = await fetch('data/baths.json');
     if (!response.ok) throw new Error(`Nem sikerült betölteni az adatokat: ${response.status}`);
     state.baths = await response.json();
+    await bathInfo.load(state.baths);
+    const ratingOption = document.querySelector('#sort-select option[value="rating-desc"]');
+    if (ratingOption) ratingOption.disabled = !state.baths.some(bath => bathInfo.reviewScore(bath) !== null);
     state.allCounties = [...new Set(state.baths.map(bath => bath.county))].sort((a, b) => a.localeCompare(b, 'hu'));
     state.activeCounties = new Set(state.allCounties);
     state.countiesExpanded = !window.matchMedia(MOBILE_QUERY).matches;
@@ -161,7 +156,7 @@ function bathActions(bath) {
 }
 
 function createPopupContent(bath) {
-    const status = getOpenStatus(bath.openingHours || bath.hours, bath.closedNote, bath.status);
+    const status = getOpenStatus(bath.operations?.hours);
     const statusBadge = renderStatusBadge(status);
     const addressHtml = hasKnownValue(bath.address)
         ? `<div class="popup-row"><i class="fa-solid fa-map-pin" aria-hidden="true"></i> ${escapeHtml(bath.address)}</div>`
@@ -169,8 +164,9 @@ function createPopupContent(bath) {
     const countyHtml = hasKnownValue(bath.county)
         ? `<div class="popup-row"><i class="fa-solid fa-location-dot" aria-hidden="true"></i> ${escapeHtml(bath.county)}</div>`
         : '';
-    const hoursHtml = hasKnownValue(bath.openingHours || bath.hours)
-        ? `<div class="popup-row"><i class="fa-solid fa-clock" aria-hidden="true"></i> ${escapeHtml(bath.openingHours || bath.hours)}</div>`
+    const hours = bath.operations?.hours;
+    const hoursHtml = hours?.value
+        ? `<div class="popup-row"><i class="fa-solid fa-clock" aria-hidden="true"></i> ${bathInfo.current(hours) ? '' : 'Korábbi adat · '}${escapeHtml(hours.value)}${hours.verifiedAt ? ' · ' + escapeHtml(bathInfo.date(hours.verifiedAt)) : ''}</div>`
         : '';
     const price = formatPrice(bath);
     const priceHtml = price
@@ -189,8 +185,8 @@ function createPopupContent(bath) {
     const waterHtml = bath.waterComposition
         ? `<div class="popup-row" style="flex-wrap:wrap;"><i class="fa-solid fa-flask" aria-hidden="true"></i> ${escapeHtml(bath.waterComposition)}</div>`
         : '';
-    const closedHtml = bath.closedNote
-        ? `<div class="popup-row"><i class="fa-solid fa-triangle-exclamation" aria-hidden="true"></i> ${escapeHtml(bath.closedNote)}</div>`
+    const closedHtml = !bathInfo.current(hours) && bath.closedNote
+        ? `<div class="popup-row"><i class="fa-solid fa-triangle-exclamation" aria-hidden="true"></i> Korábbi közlés · ${escapeHtml(bath.closedNote)}</div>`
         : '';
     return `
         <div class="popup-content">
@@ -211,8 +207,8 @@ function createPopupContent(bath) {
             ${bath.distance ? `<div class="popup-row"><i class="fa-solid fa-route" aria-hidden="true"></i> ${bath.distance.toFixed(1)} km</div>` : ''}
             
             <div class="action-buttons">
-                <a href="https://www.google.com/search?hl=hu&q=${encodeURIComponent(bath.name + ' vélemények')}" target="_blank" rel="noopener noreferrer" class="btn-action" title="Google Vélemények">
-                    <i class="fa-brands fa-google" aria-hidden="true"></i>
+                <a href="${escapeHtml(bathInfo.externalReviews(bath))}" target="_blank" rel="noopener noreferrer" class="btn-action" title="${bath.feedbackLink ? 'Vendégvélemények megnyitása' : 'A fürdő keresése a Google Térképen'}">
+                    <i class="fa-regular fa-comment" aria-hidden="true"></i>
                 </a>
                 <a href="https://www.google.com/maps/dir/?api=1&destination=${bath.lat},${bath.lon}" target="_blank" rel="noopener noreferrer" class="btn-action" title="Útvonaltervezés">
                     <i class="fa-solid fa-diamond-turn-right" aria-hidden="true"></i>
@@ -236,7 +232,7 @@ function renderList(baths) {
         return;
     }
     baths.forEach(bath => {
-        const status = getOpenStatus(bath.openingHours || bath.hours, bath.closedNote, bath.status);
+        const status = getOpenStatus(bath.operations?.hours);
         const statusBadge = renderStatusBadge(status);
         const price = formatPrice(bath);
         const rating = formatRating(bath);
@@ -247,16 +243,16 @@ function renderList(baths) {
             ? `<div class="bath-tag rating-tag"><i class="fa-solid fa-star" aria-hidden="true"></i> ${escapeHtml(rating)}</div>`
             : '';
         const verifiedLocationTag = hasVerifiedLocation(bath)
-            ? `<div class="bath-tag verified-tag"><i class="fa-solid fa-circle-check" aria-hidden="true"></i> ${compactVerifiedLabel()}</div>`
+            ? `<div class="bath-tag verified-tag"><i class="fa-solid fa-circle-check" aria-hidden="true"></i> Ellenőrzött helyszín</div>`
             : '';
         const indicationsText = bath.indications && bath.indications.length > 0
             ? bath.indications.slice(0, 3).map(escapeHtml).join(', ') + (bath.indications.length > 3 ? '...' : '')
             : '';
-        const closedText = bath.closedNote
-            ? `<p class="closed-note"><i class="fa-solid fa-triangle-exclamation" style="color:var(--accent);margin-right:0.35rem;" aria-hidden="true"></i>${escapeHtml(bath.closedNote)}</p>`
+        const closedText = !bathInfo.current(bath.operations?.hours) && bath.closedNote
+            ? `<p class="closed-note"><i class="fa-solid fa-triangle-exclamation" style="color:var(--accent);margin-right:0.35rem;" aria-hidden="true"></i>Korábbi közlés · ${escapeHtml(bath.closedNote)}</p>`
             : '';
-        const descriptionText = bath.description && bath.description !== bath.closedNote && !(window.matchMedia(MOBILE_QUERY).matches && bath.closedNote)
-            ? `<p class="description">${escapeHtml(bath.description)}</p>`
+        const descriptionText = bath.profile?.summary
+            ? `<p class="description">${escapeHtml(bath.profile.summary)}</p>`
             : '';
         const card = document.createElement('div');
         card.className = `bath-card ${state.activeId === bath.id ? 'active' : ''}`;
@@ -278,8 +274,8 @@ function renderList(baths) {
             ${descriptionText}
             ${bathActions(bath)}
             <div class="action-buttons" onclick="event.stopPropagation()">
-                <a href="https://www.google.com/search?hl=hu&q=${encodeURIComponent(bath.name + ' vélemények')}" target="_blank" rel="noopener noreferrer" class="btn-action">
-                    <i class="fa-brands fa-google" aria-hidden="true"></i> Vélemények
+                <a href="${escapeHtml(bathInfo.externalReviews(bath))}" target="_blank" rel="noopener noreferrer" class="btn-action">
+                    <i class="fa-regular fa-comment" aria-hidden="true"></i> ${bath.feedbackLink ? 'Vélemények' : 'Keresés a térképen'}
                 </a>
                 <a href="https://www.google.com/maps/dir/?api=1&destination=${bath.lat},${bath.lon}" target="_blank" rel="noopener noreferrer" class="btn-action">
                      <i class="fa-solid fa-diamond-turn-right" aria-hidden="true"></i> Odavezet
@@ -503,6 +499,7 @@ function matchesSearch(bath) {
         bath.county,
         bath.address,
         bath.waterComposition,
+        bath.profile?.summary,
         bath.medicalIndications,
         bath.description
     ].join(' ').toLowerCase();
@@ -523,10 +520,15 @@ function matchesIndication(bath) {
 
 function applySort(baths, criteria) {
     const sorted = [...baths];
-    const sortablePrice = (bath) => hasClosedStatus(bath) ? null : (window.getBathAdmission(bath)?.min ?? bath.price);
-    if (criteria === 'price-asc') sorted.sort((a, b) => (sortablePrice(a) ?? Infinity) - (sortablePrice(b) ?? Infinity));
-    else if (criteria === 'price-desc') sorted.sort((a, b) => (sortablePrice(b) ?? -Infinity) - (sortablePrice(a) ?? -Infinity));
-    else if (criteria === 'rating-desc') sorted.sort((a, b) => (b.rating ?? -Infinity) - (a.rating ?? -Infinity));
+    if (criteria === 'price-asc' || criteria === 'price-desc') {
+        const prices = new Map(baths.map(bath => [bath, bathInfo.dayTicketPrice(bath)]));
+        sorted.sort((a, b) => {
+            const first = prices.get(a);
+            const second = prices.get(b);
+            if (first === null || second === null) return Number(first === null) - Number(second === null);
+            return criteria === 'price-asc' ? first - second : second - first;
+        });
+    } else if (criteria === 'rating-desc') sorted.sort((a, b) => (bathInfo.reviewScore(b) ?? -Infinity) - (bathInfo.reviewScore(a) ?? -Infinity));
     else if (criteria === 'distance-asc' && state.userLocation) {
         sorted.sort((a, b) => (a.distance || Infinity) - (b.distance || Infinity));
     }
@@ -534,18 +536,15 @@ function applySort(baths, criteria) {
 }
 
 function formatPrice(bath) {
-    if (hasClosedStatus(bath)) return null;
-    const sample = window.getBathAdmission(bath);
-    if (sample) return sample.label;
-    if (hasKnownValue(bath.priceLabel)) return bath.priceLabel;
-    if (typeof bath.price === 'number') return `${bath.price.toLocaleString('hu-HU')} Ft`;
-    return null;
+    const field = bath.operations?.price;
+    if (!bathInfo.current(field)) return null;
+    return field.value ? field.value + ' · ' + bathInfo.date(field.verifiedAt) : null;
 }
 
 function formatRating(bath) {
-    if (hasKnownValue(bath.ratingLabel)) return `${bath.ratingLabel}/5`;
-    if (typeof bath.rating === 'number') return `${bath.rating.toFixed(1)}/5`;
-    return null;
+    const score = bathInfo.reviewScore(bath);
+    if (score === null) return null;
+    return score.toLocaleString('hu-HU', { maximumFractionDigits: 1 }) + '/5 · ' + bath.feedback.ratedCount + ' értékelés';
 }
 
 function updateListSummary(visibleCount, totalCount) {
@@ -631,72 +630,19 @@ function calculateHaversine(lat1, lon1, lat2, lon2) {
     return R * c;
 }
 
-// --- NEW: Open Status Logic with comma support ---
-function getOpenStatus(hoursString, closedNote, status = 'unknown') {
-    // Example: "07:00 - 19:00" OR "06:00 - 12:00, 15:00 - 21:00"
-    // Or day-specific: "Hétfő: ZÁRVA; Kedd: 10:00 - 20:00; ..."
-    if (status === 'closed' || status === 'temporarily_closed') return { isOpen: false, text: 'Zárva', className: 'status-closed' };
-    if (!hoursString) return { isOpen: false, text: 'Nyitvatartás nem ismert', className: 'status-unknown' };
-
-    const now = new Date();
-    const currentHour = now.getHours();
-    const currentMinute = now.getMinutes();
-    const currentTotalMinutes = currentHour * 60 + currentMinute;
-
-    try {
-        const parseIntervals = (value) => {
-            const intervals = value.split(',');
-            for (const interval of intervals) {
-                const parts = interval.trim().split('-');
-                if (parts.length !== 2) continue;
-
-                const startParts = parts[0].trim().split(':');
-                const endParts = parts[1].trim().split(':');
-
-                const startMinutes = parseInt(startParts[0], 10) * 60 + parseInt(startParts[1], 10);
-                const endMinutes = parseInt(endParts[0], 10) * 60 + parseInt(endParts[1], 10);
-
-                if (Number.isNaN(startMinutes) || Number.isNaN(endMinutes)) continue;
-                if (currentTotalMinutes >= startMinutes && currentTotalMinutes < endMinutes) return true;
-            }
-            return false;
-        };
-
-        const dayNames = ['Vasárnap', 'Hétfő', 'Kedd', 'Szerda', 'Csütörtök', 'Péntek', 'Szombat'];
-        if (/(Hétfő|Kedd|Szerda|Csütörtök|Péntek|Szombat|Vasárnap)/i.test(hoursString)) {
-            const todayName = dayNames[now.getDay()];
-            const segments = hoursString.split(';').map(s => s.trim()).filter(Boolean);
-            let todayValue = null;
-
-            for (const segment of segments) {
-                const idx = segment.indexOf(':');
-                if (idx === -1) continue;
-                const label = segment.slice(0, idx).trim();
-                const value = segment.slice(idx + 1).trim();
-                const labelDays = label.split(',').map(d => d.trim().toLowerCase());
-                if (labelDays.includes(todayName.toLowerCase())) {
-                    todayValue = value;
-                    break;
-                }
-            }
-
-            if (!todayValue) return { isOpen: false, text: 'Ismeretlen', className: 'status-closed' };
-            if (/zárva/i.test(todayValue)) return { isOpen: false, text: 'Zárva', className: 'status-closed' };
-
-            const isOpen = parseIntervals(todayValue);
-            return isOpen
-                ? { isOpen: true, text: 'Nyitva', className: 'status-open' }
-                : { isOpen: false, text: 'Zárva', className: 'status-closed' };
-        }
-
-        // Split by comma for multiple intervals
-        if (parseIntervals(hoursString)) {
-            return { isOpen: true, text: 'Nyitva', className: 'status-open' };
-        } else {
-            return { isOpen: false, text: 'Zárva', className: 'status-closed' };
-        }
-    } catch (err) {
-        console.error("Error parsing time:", hoursString);
-        return { isOpen: false, text: 'Ismeretlen', className: 'status-closed' };
-    }
+// A live badge needs an unambiguous, daily schedule in the bath's time zone.
+function getOpenStatus(field) {
+    const unknown = {text: '', className: 'status-unknown'};
+    if (!bathInfo.current(field)) return unknown;
+    const value = (field.value || '').trim();
+    if (/^(?:zárva|átmenetileg zárva)\.?$/iu.test(value)) return {text: 'Zárva', className: 'status-closed'};
+    const range = value.match(/^(?:mindennap|minden nap|naponta|hétfőtől vasárnapig)\s*:?\s*(\d{1,2}):(\d{2})\s*[–−-]\s*(\d{1,2}):(\d{2})\.?$/iu);
+    if (!range) return unknown;
+    const [, h1, m1, h2, m2] = range.map(Number);
+    const start = h1 * 60 + m1, end = h2 * 60 + m2;
+    if (h1 > 23 || h2 > 24 || m1 > 59 || m2 > 59 || end > 1440 || end <= start) return unknown;
+    const clock = new Intl.DateTimeFormat('en-GB', {timeZone: 'Europe/Budapest', hour: '2-digit', minute: '2-digit', hourCycle: 'h23'});
+    const [hour, minute] = clock.format(new Date()).split(':').map(Number);
+    const open = hour * 60 + minute >= start && hour * 60 + minute < end;
+    return open ? {text: 'Nyitva', className: 'status-open'} : {text: 'Zárva', className: 'status-closed'};
 }

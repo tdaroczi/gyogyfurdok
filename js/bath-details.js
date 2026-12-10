@@ -16,7 +16,6 @@
         source_url: 'https://bukfurdo.hu/furdo-arak',
         verified_at: '2026-12-10',
         verification_status: 'operator_verified',
-        valid_from: '2025-12-19',
         min: 6550,
         max: 7650
     };
@@ -25,8 +24,6 @@
     const dateFormat = new Intl.DateTimeFormat('hu-HU', { dateStyle: 'long', timeZone: 'UTC' });
     const formatDate = date => dateFormat.format(new Date(date + 'T00:00:00Z'));
     const formatPrice = price => numberFormat.format(price) + ' Ft';
-    bukAdmission.label = numberFormat.format(bukAdmission.min) + '–' + formatPrice(bukAdmission.max);
-    window.getBathAdmission = bath => bath.id === bukId ? bukAdmission : null;
 
     function element(tag, text, className) {
         const node = document.createElement(tag);
@@ -78,25 +75,122 @@
         return section;
     }
 
-    function admissionSection(bath) {
+    function appendLink(parent, url, label) {
+        try {
+            const link = new URL(url);
+            if (link.protocol === 'https:' || link.protocol === 'http:') parent.append(sourceLink(link.href, label));
+        } catch { /* No public source for this item. */ }
+    }
+
+    function profileSection(bath) {
         const section = element('section');
-        section.append(element('h3', 'Belépőárak'));
-        const admission = window.getBathAdmission(bath);
-        if (!admission) {
-            section.append(element('p', 'Ehhez a fürdőhöz még nincs ellenőrzött napijegyár.'));
-            if (bath.verifiedFields?.includes('website') && /^https?:\/\//i.test(bath.website)) {
-                section.append(sourceLink(bath.website, 'A fürdő honlapja'));
-            }
-            return section;
+        section.append(element('h3', 'A fürdő röviden'));
+        const profile = bath.profile;
+        section.append(element('p', profile?.summary || 'A bemutató most nem érhető el.'));
+        if (profile?.basis === 'official') {
+            const note = element('p', '', 'bd-source');
+            appendLink(note, profile.sourceUrl, 'A bemutató forrása');
+            if (profile.verifiedAt) note.append(' · ' + bathInfo.date(profile.verifiedAt));
+            section.append(note);
+        } else if (profile) {
+            section.append(element('p', 'A fürdő katalógusadatai alapján.', 'bd-source'));
         }
-        section.append(element('p', 'Felnőtt fürdőnapijegy, egyszeri belépéssel. A szaunához külön jegy váltható.'));
-        section.append(valueList([
-            ['Hétfőtől csütörtökig, a kiemelt napokon kívül', formatPrice(admission.min)],
-            ['Péntektől vasárnapig és a kiemelt napokon', formatPrice(admission.max)]
-        ]));
-        section.append(element('p', 'Az ünnepi kiemelt időszak 2026. december 25-től 2027. január 3-ig tart.'));
-        section.append(element('p', 'Az üzemeltető árlistája ' + formatDate(admission.valid_from).replace(/\.$/, '') + '-től visszavonásig érvényes.'));
-        section.append(sourceNote(admission, 'Hivatalos árlista és jegytípusok'));
+        return section;
+    }
+
+    function operationSection(bath, key, title) {
+        const section = element('section');
+        section.append(element('h3', title));
+        const field = bath.operations?.[key];
+        const fresh = bathInfo.current(field);
+        if (field?.value) {
+            const text = fresh ? field.value : 'Korábban ellenőrzött adat · ' + field.value;
+            section.append(element('p', text, 'bd-current-value'));
+        }
+        if (!fresh) {
+            const statusText = {
+                changed: 'Új ellenőrzés esedékes.', verified: 'Új ellenőrzés esedékes.',
+                uncertain: 'Az adatot még pontosítani kell.', unavailable: 'A forrást az ellenőrzéskor nem lehetett kiolvasni.',
+                missing_source: 'Ehhez még keresünk hivatalos forrást.'
+            };
+            section.append(element('p', field ? (statusText[field.status] || 'Megerősítésre vár.') : 'Az ellenőrzés eredménye nem elérhető.', 'bd-check-status'));
+        }
+        if (!fresh && field?.note && field.note !== field.value) section.append(element('p', field.note, 'bd-source'));
+        const source = element('p', '', 'bd-source');
+        appendLink(source, field?.sourceUrl || bath.website, field?.sourceUrl ? 'Hivatalos forrás megnyitása' : 'A fürdő adatforrása');
+        if (source.childNodes.length) section.append(source);
+        if (field?.verifiedAt) section.append(element('p', 'Adat megerősítve · ' + bathInfo.date(field.verifiedAt), 'bd-source'));
+        if (!fresh) {
+            if (field?.value && field.verifiedSourceUrl && field.verifiedSourceUrl !== field.sourceUrl) {
+                const earlier = element('p', '', 'bd-source');
+                appendLink(earlier, field.verifiedSourceUrl, 'A legutóbb megerősített adat forrása');
+                section.append(earlier);
+            }
+            const attemptedAt = field?.attemptedAt || bath.operationsChecked;
+            if (attemptedAt) section.append(element('p', 'Legutóbbi ellenőrzési kísérlet · ' + bathInfo.date(attemptedAt), 'bd-source'));
+        }
+        // Keep the dated sample available even if a later scan cannot verify the full tariff.
+        if (key === 'price' && bath.id === bukId) {
+            const saved = element('details', '', 'bd-composition');
+            saved.append(element('summary', '2026. december 10-i tarifarészletek'));
+            saved.append(valueList([
+                ['Hétfőtől csütörtökig, a kiemelt napokon kívül', formatPrice(bukAdmission.min)],
+                ['Péntektől vasárnapig és a kiemelt napokon', formatPrice(bukAdmission.max)]
+            ]), element('p', 'Felnőtt fürdőnapijegy. Az akkori árlista 2026. december 25. és 2027. január 3. között a kiemelt tarifát jelölte.'),
+                sourceNote(bukAdmission, 'Bükfürdő hivatalos árlistája'));
+            section.append(saved);
+        }
+        return section;
+    }
+
+    function reviewSection(bath) {
+        const section = element('section');
+        section.append(element('h3', 'Vendégtapasztalatok'));
+        const attempt = bath.feedback;
+        const failed = attempt?.status === 'check_failed';
+        const entry = failed ? attempt.lastSuccess : attempt;
+        if (failed || !attempt) {
+            section.append(element('p', 'A Mangrove véleményforrás most nem ellenőrizhető.', 'bd-check-status'));
+            if (entry?.checkedAt) section.append(element('p', 'Korábbi eredmény · ' + bathInfo.date(entry.checkedAt), 'bd-source'));
+        } else if (!bathInfo.recent(attempt.checkedAt, 45)) {
+            section.append(element('p', 'A vélemények következő ellenőrzése esedékes.', 'bd-check-status'));
+        }
+        if (entry?.summary) section.append(element('p', entry.summary));
+        if (entry?.sampleCount > 0) {
+            const latest = entry.latestReviewAt ? ' · Legutóbbi vélemény: ' + bathInfo.date(entry.latestReviewAt) : '';
+            section.append(element('p', entry.sampleCount + ' azonosított vendégbejegyzés' + latest, 'bd-source'));
+            if (Number.isFinite(entry.averageOutOf5) && entry.ratedCount > 0) {
+                section.append(element('p', 'Átlag: ' + entry.averageOutOf5.toLocaleString('hu-HU', {maximumFractionDigits: 1})
+                    + '/5, ' + entry.ratedCount + ' pontozás alapján.'));
+            }
+        }
+        if (entry && !entry.sampleCount) {
+            section.append(element('p', 'A Mangrove nyílt adatbázisában az ellenőrzéskor nem volt ehhez a fürdőhöz azonosítható bejegyzés.'));
+        } else if (entry?.status === 'limited_sample') {
+            section.append(element('p', 'Kevés bejegyzésből nem adható megbízható összkép.', 'bd-source'));
+        }
+        if (attempt?.checkedAt) {
+            section.append(element('p', 'Legutóbbi forrásellenőrzés · ' + bathInfo.date(attempt.checkedAt), 'bd-source'));
+        }
+        if (entry?.sampleCount > 0) {
+            const credit = element('p', '', 'bd-source');
+            appendLink(credit, entry.sourceUrl, bath.feedbackProvider || 'Nyílt vendégértékelések');
+            for (const author of entry.credits || []) {
+                credit.append(' · ');
+                appendLink(credit, author.url, author.author || 'Eredeti vélemény');
+            }
+            credit.append(' · ');
+            appendLink(credit, bath.feedbackLicense, 'CC BY 4.0');
+            section.append(credit);
+        }
+        appendLink(section, bathInfo.externalReviews(bath), bath.feedbackLink
+            ? 'Vendégvélemények a ' + bath.feedbackLink.provider + ' oldalán'
+            : 'A fürdő keresése a Google Térképen');
+        if (bath.feedbackLink?.status === 'restricted') {
+            section.append(element('p', 'A vendégoldal korlátozza az automatikus ellenőrzést. A beszámolókat a fenti linken olvashatod.', 'bd-source'));
+        } else if (bath.feedbackLink?.status === 'unavailable') {
+            section.append(element('p', 'A vendégoldal elérhetőségét legutóbb nem sikerült megerősíteni.', 'bd-source'));
+        }
         return section;
     }
 
@@ -143,7 +237,8 @@
         close.addEventListener('click', () => requestClose());
         header.append(heading, close);
         const body = element('div', '', 'bd-body');
-        body.append(waterSection(bath), admissionSection(bath));
+        body.append(profileSection(bath), operationSection(bath, 'price', 'Belépőárak és díjak'),
+            operationSection(bath, 'hours', 'Nyitvatartás'), reviewSection(bath), waterSection(bath));
         const footer = element('footer', '', 'bd-footer');
         const visit = element('button', 'Itt jártam', 'bd-visit');
         visit.type = 'button';

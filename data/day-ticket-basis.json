@@ -1,0 +1,202 @@
+{
+  "records": {
+    "kecskemeti-furdo": {
+      "template": "A 18 év felettiek teljes árú napijegye {ár} Ft. A versenyuszodába, az élményfürdőbe és a termálfürdőbe érvényes. A szauna és a szabadtéri strand külön kiegészítő jeggyel látogatható."
+    },
+    "halasthermal-gyogyfurdo": {
+      "template": "A felnőtt napijegy {ár} Ft, a szauna és a gőzkabin használatával. A pénteki és szombati éjszakai fürdőzésre külön jegy váltható."
+    },
+    "jonathermal-gyogy-es-elmenyfurdo": {
+      "template": "Felnőtt napijegy az utószezonban {ár} Ft."
+    },
+    "barack-thermal-resort": {
+      "template": "Felnőtt napijegy {ár} Ft."
+    },
+    "harkanyi-gyogy-es-strandfurdo": {
+      "template": "Felnőtt napijegy normál időszakban {ár} Ft, kiemelt időszakban 8 000 Ft.",
+      "reviewedHuf": 7500
+    },
+    "szigetvari-gyogyfurdo": {
+      "template": "Felnőtt egész napos medencejegy {ár} Ft."
+    },
+    "gyulai-varfurdo": {
+      "template": "Felnőtt napijegy a gyógy- és strandfürdőbe, valamint az uszodákba {ár} Ft."
+    },
+    "liget-gyogyfurdo": {
+      "template": "Felnőtt napijegy látogatóknak {ár} Ft, helyi lakosoknak 2 400 Ft."
+    },
+    "gyoparosfurdo-gyogy-es-elmenyfurdo": {
+      "template": "Felnőtt élményfürdő-napijegy a termálmedencékkel együtt {ár} Ft."
+    },
+    "szent-klara-gyogyfurdo": {
+      "template": "Teljes árú napijegy nem szarvasi lakosoknak {ár} Ft."
+    },
+    "bekesi-gyogyaszati-kozpont": {
+      "template": "Felnőtt fürdőbelépő beutaló nélkül {ár} Ft, békési lakcímkártyával 2 300 Ft."
+    },
+    "zsory-gyogy-es-strandfurdo": {
+      "template": "A teljes árú felnőtt belépőjegy {ár} Ft."
+    },
+    "barlang-es-gyogyfurdo-ellipsum": {
+      "template": "Egész napos felnőtt fürdőbelépő {ár} Ft."
+    },
+    "gyogyfurdo-tiszaujvaros": {
+      "template": "Szezonon kívüli felnőtt napijegy {ár} Ft."
+    },
+    "bogacsi-gyogy-es-strandfurdo": {
+      "template": "Felnőtt kültéri napijegy {ár} Ft hétköznap és hétvégén."
+    },
+    "rudas-gyogyfurdo-es-uszoda": {
+      "template": "Felnőtt belépő minden zónába hétfőtől csütörtökig {ár} Ft, péntektől vasárnapig 15 000 Ft, kiemelt időszakban 16 000 Ft.",
+      "reviewedHuf": 12000
+    },
+    "szt-lukacs-gyogyfurdo": {
+      "template": "Felnőtt belépő hétfőtől csütörtökig {ár} Ft, péntektől vasárnapig 8 000 Ft.",
+      "reviewedHuf": 7000
+    },
+    "dandar-gyogyfurdo": {
+      "template": "Felnőtt termálbelépő hétköznap {ár} Ft, hétvégén és ünnepnapokon 4 000 Ft.",
+      "reviewedHuf": 3500
+    },
+    "szechenyi-gyogyfurdo": {
+      "template": "Szekrényes belépő hétfőtől csütörtökig {ár} Ft, pénteken és hétvégén 14 800 Ft, kiemelt időszakban 15 800 Ft.",
+      "reviewedHuf": 13200
+    },
+    "paskal-gyogy-es-strandfurdo": {
+      "template": "Felnőtt belépő hétköznap {ár} Ft, hétvégén és ünnepnapon 5 700 Ft.",
+      "reviewedHuf": 4700
+    },
+    "varosi-gyogy-es-strandfurdo": {
+      "template": "Felnőtt napijegy {ár} Ft."
+    },
+    "hagymatikum-gyogyfurdo": {
+      "template": "Teljes árú felnőtt napijegy (25–60 év) hétköznap {ár} Ft, kiemelt időszakban 6 500 Ft.",
+      "reviewedHuf": 5900
+    },
+    "szent-erzsebet-gyogyfurdo": {
+      "template": "Felnőtt napijegy szaunával normál időszakban {ár} Ft, kiemelt időszakban 5 500 Ft.",
+      "reviewedHuf": 4900
+    },
+    "anna-gyogy-termal-es-elmenyfurdo": {
+      "template": "Hétköznapi, egész napos termálbelépő {ár} Ft."
+    },
+    "napfenyfurdo-aquapolis": {
+      "template": "Egész napos felnőtt belépő a hétfő–csütörtöki kedvezményes időszakban {ár} Ft."
+    },
+    "agardi-termal-es-gyogyfurdo": {
+      "template": "Felnőtt napijegy hétköznap {ár} Ft, hétvégén, ünnepnapon és kiemelt időszakban 5 900 Ft.",
+      "reviewedHuf": 5400
+    },
+    "rq-vizi-elmenypark-raba-quelle": {
+      "template": "Felnőtt belépő hétfőtől csütörtökig {ár} Ft, péntektől vasárnapig és kiemelt napokon 6 900 Ft.",
+      "reviewedHuf": 4900
+    },
+    "flexum-thermal-spa": {
+      "template": "Szekrényes felnőtt belépő kiemelt időszakon kívül {ár} Ft, kiemelt időszakban 7 000 Ft.",
+      "reviewedHuf": 6300
+    },
+    "termal-es-elmenyfurdo-lipot": {
+      "template": "Egyszeri felnőtt napijegy a medencékhez és szaunákhoz {ár} Ft."
+    },
+    "hungarospa-gyogyfurdo": {
+      "template": "A szeptember 1. és december 31. közötti hétköznapi fürdőbelépő {ár} Ft."
+    },
+    "hotel-beke-gyogyszallo": {
+      "template": "Felnőtt napijegy külső vendégeknek {ár} Ft, egyszeri belépéssel."
+    },
+    "varosi-gyogyfurdo": {
+      "template": "Felnőtt napijegy nem kabai lakosoknak {ár} Ft, kabai lakosoknak 1 600 Ft."
+    },
+    "bocskai-strand-es-gyogyfurdo": {
+      "template": "Felnőtt gyógyfürdőjegy hétköznap {ár} Ft, hétvégén, ünnepnapon és munkaszüneti napon 5 700 Ft."
+    },
+    "demjeni-thermal-spa": {
+      "template": "Felnőtt fürdőbelépő külsős vendégeknek {ár} Ft."
+    },
+    "varosi-egri-termalfurdo": {
+      "template": "Felnőtt napijegy {ár} Ft."
+    },
+    "saliris-resort-spa-gyogyfurdo": {
+      "template": "Egész napos felnőtt fürdőbelépő hétfőtől csütörtökig {ár} Ft."
+    },
+    "bukkszek-gyogy-es-strandfurdo": {
+      "template": "Felnőtt napijegy a fürdőházba {ár} Ft."
+    },
+    "cserkeszolo-gyogy-es-strandfurdo": {
+      "template": "Az utószezonban (október 1. – december 31.) a teljes árú felnőtt fürdőbelépő {ár} Ft. A karszalag a váltás napján többszöri belépésre jogosít."
+    },
+    "kumania-gyogy-es-standfurdo": {
+      "template": "Felnőtt napijegy {ár} Ft."
+    },
+    "akacliget-gyogy-es-strandfurdo": {
+      "template": "Felnőtt napi fürdőbelépő vidéki lakosnak {ár} Ft, karcagi lakosnak 2 550 Ft."
+    },
+    "berekfurdoi-gyogyfurdo": {
+      "template": "A 2026-os utószezonban a felnőtt karszalagos napijegy hétfőtől vasárnapig {ár} Ft, többszöri belépésre."
+    },
+    "aquasziget": {
+      "template": "Egész napos felnőtt jegy hétköznap {ár} Ft, hétvégén, ünnepnapon és iskolaszünetben 7 000 Ft."
+    },
+    "cegledi-gyogy-es-strandfurdo": {
+      "template": "Szezonon kívüli teljes árú napijegy {ár} Ft."
+    },
+    "barcsi-gyogyfurdo": {
+      "template": "Felnőtt egész napos fürdőbelépő {ár} Ft."
+    },
+    "csokonyavisontai-gyogyfurdo": {
+      "template": "A teljes árú felnőtt fürdőjegy {ár} Ft. A délutáni jegy külön díjtétel."
+    },
+    "igali-gyogyfurdo": {
+      "template": "Normál felnőtt belépő (20–60 év) {ár} Ft."
+    },
+    "kaposvari-gyogyfurdo": {
+      "template": "A gyógyfürdő egész napos felnőttjegye {ár} Ft. Az élményfürdővel és az uszodával kombinált jegy külön kategória."
+    },
+    "nagyatadi-termal-es-gyogyfurdo": {
+      "template": "Felnőtt medencefürdőjegy a nagyatádi gyógyfürdőben {ár} Ft a normál díjszabás szerint."
+    },
+    "kisvardai-varfurdo": {
+      "template": "Felnőtt belépő az önkormányzati díjszabás szerint {ár} Ft. A díjszabás nem igazolja az újranyitást."
+    },
+    "aquarius-elmenyfurdo": {
+      "template": "Felnőtt komplex jegy az Élmény- és Termálvilágba hétköznap {ár} Ft, hétvégén és munkaszüneti napon 7 900 Ft.",
+      "reviewedHuf": 7600
+    },
+    "gunarasi-gyogyfurdo": {
+      "template": "A fedett gyógyfürdő egész napos teljes árú felnőtt belépője {ár} Ft."
+    },
+    "dunafoldvari-gyogyfurdo": {
+      "template": "A gyógyfürdő és strand egész napos felnőttjegye {ár} Ft."
+    },
+    "bukfurdo-thermal-spa": {
+      "template": "Felnőtt fürdőbelépő hétfőtől csütörtökig {ár} Ft, péntektől vasárnapig és kiemelt időszakban 7 650 Ft.",
+      "reviewedHuf": 6550
+    },
+    "vulkan-gyogy-es-elmenyfurdo": {
+      "template": "Felnőtt napijegy szeptember–május hétköznapjain {ár} Ft, kiemelt időben, hétvégén és ünnepnapon 2 950 Ft.",
+      "reviewedHuf": 1950
+    },
+    "sarvari-gyogy-es-wellnessfurdo": {
+      "template": "Fürdő-világ felnőtt napijegy {ár} Ft a kiemelt időszakon kívül, 8 900 Ft minden pénteken, szombaton, vasárnap és a kiemelt időszakokban. December 21–31. végig kiemelt időszak.",
+      "reviewedHuf": 6600
+    },
+    "st-gotthard-spa-wellness": {
+      "template": "Felnőtt napijegy {ár} Ft, kiemelt időszakban 6 000 Ft.",
+      "reviewedHuf": 5700
+    },
+    "varkertfurdo": {
+      "template": "Teljes árú egész napos belépőjegy {ár} Ft. A pápai lakosok kedvezményes jegye külön kategória."
+    },
+    "lenti-termalfurdo-szent-gyorgy": {
+      "template": "Egész napos felnőtt fürdőbelépő normál időszakban {ár} Ft (18 év felett, általános ár)."
+    },
+    "zalakarosi-furdo-granit": {
+      "template": "Felnőtt napijegy a fedett- és élményfürdőbe december 17-ig {ár} Ft, kiemelt időszakban 7 400 Ft. Péntek, szombat, vasárnap, a tanévközi szünetek, hosszú hétvégék és ünnepnapok kiemeltek. December 18-tól az új árak 6 900 és 7 630 Ft.",
+      "reviewedHuf": 6700
+    },
+    "kehida-termal-gyogyfurdo": {
+      "template": "Felnőtt egész napos alapjegy szezonon kívül {ár} Ft, kiemelt időszakban 6 400 Ft.",
+      "reviewedHuf": 5600
+    }
+  }
+}

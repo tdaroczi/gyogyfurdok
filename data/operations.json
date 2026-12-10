@@ -1,0 +1,2088 @@
+{
+  "checkedAt": "2026-12-10T07:53:37Z",
+  "records": {
+    "kalocsa-csajda-uszoda-es-gyogyfurdo": {
+      "price": {
+        "verifiedAt": null,
+        "value": null,
+        "sourceUrl": "https://www.kalocsavagyon.hu/arlista/",
+        "fetchedAt": "2026-12-10T07:53:37Z",
+        "status": "uncertain",
+        "note": "A jegytípus és az érvényes tarifa nem igazolt. Kézi ellenőrzés szükséges.",
+        "attemptedAt": "2026-12-10T07:53:37Z"
+      },
+      "hours": {
+        "verifiedAt": null,
+        "value": null,
+        "sourceUrl": "https://www.kalocsavagyon.hu/termekeink-szolgaltatasaink/uszoda/",
+        "fetchedAt": "2026-12-10T07:53:37Z",
+        "requestedUrl": "https://www.kalocsavagyon.hu/termekeink-szolgaltatasaink/uszoda",
+        "status": "uncertain",
+        "note": "A látogatható fürdőrész teljes, érvényes nyitvatartása nem igazolt. Kézi ellenőrzés szükséges.",
+        "attemptedAt": "2026-12-10T07:53:37Z"
+      }
+    },
+    "kecskemeti-furdo": {
+      "price": {
+        "verifiedAt": "2026-12-10T07:53:37Z",
+        "value": "A 18 év felettiek teljes árú napijegye 4 700 Ft. A versenyuszodába, az élményfürdőbe és a termálfürdőbe érvényes. A szauna és a szabadtéri strand külön kiegészítő jeggyel látogatható.",
+        "sourceUrl": "https://kecskemetifurdo.hu/arak/belepojegyek/",
+        "fetchedAt": "2026-12-10T07:53:37Z",
+        "verifiedSourceUrl": "https://kecskemetifurdo.hu/arak/belepojegyek/",
+        "amountHuf": 4700,
+        "status": "verified",
+        "note": "Az üzemeltető forrása megerősíti a feltüntetett díjat vagy jegyváltási feltételeket.",
+        "attemptedAt": "2026-12-10T07:53:37Z"
+      },
+      "hours": {
+        "verifiedAt": "2026-12-10T07:53:37Z",
+        "value": "Versenyuszoda, gyógymedencék és élményfürdő mindennap 6:00–20:30.",
+        "verifiedSourceUrl": "https://kecskemetifurdo.hu/nyitvatartas/1857-2/",
+        "sourceUrl": "https://kecskemetifurdo.hu/nyitvatartas/1857-2/",
+        "fetchedAt": "2026-12-10T07:53:37Z",
+        "sourceFingerprint": "3ed0998030e1ecd86e53",
+        "status": "verified",
+        "note": "Az üzemeltető forrásában az érintett fürdőrész és a nyitvatartás azonosítható.",
+        "attemptedAt": "2026-12-10T07:53:37Z"
+      }
+    },
+    "korhaz-rendelointezet-gyogyfurdo": {
+      "price": {
+        "verifiedAt": null,
+        "value": null,
+        "sourceUrl": "https://www.kkfhaza-korhaz.hu",
+        "fetchedAt": null,
+        "status": "unavailable",
+        "note": "A forrás nem olvasható: A webhely titkosított kapcsolata nem hitelesíthető.",
+        "attemptedAt": "2026-12-10T07:53:37Z"
+      },
+      "hours": {
+        "verifiedAt": null,
+        "value": null,
+        "sourceUrl": "https://www.kkfhaza-korhaz.hu",
+        "fetchedAt": null,
+        "status": "unavailable",
+        "note": "A forrás nem olvasható: A webhely titkosított kapcsolata nem hitelesíthető.",
+        "attemptedAt": "2026-12-10T07:53:37Z"
+      }
+    },
+    "halasthermal-gyogyfurdo": {
+      "price": {
+        "verifiedAt": "2026-12-10T07:53:37Z",
+        "value": "A felnőtt napijegy 2 600 Ft, a szauna és a gőzkabin használatával. A pénteki és szombati éjszakai fürdőzésre külön jegy váltható.",
+        "sourceUrl": "https://halasthermal.hu/arak/",
+        "fetchedAt": "2026-12-10T07:53:37Z",
+        "verifiedSourceUrl": "https://halasthermal.hu/arak/",
+        "amountHuf": 2600,
+        "status": "verified",
+        "note": "Az üzemeltető forrása megerősíti a feltüntetett díjat vagy jegyváltási feltételeket.",
+        "attemptedAt": "2026-12-10T07:53:37Z"
+      },
+      "hours": {
+        "verifiedAt": "2026-12-10T07:53:37Z",
+        "value": "Hétfőtől csütörtökig és vasárnap 6:00–21:00. Pénteken és szombaton 6:00–20:00, az éjszakai fürdőzés 20:30–23:00.",
+        "sourceUrl": "https://halasthermal.hu/arak/",
+        "fetchedAt": "2026-12-10T07:53:37Z",
+        "verifiedSourceUrl": "https://halasthermal.hu/arak/",
+        "status": "verified",
+        "note": "Az üzemeltető forrásában az érintett fürdőrész és a nyitvatartás azonosítható.",
+        "attemptedAt": "2026-12-10T07:53:37Z"
+      }
+    },
+    "jonathermal-gyogy-es-elmenyfurdo": {
+      "price": {
+        "verifiedAt": "2026-12-10T07:53:37Z",
+        "value": "Felnőtt napijegy az utószezonban 4 500 Ft.",
+        "verifiedSourceUrl": "https://jonathermal.hu/furdobelepok/",
+        "sourceUrl": "https://jonathermal.hu/furdobelepok/",
+        "fetchedAt": "2026-12-10T07:53:37Z",
+        "sourceFingerprint": "628fa8c03a8632690557",
+        "amountHuf": 4500,
+        "validThrough": "2026-12-31",
+        "status": "verified",
+        "note": "Az üzemeltető forrása megerősíti a feltüntetett díjat vagy jegyváltási feltételeket.",
+        "attemptedAt": "2026-12-10T07:53:37Z"
+      },
+      "hours": {
+        "verifiedAt": "2026-12-10T07:53:37Z",
+        "value": "A gyógyfürdő egész évben 9:00–19:00.",
+        "verifiedSourceUrl": "https://jonathermal.hu/nyitva-tartas/",
+        "sourceUrl": "https://jonathermal.hu/nyitva-tartas/",
+        "fetchedAt": "2026-12-10T07:53:37Z",
+        "sourceFingerprint": "0b5f5c1d039107c17647",
+        "status": "verified",
+        "note": "Az üzemeltető forrásában az érintett fürdőrész és a nyitvatartás azonosítható.",
+        "attemptedAt": "2026-12-10T07:53:37Z"
+      }
+    },
+    "barack-thermal-resort": {
+      "price": {
+        "verifiedAt": "2026-12-10T07:53:37Z",
+        "value": "Felnőtt napijegy 4 900 Ft.",
+        "verifiedSourceUrl": "https://barackresort.hu/jegyarak",
+        "sourceUrl": "https://barackresort.hu/jegyarak",
+        "fetchedAt": "2026-12-10T07:53:37Z",
+        "sourceFingerprint": "6022cc13d88360d56607",
+        "amountHuf": 4900,
+        "status": "verified",
+        "note": "Az üzemeltető forrása megerősíti a feltüntetett díjat vagy jegyváltási feltételeket.",
+        "attemptedAt": "2026-12-10T07:53:37Z"
+      },
+      "hours": {
+        "verifiedAt": "2026-12-10T07:53:37Z",
+        "value": "Gyógy- és élményfürdő vasárnaptól csütörtökig 9:00–20:00, pénteken és szombaton 9:00–22:00.",
+        "verifiedSourceUrl": "https://barackresort.hu/nyitvatartas",
+        "sourceUrl": "https://barackresort.hu/nyitvatartas",
+        "fetchedAt": "2026-12-10T07:53:37Z",
+        "sourceFingerprint": "8fd85318dfd78991ace7",
+        "status": "verified",
+        "note": "Az üzemeltető forrásában az érintett fürdőrész és a nyitvatartás azonosítható.",
+        "attemptedAt": "2026-12-10T07:53:37Z"
+      }
+    },
+    "hullam-uszoda-strand-es-gyogyfurdo": {
+      "price": {
+        "verifiedAt": "2026-12-10T07:53:37Z",
+        "value": "A teljes árú uszoda- vagy strandbelépő 2 500 Ft. A strandszezonban a két részlegre együtt érvényes kombinált belépő 3 600 Ft.",
+        "sourceUrl": "https://www.psnzrt.hu/wp-content/uploads/2026/08/Hullamfurdo-arlista_2026_08.pdf",
+        "fetchedAt": "2026-12-10T07:53:37Z",
+        "verifiedSourceUrl": "https://www.psnzrt.hu/wp-content/uploads/2026/08/Hullamfurdo-arlista_2026_08.pdf",
+        "amountHuf": 2500,
+        "status": "verified",
+        "note": "Az üzemeltető forrása megerősíti a feltüntetett díjat vagy jegyváltási feltételeket.",
+        "attemptedAt": "2026-12-10T07:53:37Z"
+      },
+      "hours": {
+        "verifiedAt": "2026-12-10T07:53:37Z",
+        "value": "Az uszoda általában 6:00–21:30 között látogatható. December 12-én versenyek miatt részleges korlátozások lesznek. Az 50 méteres medence december 18-án 21:30-tól január 4-én 6:00-ig zárva. December 24–26-án, december 31-én és január 1-jén az egész létesítmény zárva tart.",
+        "sourceUrl": "https://www.psnzrt.hu/abay-nemes-oszkar-sportuszoda/",
+        "fetchedAt": "2026-12-10T07:53:37Z",
+        "sourceFingerprint": "093a6eb47121bfbf7c4e",
+        "verifiedSourceUrl": "https://www.psnzrt.hu/abay-nemes-oszkar-sportuszoda/",
+        "validThrough": "2027-01-03",
+        "status": "verified",
+        "note": "Az üzemeltető forrásában az érintett fürdőrész és a nyitvatartás azonosítható.",
+        "attemptedAt": "2026-12-10T07:53:37Z"
+      }
+    },
+    "eva-gyogyhaz": {
+      "price": {
+        "verifiedAt": null,
+        "value": null,
+        "sourceUrl": null,
+        "fetchedAt": null,
+        "status": "missing_source",
+        "note": "Nincs azonosított üzemeltetői forrás.",
+        "attemptedAt": "2026-12-10T07:53:37Z"
+      },
+      "hours": {
+        "verifiedAt": null,
+        "value": null,
+        "sourceUrl": null,
+        "fetchedAt": null,
+        "status": "missing_source",
+        "note": "Nincs azonosított üzemeltetői forrás.",
+        "attemptedAt": "2026-12-10T07:53:37Z"
+      }
+    },
+    "barathegyi-gyogyhaz-gyogyfurdo": {
+      "price": {
+        "verifiedAt": null,
+        "value": null,
+        "sourceUrl": "https://barathegyigyogyhaz.hu/",
+        "fetchedAt": "2026-12-10T07:53:37Z",
+        "requestedUrl": "https://barathegyigyogyhaz.hu",
+        "status": "uncertain",
+        "note": "A jegytípus és az érvényes tarifa nem igazolt. Kézi ellenőrzés szükséges.",
+        "attemptedAt": "2026-12-10T07:53:37Z"
+      },
+      "hours": {
+        "verifiedAt": null,
+        "value": null,
+        "sourceUrl": "https://barathegyigyogyhaz.hu/",
+        "fetchedAt": "2026-12-10T07:53:37Z",
+        "requestedUrl": "https://barathegyigyogyhaz.hu",
+        "status": "uncertain",
+        "note": "A látogatható fürdőrész teljes, érvényes nyitvatartása nem igazolt. Kézi ellenőrzés szükséges.",
+        "attemptedAt": "2026-12-10T07:53:37Z"
+      }
+    },
+    "harkanyi-gyogy-es-strandfurdo": {
+      "price": {
+        "verifiedAt": "2026-12-10T07:53:37Z",
+        "value": "Felnőtt napijegy normál időszakban 7 500 Ft, kiemelt időszakban 8 000 Ft.",
+        "verifiedSourceUrl": "https://harkanyfurdo.hu/menu/arak/gyogyfurdo-arak2026",
+        "sourceUrl": "https://harkanyfurdo.hu/menu/arak/gyogyfurdo-arak2026",
+        "fetchedAt": "2026-12-10T07:53:37Z",
+        "sourceFingerprint": "6f54a2288a7dbe9f7a7b",
+        "validThrough": "2026-12-31",
+        "status": "verified",
+        "note": "Az üzemeltető forrása megerősíti a feltüntetett díjat vagy jegyváltási feltételeket.",
+        "attemptedAt": "2026-12-10T07:53:37Z"
+      },
+      "hours": {
+        "verifiedAt": "2026-12-10T07:53:37Z",
+        "value": "Gyógyfürdő 10:00–18:00.",
+        "verifiedSourceUrl": "https://harkanyfurdo.hu/nyitvatartas",
+        "sourceUrl": "https://harkanyfurdo.hu/nyitvatartas",
+        "fetchedAt": "2026-12-10T07:53:37Z",
+        "sourceFingerprint": "64064c367b3d1a8d6e1b",
+        "status": "verified",
+        "note": "Az üzemeltető forrásában az érintett fürdőrész és a nyitvatartás azonosítható.",
+        "attemptedAt": "2026-12-10T07:53:37Z"
+      }
+    },
+    "termal-rehabilitacios-centrum": {
+      "price": {
+        "verifiedAt": null,
+        "value": null,
+        "sourceUrl": "https://kk.pte.hu/hu/korhazi-betegellato-egysegek/harkanyi-termal-rehabilitacios",
+        "fetchedAt": "2026-12-10T07:53:37Z",
+        "requestedUrl": "https://kk.pte.hu/hu/klinikai-kozpont-betegellato-egysegek/korhazi-betegellato-egysegek/harkanyi-termal-rehabilitacios",
+        "status": "uncertain",
+        "note": "A jegytípus és az érvényes tarifa nem igazolt. Kézi ellenőrzés szükséges.",
+        "attemptedAt": "2026-12-10T07:53:37Z"
+      },
+      "hours": {
+        "verifiedAt": null,
+        "value": null,
+        "sourceUrl": "https://kk.pte.hu/hu/korhazi-betegellato-egysegek/harkanyi-termal-rehabilitacios",
+        "fetchedAt": "2026-12-10T07:53:37Z",
+        "sourceFingerprint": "0cf7d7596e80d29fd692",
+        "requestedUrl": "https://kk.pte.hu/hu/klinikai-kozpont-betegellato-egysegek/korhazi-betegellato-egysegek/harkanyi-termal-rehabilitacios",
+        "status": "uncertain",
+        "note": "A látogatható fürdőrész teljes, érvényes nyitvatartása nem igazolt. Kézi ellenőrzés szükséges.",
+        "attemptedAt": "2026-12-10T07:53:37Z"
+      }
+    },
+    "szigetvari-gyogyfurdo": {
+      "price": {
+        "verifiedAt": "2026-12-10T07:53:37Z",
+        "value": "Felnőtt egész napos medencejegy 4 250 Ft.",
+        "verifiedSourceUrl": "https://www.szigetvarigyogyfurdo.hu/gyogyfurdo-arak",
+        "sourceUrl": "https://www.szigetvarigyogyfurdo.hu/gyogyfurdo-arak",
+        "fetchedAt": "2026-12-10T07:53:37Z",
+        "sourceFingerprint": "75c471720a47a955fec1",
+        "amountHuf": 4250,
+        "status": "verified",
+        "note": "Az üzemeltető forrása megerősíti a feltüntetett díjat vagy jegyváltási feltételeket.",
+        "attemptedAt": "2026-12-10T07:53:37Z"
+      },
+      "hours": {
+        "verifiedAt": "2026-12-10T07:53:37Z",
+        "value": "Gyógyfürdő alapnyitvatartása mindennap 9:00–18:00; 2026. december 24–25-én zárva.",
+        "verifiedSourceUrl": "https://www.szigetvarigyogyfurdo.hu/gyogyfurdo-arak",
+        "sourceUrl": "https://www.szigetvarigyogyfurdo.hu/gyogyfurdo-arak",
+        "fetchedAt": "2026-12-10T07:53:37Z",
+        "sourceFingerprint": "1b5b1f76eafc50f6bf83",
+        "validThrough": "2026-12-31",
+        "status": "verified",
+        "note": "Az üzemeltető forrásában az érintett fürdőrész és a nyitvatartás azonosítható.",
+        "attemptedAt": "2026-12-10T07:53:37Z"
+      }
+    },
+    "arpad-gyogy-es-strandfurdo": {
+      "price": {
+        "verifiedAt": "2026-12-10",
+        "value": "Teljes árú felnőtt napijegy 3 000 Ft.",
+        "verifiedSourceUrl": "https://arpadfurdo.hu/arak",
+        "amountHuf": 3000,
+        "verificationMethod": "manual",
+        "sourceUrl": "https://arpadfurdo.hu/arak",
+        "attemptedAt": "2026-12-10T07:57:38Z",
+        "fetchedAt": null,
+        "status": "unavailable",
+        "note": "A forrás nem olvasható: A forrás nem adott olvasható üzemeltetői adatlapot. Az utolsó értéket az üzemeltető honlapján kézzel ellenőriztük."
+      },
+      "hours": {
+        "verifiedAt": "2026-12-10T07:57:38Z",
+        "value": "A fürdő hétfőtől vasárnapig 6:00–20:00 között tart nyitva.",
+        "verifiedSourceUrl": "https://visitbekescsaba.com/hu/l/arpad-gyogy-es-strandfurdo",
+        "sourceUrl": "https://visitbekescsaba.com/hu/l/arpad-gyogy-es-strandfurdo",
+        "attemptedAt": "2026-12-10T07:57:38Z",
+        "fetchedAt": "2026-12-10T07:57:38Z",
+        "sourceFingerprint": "1def300907be6421d365",
+        "status": "verified",
+        "note": "Az üzemeltető forrásában az érintett fürdőrész és a nyitvatartás azonosítható."
+      }
+    },
+    "gyulai-varfurdo": {
+      "price": {
+        "verifiedAt": "2026-12-10T07:53:37Z",
+        "value": "Felnőtt napijegy a gyógy- és strandfürdőbe, valamint az uszodákba 5 300 Ft.",
+        "verifiedSourceUrl": "https://varfurdo.hu/gyulai-varfurdo-arak-m218",
+        "sourceUrl": "https://varfurdo.hu/gyulai-varfurdo-arak-m218",
+        "fetchedAt": "2026-12-10T07:53:37Z",
+        "sourceFingerprint": "6d600034fd85a103c7f4",
+        "amountHuf": 5300,
+        "validThrough": "2026-12-18",
+        "status": "verified",
+        "note": "Az üzemeltető forrása megerősíti a feltüntetett díjat vagy jegyváltási feltételeket.",
+        "attemptedAt": "2026-12-10T07:53:37Z"
+      },
+      "hours": {
+        "verifiedAt": "2026-12-10T07:53:37Z",
+        "value": "Gyógy- és strandfürdő alapnyitvatartása 8:00–19:00; ünnepnapokra külön rend érvényes.",
+        "verifiedSourceUrl": "https://varfurdo.hu/gyulai-varfurdo-nyitvatartas-m230",
+        "sourceUrl": "https://varfurdo.hu/gyulai-varfurdo-nyitvatartas-m230",
+        "fetchedAt": "2026-12-10T07:53:37Z",
+        "sourceFingerprint": "f43bb17912dedb4c2538",
+        "status": "verified",
+        "note": "Az üzemeltető forrásában az érintett fürdőrész és a nyitvatartás azonosítható.",
+        "attemptedAt": "2026-12-10T07:53:37Z"
+      }
+    },
+    "liget-gyogyfurdo": {
+      "price": {
+        "verifiedAt": "2026-12-10T07:53:37Z",
+        "value": "Felnőtt napijegy látogatóknak 3 400 Ft, helyi lakosoknak 2 400 Ft.",
+        "verifiedSourceUrl": "https://ligetfurdo.hu/arak/",
+        "sourceUrl": "https://ligetfurdo.hu/arak/",
+        "fetchedAt": "2026-12-10T07:53:37Z",
+        "amountHuf": 3400,
+        "status": "verified",
+        "note": "Az üzemeltető forrása megerősíti a feltüntetett díjat vagy jegyváltási feltételeket.",
+        "attemptedAt": "2026-12-10T07:53:37Z"
+      },
+      "hours": {
+        "verifiedAt": "2026-12-10T07:53:37Z",
+        "value": "Fürdő 9:30–20:00.",
+        "verifiedSourceUrl": "https://ligetfurdo.hu/",
+        "sourceUrl": "https://ligetfurdo.hu/",
+        "fetchedAt": "2026-12-10T07:53:37Z",
+        "sourceFingerprint": "d6f27dc256f49152d66d",
+        "requestedUrl": "https://ligetfurdo.hu",
+        "status": "verified",
+        "note": "Az üzemeltető forrásában az érintett fürdőrész és a nyitvatartás azonosítható.",
+        "attemptedAt": "2026-12-10T07:53:37Z"
+      }
+    },
+    "gyoparosfurdo-gyogy-es-elmenyfurdo": {
+      "price": {
+        "verifiedAt": "2026-12-10T07:53:37Z",
+        "value": "Felnőtt élményfürdő-napijegy a termálmedencékkel együtt 5 000 Ft.",
+        "verifiedSourceUrl": "https://gyoparosfurdo-oroshaza.hu/gyoparosfurdo/arak",
+        "sourceUrl": "https://gyoparosfurdo-oroshaza.hu/gyoparosfurdo/arak",
+        "fetchedAt": "2026-12-10T07:53:37Z",
+        "sourceFingerprint": "13840035a2e5af56c354",
+        "amountHuf": 5000,
+        "status": "verified",
+        "note": "Az üzemeltető forrása megerősíti a feltüntetett díjat vagy jegyváltási feltételeket.",
+        "attemptedAt": "2026-12-10T07:53:37Z"
+      },
+      "hours": {
+        "verifiedAt": "2026-12-10T07:53:37Z",
+        "value": "Élményfürdő hétfőtől vasárnapig 9:00–20:00.",
+        "verifiedSourceUrl": "https://gyoparosfurdo-oroshaza.hu/gyoparosfurdo/nyitvatartas",
+        "sourceUrl": "https://gyoparosfurdo-oroshaza.hu/gyoparosfurdo/nyitvatartas",
+        "fetchedAt": "2026-12-10T07:53:37Z",
+        "sourceFingerprint": "6f2f672f8eaac9ed1e9a",
+        "status": "verified",
+        "note": "Az üzemeltető forrásában az érintett fürdőrész és a nyitvatartás azonosítható.",
+        "attemptedAt": "2026-12-10T07:53:37Z"
+      }
+    },
+    "szent-klara-gyogyfurdo": {
+      "price": {
+        "verifiedAt": "2026-12-10T07:53:37Z",
+        "value": "Teljes árú napijegy nem szarvasi lakosoknak 3 200 Ft.",
+        "verifiedSourceUrl": "https://szarvasigyogyfurdo.hu/furdo-arak/",
+        "sourceUrl": "https://szarvasigyogyfurdo.hu/furdo-arak/",
+        "fetchedAt": "2026-12-10T07:53:37Z",
+        "sourceFingerprint": "c648aecb16a7f64582ab",
+        "amountHuf": 3200,
+        "status": "verified",
+        "note": "Az üzemeltető forrása megerősíti a feltüntetett díjat vagy jegyváltási feltételeket.",
+        "attemptedAt": "2026-12-10T07:53:37Z"
+      },
+      "hours": {
+        "verifiedAt": "2026-12-10T07:53:37Z",
+        "value": "Hétfő 14:00–20:00, kedd és csütörtök 6:30–20:00, szerda 8:00–21:00, péntek 8:00–22:00, szombat 10:00–21:00, vasárnap 10:00–20:00. Ünnepnapokon 10:00–20:00, december 25. és január 1. kivételével.",
+        "sourceUrl": "https://szarvasigyogyfurdo.hu/furdo-nyitvatartas/",
+        "fetchedAt": "2026-12-10T07:53:37Z",
+        "sourceFingerprint": "612e35eb9469c89bb0df",
+        "verifiedSourceUrl": "https://szarvasigyogyfurdo.hu/furdo-nyitvatartas/",
+        "status": "verified",
+        "note": "Az üzemeltető forrásában az érintett fürdőrész és a nyitvatartás azonosítható.",
+        "attemptedAt": "2026-12-10T07:53:37Z"
+      }
+    },
+    "bekesi-gyogyaszati-kozpont": {
+      "price": {
+        "verifiedAt": "2026-12-10T07:53:37Z",
+        "value": "Felnőtt fürdőbelépő beutaló nélkül 2 650 Ft, békési lakcímkártyával 2 300 Ft.",
+        "verifiedSourceUrl": "https://bekesirendelo.hu/arak/",
+        "sourceUrl": "https://bekesirendelo.hu/arak/",
+        "fetchedAt": "2026-12-10T07:53:37Z",
+        "amountHuf": 2650,
+        "status": "verified",
+        "note": "Az üzemeltető forrása megerősíti a feltüntetett díjat vagy jegyváltási feltételeket.",
+        "attemptedAt": "2026-12-10T07:53:37Z"
+      },
+      "hours": {
+        "verifiedAt": "2026-12-10T07:53:37Z",
+        "value": "Hétfőn, kedden és csütörtökön 7:00–15:00, szerdán és pénteken 7:00–20:00, hétvégén 10:00–20:00.",
+        "verifiedSourceUrl": "https://bekesirendelo.hu/nyitvatartas/",
+        "sourceUrl": "https://bekesirendelo.hu/nyitvatartas/",
+        "fetchedAt": "2026-12-10T07:53:37Z",
+        "sourceFingerprint": "8ac1292f41e7b657df6b",
+        "status": "verified",
+        "note": "Az üzemeltető forrásában az érintett fürdőrész és a nyitvatartás azonosítható.",
+        "attemptedAt": "2026-12-10T07:53:37Z"
+      }
+    },
+    "zsory-gyogy-es-strandfurdo": {
+      "price": {
+        "verifiedAt": "2026-12-10T07:53:37Z",
+        "value": "A teljes árú felnőtt belépőjegy 5 200 Ft.",
+        "sourceUrl": "https://zsory-furdo.hu/evcms_medias/upload/images/arjegyzek-2026.pdf",
+        "fetchedAt": "2026-12-10T07:53:37Z",
+        "sourceFingerprint": "68abe9d58a887d46513d",
+        "verifiedSourceUrl": "https://zsory-furdo.hu/evcms_medias/upload/images/arjegyzek-2026.pdf",
+        "amountHuf": 5200,
+        "status": "verified",
+        "note": "Az üzemeltető forrása megerősíti a feltüntetett díjat vagy jegyváltási feltételeket.",
+        "attemptedAt": "2026-12-10T07:53:37Z"
+      },
+      "hours": {
+        "verifiedAt": "2026-12-10T07:53:37Z",
+        "value": "A fedett gyógyfürdő és a nyitva tartó szabadtéri medencék szombaton 8:30–19:00, a többi napon 8:30–18:00 között látogathatók. A fedett élményfürdő és az uszoda 10:00-kor nyit, és ugyanakkor zár.",
+        "sourceUrl": "https://zsory-furdo.hu/nyitvatartas/",
+        "fetchedAt": "2026-12-10T07:53:37Z",
+        "verifiedSourceUrl": "https://zsory-furdo.hu/nyitvatartas/",
+        "status": "verified",
+        "note": "Az üzemeltető forrásában az érintett fürdőrész és a nyitvatartás azonosítható.",
+        "attemptedAt": "2026-12-10T07:53:37Z"
+      }
+    },
+    "barlang-es-gyogyfurdo-ellipsum": {
+      "price": {
+        "verifiedAt": "2026-12-10T07:53:37Z",
+        "value": "Egész napos felnőtt fürdőbelépő 8 500 Ft.",
+        "verifiedSourceUrl": "https://barlangfurdo.hu/jegyek",
+        "sourceUrl": "https://barlangfurdo.hu/jegyek",
+        "fetchedAt": "2026-12-10T07:53:37Z",
+        "sourceFingerprint": "184881335456069c6f4a",
+        "amountHuf": 8500,
+        "status": "verified",
+        "note": "Az üzemeltető forrása megerősíti a feltüntetett díjat vagy jegyváltási feltételeket.",
+        "attemptedAt": "2026-12-10T07:53:37Z"
+      },
+      "hours": {
+        "verifiedAt": "2026-12-10T07:53:37Z",
+        "value": "Barlangfürdő mindennap 9:00–19:00.",
+        "verifiedSourceUrl": "https://barlangfurdo.hu/nyitvatartas",
+        "sourceUrl": "https://barlangfurdo.hu/nyitvatartas",
+        "fetchedAt": "2026-12-10T07:53:37Z",
+        "sourceFingerprint": "fbb1370179b69321f620",
+        "status": "verified",
+        "note": "Az üzemeltető forrásában az érintett fürdőrész és a nyitvatartás azonosítható.",
+        "attemptedAt": "2026-12-10T07:53:37Z"
+      }
+    },
+    "gyogyfurdo-tiszaujvaros": {
+      "price": {
+        "verifiedAt": "2026-12-10T07:53:37Z",
+        "value": "Szezonon kívüli felnőtt napijegy 5 800 Ft.",
+        "verifiedSourceUrl": "https://termal.tiszaujvaros.hu/hu/araink",
+        "sourceUrl": "https://termal.tiszaujvaros.hu/hu/araink",
+        "fetchedAt": "2026-12-10T07:53:37Z",
+        "sourceFingerprint": "d056eacbd4dfe5e3d28f",
+        "amountHuf": 5800,
+        "status": "verified",
+        "note": "Az üzemeltető forrása megerősíti a feltüntetett díjat vagy jegyváltási feltételeket.",
+        "attemptedAt": "2026-12-10T07:53:37Z"
+      },
+      "hours": {
+        "verifiedAt": "2026-12-10T07:53:37Z",
+        "value": "A gyógyfürdő alapnyitvatartása 9:30–20:00. December 24-én zárva, január 1-jén 13:00–20:00.",
+        "verifiedSourceUrl": "https://termal.tiszaujvaros.hu/hu/nyitvatartas",
+        "sourceUrl": "https://termal.tiszaujvaros.hu/hu/nyitvatartas",
+        "fetchedAt": "2026-12-10T07:53:37Z",
+        "validThrough": "2027-01-01",
+        "status": "verified",
+        "note": "Az üzemeltető forrásában az érintett fürdőrész és a nyitvatartás azonosítható.",
+        "attemptedAt": "2026-12-10T07:53:37Z"
+      }
+    },
+    "bogacsi-gyogy-es-strandfurdo": {
+      "price": {
+        "verifiedAt": "2026-12-10T07:53:37Z",
+        "value": "Felnőtt kültéri napijegy 4 000 Ft hétköznap és hétvégén.",
+        "verifiedSourceUrl": "https://bogacsigyogyfurdo.hu/araink/furdobelepok.html",
+        "sourceUrl": "https://bogacsigyogyfurdo.hu/araink/furdobelepok.html",
+        "fetchedAt": "2026-12-10T07:53:37Z",
+        "amountHuf": 4000,
+        "validThrough": "2026-12-31",
+        "status": "verified",
+        "note": "Az üzemeltető forrása megerősíti a feltüntetett díjat vagy jegyváltási feltételeket.",
+        "attemptedAt": "2026-12-10T07:53:37Z"
+      },
+      "hours": {
+        "verifiedAt": "2026-12-10T07:53:37Z",
+        "value": "A fürdő hétfőtől csütörtökig és vasárnap 9:00–17:00, pénteken és szombaton 9:00–19:00. A pénztárak és a részlegek rendje eltér.",
+        "verifiedSourceUrl": "https://bogacsigyogyfurdo.hu/nyitvatartas-terkep.html",
+        "sourceUrl": "https://bogacsigyogyfurdo.hu/nyitvatartas-terkep.html",
+        "fetchedAt": "2026-12-10T07:53:37Z",
+        "validThrough": "2027-04-30",
+        "status": "verified",
+        "note": "Az üzemeltető forrásában az érintett fürdőrész és a nyitvatartás azonosítható.",
+        "attemptedAt": "2026-12-10T07:53:37Z"
+      }
+    },
+    "rudas-gyogyfurdo-es-uszoda": {
+      "price": {
+        "verifiedAt": "2026-12-10T07:53:37Z",
+        "value": "Felnőtt belépő minden zónába hétfőtől csütörtökig 12 000 Ft, péntektől vasárnapig 15 000 Ft, kiemelt időszakban 16 000 Ft.",
+        "verifiedSourceUrl": "https://www.rudasfurdo.hu/arak-2026",
+        "sourceUrl": "https://www.rudasfurdo.hu/arak-2026",
+        "fetchedAt": "2026-12-10T07:53:37Z",
+        "sourceFingerprint": "275bce40e709046ea07c",
+        "validThrough": "2026-12-17",
+        "status": "verified",
+        "note": "Az üzemeltető forrása megerősíti a feltüntetett díjat vagy jegyváltási feltételeket.",
+        "attemptedAt": "2026-12-10T07:53:37Z"
+      },
+      "hours": {
+        "verifiedAt": "2026-12-10T07:53:37Z",
+        "value": "A wellnessrészleg hétfőn 6:00–22:00, keddtől vasárnapig 6:00–20:00 között látogatható. December 24-én 6:00–13:00, december 25–26-án és január 1-jén 10:00–20:00, december 31-én 6:00–18:00 és 21:00–3:00 a fürdő nyitvatartása. December 14-től január 6-ig a törökfürdő mindennap koedukált.",
+        "sourceUrl": "https://www.rudasfurdo.hu/nyitvatartas",
+        "fetchedAt": "2026-12-10T07:53:37Z",
+        "sourceFingerprint": "f43ec6f6b2765407f405",
+        "verifiedSourceUrl": "https://www.rudasfurdo.hu/nyitvatartas",
+        "validThrough": "2027-01-06",
+        "status": "verified",
+        "note": "Az üzemeltető forrásában az érintett fürdőrész és a nyitvatartás azonosítható.",
+        "attemptedAt": "2026-12-10T07:53:37Z"
+      }
+    },
+    "racz-gyogyfurdo": {
+      "price": {
+        "verifiedAt": "2026-12-10T07:53:37Z",
+        "value": "A fürdő zárva tart, fürdőzésre napijegy nem váltható.",
+        "sourceUrl": "https://www.budapestgyogyfurdoi.hu/informaciok-a-rac-furdorol",
+        "fetchedAt": "2026-12-10T07:53:37Z",
+        "verifiedSourceUrl": "https://www.budapestgyogyfurdoi.hu/informaciok-a-rac-furdorol",
+        "status": "verified",
+        "note": "Az üzemeltető forrása megerősíti a feltüntetett díjat vagy jegyváltási feltételeket.",
+        "attemptedAt": "2026-12-10T07:53:37Z"
+      },
+      "hours": {
+        "verifiedAt": "2026-12-10T07:53:37Z",
+        "value": "A Rác fürdő zárva tart.",
+        "sourceUrl": "https://www.budapestgyogyfurdoi.hu/informaciok-a-rac-furdorol",
+        "fetchedAt": "2026-12-10T07:53:37Z",
+        "verifiedSourceUrl": "https://www.budapestgyogyfurdoi.hu/informaciok-a-rac-furdorol",
+        "status": "verified",
+        "note": "Az üzemeltető forrásában az érintett fürdőrész és a nyitvatartás azonosítható.",
+        "attemptedAt": "2026-12-10T07:53:37Z"
+      }
+    },
+    "szt-lukacs-gyogyfurdo": {
+      "price": {
+        "verifiedAt": "2026-12-10T07:53:37Z",
+        "value": "Felnőtt belépő hétfőtől csütörtökig 7 000 Ft, péntektől vasárnapig 8 000 Ft.",
+        "verifiedSourceUrl": "https://www.lukacsfurdo.hu/arak-2026",
+        "sourceUrl": "https://www.lukacsfurdo.hu/arak-2026",
+        "fetchedAt": "2026-12-10T07:53:37Z",
+        "sourceFingerprint": "afa61c54627f819822f4",
+        "validThrough": "2026-12-17",
+        "status": "verified",
+        "note": "Az üzemeltető forrása megerősíti a feltüntetett díjat vagy jegyváltási feltételeket.",
+        "attemptedAt": "2026-12-10T07:53:37Z"
+      },
+      "hours": {
+        "verifiedAt": "2026-12-10T07:53:37Z",
+        "value": "Alapnyitvatartás kedden 7:00–22:00, a többi napon 7:00–19:00. Ünnepi kivételek a forrásban.",
+        "verifiedSourceUrl": "https://www.lukacsfurdo.hu/nyitvatartas",
+        "sourceUrl": "https://www.lukacsfurdo.hu/nyitvatartas",
+        "fetchedAt": "2026-12-10T07:53:37Z",
+        "sourceFingerprint": "cf00423b0fcf75ddd33f",
+        "status": "verified",
+        "note": "Az üzemeltető forrásában az érintett fürdőrész és a nyitvatartás azonosítható.",
+        "attemptedAt": "2026-12-10T07:53:37Z"
+      }
+    },
+    "kiraly-gyogyfurdo": {
+      "price": {
+        "verifiedAt": "2026-12-10T07:56:34Z",
+        "value": "A fürdő határozatlan ideig zárva tart, fürdőzésre napijegy nem váltható.",
+        "sourceUrl": "https://www.kiralyfurdo.hu/",
+        "attemptedAt": "2026-12-10T07:56:34Z",
+        "fetchedAt": "2026-12-10T07:56:34Z",
+        "requestedUrl": "https://www.kiralyfurdo.hu",
+        "verifiedSourceUrl": "https://www.kiralyfurdo.hu/",
+        "status": "verified",
+        "note": "Az üzemeltető forrása megerősíti a feltüntetett díjat vagy jegyváltási feltételeket."
+      },
+      "hours": {
+        "verifiedAt": "2026-12-10T07:56:34Z",
+        "value": "A fürdő határozatlan ideig zárva tart.",
+        "verifiedSourceUrl": "https://www.kiralyfurdo.hu/",
+        "sourceUrl": "https://www.kiralyfurdo.hu/",
+        "attemptedAt": "2026-12-10T07:56:34Z",
+        "fetchedAt": "2026-12-10T07:56:34Z",
+        "requestedUrl": "https://www.kiralyfurdo.hu",
+        "status": "verified",
+        "note": "Az üzemeltető forrásában az érintett fürdőrész és a nyitvatartás azonosítható."
+      }
+    },
+    "dandar-gyogyfurdo": {
+      "price": {
+        "verifiedAt": "2026-12-10T07:53:37Z",
+        "value": "Felnőtt termálbelépő hétköznap 3 500 Ft, hétvégén és ünnepnapokon 4 000 Ft.",
+        "verifiedSourceUrl": "https://www.dandarfurdo.hu/arak-2026",
+        "sourceUrl": "https://www.dandarfurdo.hu/arak-2026",
+        "fetchedAt": "2026-12-10T07:53:37Z",
+        "sourceFingerprint": "5254913225c5737934ad",
+        "validThrough": "2026-12-17",
+        "status": "verified",
+        "note": "Az üzemeltető forrása megerősíti a feltüntetett díjat vagy jegyváltási feltételeket.",
+        "attemptedAt": "2026-12-10T07:53:37Z"
+      },
+      "hours": {
+        "verifiedAt": "2026-12-10T07:53:37Z",
+        "value": "Alapnyitvatartás csütörtökön 9:00–22:00, a többi napon 9:00–19:00. Ünnepi kivételek a forrásban.",
+        "verifiedSourceUrl": "https://www.dandarfurdo.hu/nyitvatartas",
+        "sourceUrl": "https://www.dandarfurdo.hu/nyitvatartas",
+        "fetchedAt": "2026-12-10T07:53:37Z",
+        "sourceFingerprint": "b6002cee081938ede295",
+        "status": "verified",
+        "note": "Az üzemeltető forrásában az érintett fürdőrész és a nyitvatartás azonosítható.",
+        "attemptedAt": "2026-12-10T07:53:37Z"
+      }
+    },
+    "gellert-gyogyfurdo": {
+      "price": {
+        "verifiedAt": "2026-12-10T07:56:34Z",
+        "value": "A zárva tartó Gellért fürdőbe napijegy nem váltható. Az üzemeltető 2028-ra várja az újranyitást.",
+        "sourceUrl": "https://www.gellertfurdo.hu/nyitvatartas",
+        "attemptedAt": "2026-12-10T07:56:34Z",
+        "fetchedAt": "2026-12-10T07:56:34Z",
+        "verifiedSourceUrl": "https://www.gellertfurdo.hu/nyitvatartas",
+        "status": "verified",
+        "note": "Az üzemeltető forrása megerősíti a feltüntetett díjat vagy jegyváltási feltételeket."
+      },
+      "hours": {
+        "verifiedAt": "2026-12-10T07:56:34Z",
+        "value": "A fürdő felújítás miatt zárva; az üzemeltető 2028-ra várja a nyitást.",
+        "verifiedSourceUrl": "https://www.gellertfurdo.hu/nyitvatartas",
+        "sourceUrl": "https://www.gellertfurdo.hu/nyitvatartas",
+        "attemptedAt": "2026-12-10T07:56:34Z",
+        "fetchedAt": "2026-12-10T07:56:34Z",
+        "status": "verified",
+        "note": "Az üzemeltető forrásában az érintett fürdőrész és a nyitvatartás azonosítható."
+      }
+    },
+    "szechenyi-gyogyfurdo": {
+      "price": {
+        "verifiedAt": "2026-12-10T07:53:37Z",
+        "value": "Szekrényes belépő hétfőtől csütörtökig 13 200 Ft, pénteken és hétvégén 14 800 Ft, kiemelt időszakban 15 800 Ft.",
+        "verifiedSourceUrl": "https://www.szechenyifurdo.hu/arak-2026",
+        "sourceUrl": "https://www.szechenyifurdo.hu/arak-2026",
+        "fetchedAt": "2026-12-10T07:53:37Z",
+        "sourceFingerprint": "7c2d5d71b02ec53c3875",
+        "validThrough": "2026-12-17",
+        "status": "verified",
+        "note": "Az üzemeltető forrása megerősíti a feltüntetett díjat vagy jegyváltási feltételeket.",
+        "attemptedAt": "2026-12-10T07:53:37Z"
+      },
+      "hours": {
+        "verifiedAt": "2026-12-10T07:53:37Z",
+        "value": "A fürdő alapnyitvatartása hétfőtől csütörtökig 7:00–20:00, pénteken 7:00–22:00, szombaton és vasárnap 8:00–20:00.",
+        "verifiedSourceUrl": "https://www.szechenyifurdo.hu/nyitvatartas",
+        "sourceUrl": "https://www.szechenyifurdo.hu/nyitvatartas",
+        "fetchedAt": "2026-12-10T07:53:37Z",
+        "sourceFingerprint": "3089c7a1802bd0aefe85",
+        "status": "verified",
+        "note": "Az üzemeltető forrásában az érintett fürdőrész és a nyitvatartás azonosítható.",
+        "attemptedAt": "2026-12-10T07:53:37Z"
+      }
+    },
+    "paskal-gyogy-es-strandfurdo": {
+      "price": {
+        "verifiedAt": "2026-12-10T07:53:37Z",
+        "value": "Felnőtt belépő hétköznap 4 700 Ft, hétvégén és ünnepnapon 5 700 Ft.",
+        "verifiedSourceUrl": "https://www.paskalfurdo.hu/arak-2026",
+        "sourceUrl": "https://www.paskalfurdo.hu/arak-2026",
+        "fetchedAt": "2026-12-10T07:53:37Z",
+        "sourceFingerprint": "0ed35ea9814b2884aa3d",
+        "validThrough": "2026-12-17",
+        "status": "verified",
+        "note": "Az üzemeltető forrása megerősíti a feltüntetett díjat vagy jegyváltási feltételeket.",
+        "attemptedAt": "2026-12-10T07:53:37Z"
+      },
+      "hours": {
+        "verifiedAt": "2026-12-10T07:53:37Z",
+        "value": "Alapnyitvatartás hétköznap 9:00–20:00, szombaton 8:00–20:00, vasárnap 8:00–22:00. Ünnepi kivételek a forrásban.",
+        "verifiedSourceUrl": "https://www.paskalfurdo.hu/nyitvatartas",
+        "sourceUrl": "https://www.paskalfurdo.hu/nyitvatartas",
+        "fetchedAt": "2026-12-10T07:53:37Z",
+        "sourceFingerprint": "db0eafd9de8b57209a56",
+        "status": "verified",
+        "note": "Az üzemeltető forrásában az érintett fürdőrész és a nyitvatartás azonosítható.",
+        "attemptedAt": "2026-12-10T07:53:37Z"
+      }
+    },
+    "varosi-gyogy-es-strandfurdo": {
+      "price": {
+        "verifiedAt": "2026-12-10T07:53:37Z",
+        "value": "Felnőtt napijegy 2 700 Ft.",
+        "sourceUrl": "https://csongradfurdo.hu/arak-akciok/",
+        "fetchedAt": "2026-12-10T07:53:37Z",
+        "verifiedSourceUrl": "https://csongradfurdo.hu/arak-akciok/",
+        "amountHuf": 2700,
+        "status": "verified",
+        "note": "Az üzemeltető forrása megerősíti a feltüntetett díjat vagy jegyváltási feltételeket.",
+        "attemptedAt": "2026-12-10T07:53:37Z"
+      },
+      "hours": {
+        "verifiedAt": "2026-12-10T07:53:37Z",
+        "value": "Hétfő–csütörtök 6:00–20:00, péntek 6:00–21:00, szombat és vasárnap 8:00–21:00. A gyógyászatnak és a szaunának külön nyitvatartása van.",
+        "sourceUrl": "https://csongradfurdo.hu/uj-nyitvatartas/",
+        "fetchedAt": "2026-12-10T07:53:37Z",
+        "verifiedSourceUrl": "https://csongradfurdo.hu/uj-nyitvatartas/",
+        "status": "verified",
+        "note": "Az üzemeltető forrásában az érintett fürdőrész és a nyitvatartás azonosítható.",
+        "attemptedAt": "2026-12-10T07:53:37Z"
+      }
+    },
+    "hagymatikum-gyogyfurdo": {
+      "price": {
+        "verifiedAt": "2026-12-10T07:53:37Z",
+        "value": "Teljes árú felnőtt napijegy (25–60 év) hétköznap 5 900 Ft, kiemelt időszakban 6 500 Ft.",
+        "verifiedSourceUrl": "https://hagymatikum.hu/jegyek/",
+        "sourceUrl": "https://hagymatikum.hu/jegyek/",
+        "fetchedAt": "2026-12-10T07:53:37Z",
+        "sourceFingerprint": "5146434ee8f41e1024d2",
+        "status": "verified",
+        "note": "Az üzemeltető forrása megerősíti a feltüntetett díjat vagy jegyváltási feltételeket.",
+        "attemptedAt": "2026-12-10T07:53:37Z"
+      },
+      "hours": {
+        "verifiedAt": "2026-12-10T07:53:37Z",
+        "value": "Általános nyitvatartás hétfőtől csütörtökig és vasárnap 9:00–20:00, pénteken és szombaton 9:00–22:00.",
+        "verifiedSourceUrl": "https://hagymatikum.hu/kapcsolat/",
+        "sourceUrl": "https://hagymatikum.hu/kapcsolat/",
+        "fetchedAt": "2026-12-10T07:53:37Z",
+        "sourceFingerprint": "d3c86a8cc1c1940583a6",
+        "status": "verified",
+        "note": "Az üzemeltető forrásában az érintett fürdőrész és a nyitvatartás azonosítható.",
+        "attemptedAt": "2026-12-10T07:53:37Z"
+      }
+    },
+    "szent-erzsebet-gyogyfurdo": {
+      "price": {
+        "verifiedAt": "2026-12-10T07:53:37Z",
+        "value": "Felnőtt napijegy szaunával normál időszakban 4 900 Ft, kiemelt időszakban 5 500 Ft.",
+        "verifiedSourceUrl": "https://erzsebetfurdo.morahalom.hu/hu/belepojegyek",
+        "sourceUrl": "https://erzsebetfurdo.morahalom.hu/hu/belepojegyek",
+        "fetchedAt": "2026-12-10T07:53:37Z",
+        "sourceFingerprint": "0fc92d6dc3bbac27ce05",
+        "status": "verified",
+        "note": "Az üzemeltető forrása megerősíti a feltüntetett díjat vagy jegyváltási feltételeket.",
+        "attemptedAt": "2026-12-10T07:53:37Z"
+      },
+      "hours": {
+        "verifiedAt": "2026-12-10T07:53:37Z",
+        "value": "Gyógyfürdő és szaunavilág hétfőtől szerdáig és vasárnap 8:00–20:00, csütörtöktől szombatig 8:00–22:00.",
+        "verifiedSourceUrl": "https://erzsebetfurdo.morahalom.hu/hu/furdo-nyitva-tartas",
+        "sourceUrl": "https://erzsebetfurdo.morahalom.hu/hu/furdo-nyitva-tartas",
+        "fetchedAt": "2026-12-10T07:53:37Z",
+        "status": "verified",
+        "note": "Az üzemeltető forrásában az érintett fürdőrész és a nyitvatartás azonosítható.",
+        "attemptedAt": "2026-12-10T07:53:37Z"
+      }
+    },
+    "anna-gyogy-termal-es-elmenyfurdo": {
+      "price": {
+        "verifiedAt": "2026-12-10T07:53:37Z",
+        "value": "Hétköznapi, egész napos termálbelépő 2 500 Ft.",
+        "verifiedSourceUrl": "https://www.szegedsport.hu/arak?letesitmeny=anna-furdo",
+        "sourceUrl": "https://www.szegedsport.hu/arak?letesitmeny=anna-furdo",
+        "fetchedAt": "2026-12-10T07:53:37Z",
+        "sourceFingerprint": "31c5b3e0039abe2d3770",
+        "amountHuf": 2500,
+        "status": "verified",
+        "note": "Az üzemeltető forrása megerősíti a feltüntetett díjat vagy jegyváltási feltételeket.",
+        "attemptedAt": "2026-12-10T07:53:37Z"
+      },
+      "hours": {
+        "verifiedAt": "2026-12-10T07:53:37Z",
+        "value": "A termálrészleg hétfőtől péntekig 6:00–20:00, hétvégén 7:15–19:00. Az ünnepi napokra külön rend érvényes.",
+        "sourceUrl": "https://www.szegedsport.hu/nyitvatartas?letesitmeny=anna-furdo",
+        "fetchedAt": "2026-12-10T07:53:37Z",
+        "sourceFingerprint": "f886c5ba9cd6086e67ed",
+        "verifiedSourceUrl": "https://www.szegedsport.hu/nyitvatartas?letesitmeny=anna-furdo",
+        "status": "verified",
+        "note": "Az üzemeltető forrásában az érintett fürdőrész és a nyitvatartás azonosítható.",
+        "attemptedAt": "2026-12-10T07:53:37Z"
+      }
+    },
+    "napfenyfurdo-aquapolis": {
+      "price": {
+        "verifiedAt": "2026-12-10T07:53:37Z",
+        "value": "Egész napos felnőtt belépő a hétfő–csütörtöki kedvezményes időszakban 5 700 Ft.",
+        "verifiedSourceUrl": "https://www.napfenyfurdoaquapolis.com/arak",
+        "sourceUrl": "https://www.napfenyfurdoaquapolis.com/arak",
+        "fetchedAt": "2026-12-10T07:53:37Z",
+        "sourceFingerprint": "ed930c77e4eafa863be2",
+        "amountHuf": 5700,
+        "status": "verified",
+        "note": "Az üzemeltető forrása megerősíti a feltüntetett díjat vagy jegyváltási feltételeket.",
+        "attemptedAt": "2026-12-10T07:53:37Z"
+      },
+      "hours": {
+        "verifiedAt": "2026-12-10T07:53:37Z",
+        "value": "Gyógymedencék hétfőtől csütörtökig 7:00–19:00, péntektől vasárnapig 7:00–20:00.",
+        "verifiedSourceUrl": "https://www.napfenyfurdoaquapolis.com/nyitvatartas",
+        "sourceUrl": "https://www.napfenyfurdoaquapolis.com/nyitvatartas",
+        "fetchedAt": "2026-12-10T07:53:37Z",
+        "sourceFingerprint": "2bced0bce0db162971b0",
+        "status": "verified",
+        "note": "Az üzemeltető forrásában az érintett fürdőrész és a nyitvatartás azonosítható.",
+        "attemptedAt": "2026-12-10T07:53:37Z"
+      }
+    },
+    "szentesi-gyogyfurdo": {
+      "price": {
+        "verifiedAt": null,
+        "value": null,
+        "sourceUrl": "https://www.szentes.hu/intezmenyek/egeszsegugyi/gyogyfurdo/",
+        "fetchedAt": "2026-12-10T07:53:37Z",
+        "status": "uncertain",
+        "note": "A jegytípus és az érvényes tarifa nem igazolt. Kézi ellenőrzés szükséges.",
+        "attemptedAt": "2026-12-10T07:53:37Z"
+      },
+      "hours": {
+        "verifiedAt": "2026-12-10T07:53:37Z",
+        "value": "Hétfő 8:00–16:00, keddtől péntekig 8:00–20:00, szombaton és vasárnap 9:00–20:00.",
+        "sourceUrl": "https://www.szentes.hu/intezmenyek/egeszsegugyi/gyogyfurdo/",
+        "fetchedAt": "2026-12-10T07:53:37Z",
+        "verifiedSourceUrl": "https://www.szentes.hu/intezmenyek/egeszsegugyi/gyogyfurdo/",
+        "status": "verified",
+        "note": "Az üzemeltető forrásában az érintett fürdőrész és a nyitvatartás azonosítható.",
+        "attemptedAt": "2026-12-10T07:53:37Z"
+      }
+    },
+    "borbala-gyogyfurdo": {
+      "price": {
+        "verifiedAt": null,
+        "value": null,
+        "sourceUrl": "https://borbalafurdo.hu/borbala-gyogyfurdo/arjegyzek/",
+        "fetchedAt": null,
+        "status": "unavailable",
+        "note": "A forrás nem olvasható: HTTP 403",
+        "attemptedAt": "2026-12-10T07:53:37Z"
+      },
+      "hours": {
+        "verifiedAt": null,
+        "value": null,
+        "sourceUrl": "https://borbalafurdo.hu/",
+        "fetchedAt": null,
+        "status": "unavailable",
+        "note": "A forrás nem olvasható: HTTP 403",
+        "attemptedAt": "2026-12-10T07:53:37Z"
+      }
+    },
+    "agardi-termal-es-gyogyfurdo": {
+      "price": {
+        "verifiedAt": "2026-12-10T07:53:37Z",
+        "value": "Felnőtt napijegy hétköznap 5 400 Ft, hétvégén, ünnepnapon és kiemelt időszakban 5 900 Ft.",
+        "verifiedSourceUrl": "https://www.agarditermal.hu/hasznos-informaciok/arlista/",
+        "sourceUrl": "https://www.agarditermal.hu/hasznos-informaciok/arlista/",
+        "fetchedAt": "2026-12-10T07:53:37Z",
+        "sourceFingerprint": "fec535bc5e96ac98c630",
+        "status": "verified",
+        "note": "Az üzemeltető forrása megerősíti a feltüntetett díjat vagy jegyváltási feltételeket.",
+        "attemptedAt": "2026-12-10T07:53:37Z"
+      },
+      "hours": {
+        "verifiedAt": "2026-12-10T07:53:37Z",
+        "value": "Fürdő hétfő–csütörtök 8:00–17:00, péntek–szombat 8:00–22:00, vasárnap 8:00–19:00. Ünnepnapokon külön rend lehet.",
+        "verifiedSourceUrl": "https://www.agarditermal.hu/hasznos-informaciok/nyitvatartas/",
+        "sourceUrl": "https://www.agarditermal.hu/hasznos-informaciok/nyitvatartas/",
+        "fetchedAt": "2026-12-10T07:53:37Z",
+        "sourceFingerprint": "96541cc31d7488f8a5ec",
+        "status": "verified",
+        "note": "Az üzemeltető forrásában az érintett fürdőrész és a nyitvatartás azonosítható.",
+        "attemptedAt": "2026-12-10T07:53:37Z"
+      }
+    },
+    "balfi-gyogyfurdokorhaz": {
+      "price": {
+        "verifiedAt": null,
+        "value": null,
+        "sourceUrl": "https://sopronigyogykozpont.hu/Szakteruleteink/MozgasszerviRehabilitacioBalf",
+        "fetchedAt": "2026-12-10T07:53:37Z",
+        "status": "uncertain",
+        "note": "A jegytípus és az érvényes tarifa nem igazolt. Kézi ellenőrzés szükséges.",
+        "attemptedAt": "2026-12-10T07:53:37Z"
+      },
+      "hours": {
+        "verifiedAt": "2026-12-10T07:53:37Z",
+        "value": "Az uszoda keddtől péntekig 7:00–15:00, szombaton 8:00–12:00 látogatható. Szombatra előre kell jegyet váltani. Az uszoda 2026. december 24-től 2027. január 4-ig zárva tart. A gyógymedence külön karbantartás miatt november 24-től zárva van.",
+        "sourceUrl": "https://sopronigyogykozpont.hu/Szakteruleteink/MozgasszerviRehabilitacioBalf",
+        "fetchedAt": "2026-12-10T07:53:37Z",
+        "sourceFingerprint": "14e7a5f573cbdb075a6b",
+        "verifiedSourceUrl": "https://sopronigyogykozpont.hu/Szakteruleteink/MozgasszerviRehabilitacioBalf",
+        "validThrough": "2027-01-04",
+        "status": "verified",
+        "note": "Az üzemeltető forrásában az érintett fürdőrész és a nyitvatartás azonosítható.",
+        "attemptedAt": "2026-12-10T07:53:37Z"
+      }
+    },
+    "rq-vizi-elmenypark-raba-quelle": {
+      "price": {
+        "verifiedAt": "2026-12-10T07:53:37Z",
+        "value": "Felnőtt belépő hétfőtől csütörtökig 4 900 Ft, péntektől vasárnapig és kiemelt napokon 6 900 Ft.",
+        "verifiedSourceUrl": "https://rabaquelle.hu/arak",
+        "sourceUrl": "https://rabaquelle.hu/arak",
+        "fetchedAt": "2026-12-10T07:53:37Z",
+        "sourceFingerprint": "ef83e3cdfb45a2dba1ea",
+        "status": "verified",
+        "note": "Az üzemeltető forrása megerősíti a feltüntetett díjat vagy jegyváltási feltételeket.",
+        "attemptedAt": "2026-12-10T07:53:37Z"
+      },
+      "hours": {
+        "verifiedAt": "2026-12-10T07:53:37Z",
+        "value": "Termál- és élményrészleg hétfőn, kedden és csütörtökön 14:00–19:00, szerdán 14:00–21:00, pénteken 10:00–21:00, hétvégén 10:00–19:00. A téli szünetben külön rend érvényes.",
+        "sourceUrl": "https://rabaquelle.hu/nyitvatartas",
+        "fetchedAt": "2026-12-10T07:53:37Z",
+        "sourceFingerprint": "d2f0f63ed112624e001b",
+        "verifiedSourceUrl": "https://rabaquelle.hu/nyitvatartas",
+        "status": "verified",
+        "note": "Az üzemeltető forrásában az érintett fürdőrész és a nyitvatartás azonosítható.",
+        "attemptedAt": "2026-12-10T07:53:37Z"
+      }
+    },
+    "flexum-thermal-spa": {
+      "price": {
+        "verifiedAt": "2026-12-10T07:53:37Z",
+        "value": "Szekrényes felnőtt belépő kiemelt időszakon kívül 6 300 Ft, kiemelt időszakban 7 000 Ft.",
+        "sourceUrl": "https://flexumthermal.hu/arak/",
+        "fetchedAt": "2026-12-10T07:53:37Z",
+        "sourceFingerprint": "7ed8851207f21ea7d195",
+        "verifiedSourceUrl": "https://flexumthermal.hu/arak/",
+        "status": "verified",
+        "note": "Az üzemeltető forrása megerősíti a feltüntetett díjat vagy jegyváltási feltételeket.",
+        "attemptedAt": "2026-12-10T07:53:37Z"
+      },
+      "hours": {
+        "verifiedAt": "2026-12-10T07:53:37Z",
+        "value": "A fürdő mindennap 8:00–20:00.",
+        "verifiedSourceUrl": "https://flexumthermal.hu/nyitvatartas/",
+        "sourceUrl": "https://flexumthermal.hu/nyitvatartas/",
+        "fetchedAt": "2026-12-10T07:53:37Z",
+        "sourceFingerprint": "94d5cabcb00a3ac29b51",
+        "status": "verified",
+        "note": "Az üzemeltető forrásában az érintett fürdőrész és a nyitvatartás azonosítható.",
+        "attemptedAt": "2026-12-10T07:53:37Z"
+      }
+    },
+    "termal-es-elmenyfurdo-lipot": {
+      "price": {
+        "verifiedAt": "2026-12-10T07:54:55Z",
+        "value": "Egyszeri felnőtt napijegy a medencékhez és szaunákhoz 6 000 Ft.",
+        "sourceUrl": "https://lipotfurdo.hu/informaciok/",
+        "attemptedAt": "2026-12-10T07:54:55Z",
+        "fetchedAt": "2026-12-10T07:54:55Z",
+        "sourceFingerprint": "5242d5dfa9d086941669",
+        "verifiedSourceUrl": "https://lipotfurdo.hu/informaciok/",
+        "amountHuf": 6000,
+        "validThrough": "2027-03-14",
+        "status": "verified",
+        "note": "Az üzemeltető forrása megerősíti a feltüntetett díjat vagy jegyváltási feltételeket."
+      },
+      "hours": {
+        "verifiedAt": "2026-12-10T07:54:55Z",
+        "value": "December 23-ig mindennap 12:00–20:00. December 24–26-án zárva.",
+        "sourceUrl": "https://lipotfurdo.hu/elerhetoseg/",
+        "attemptedAt": "2026-12-10T07:54:55Z",
+        "fetchedAt": "2026-12-10T07:54:55Z",
+        "sourceFingerprint": "4008a545e0759c848dd6",
+        "verifiedSourceUrl": "https://lipotfurdo.hu/elerhetoseg/",
+        "validThrough": "2026-12-26",
+        "status": "verified",
+        "note": "Az üzemeltető forrásában az érintett fürdőrész és a nyitvatartás azonosítható."
+      }
+    },
+    "aquaticum-spa-debreceni-gyogyfurdo": {
+      "price": {
+        "verifiedAt": null,
+        "value": null,
+        "sourceUrl": "https://www.aquaticum.hu/hu/spa/arak-nyitvatartas",
+        "fetchedAt": null,
+        "status": "unavailable",
+        "note": "A forrás nem olvasható: A forrás nem adott olvasható üzemeltetői adatlapot.",
+        "attemptedAt": "2026-12-10T07:53:37Z"
+      },
+      "hours": {
+        "verifiedAt": null,
+        "value": null,
+        "sourceUrl": "https://www.aquaticum.hu/hu/spa/arak-nyitvatartas",
+        "fetchedAt": null,
+        "status": "unavailable",
+        "note": "A forrás nem olvasható: A forrás nem adott olvasható üzemeltetői adatlapot.",
+        "attemptedAt": "2026-12-10T07:53:37Z"
+      }
+    },
+    "hungarospa-gyogyfurdo": {
+      "price": {
+        "verifiedAt": "2026-12-10T07:53:37Z",
+        "value": "A szeptember 1. és december 31. közötti hétköznapi fürdőbelépő 5 500 Ft.",
+        "sourceUrl": "https://hungarospa.hu/jegyarak/gyogyfurdoarak/",
+        "fetchedAt": "2026-12-10T07:53:37Z",
+        "verifiedSourceUrl": "https://hungarospa.hu/jegyarak/gyogyfurdoarak/",
+        "amountHuf": 5500,
+        "validThrough": "2026-12-31",
+        "status": "verified",
+        "note": "Az üzemeltető forrása megerősíti a feltüntetett díjat vagy jegyváltási feltételeket.",
+        "attemptedAt": "2026-12-10T07:53:37Z"
+      },
+      "hours": {
+        "verifiedAt": "2026-12-10T07:53:37Z",
+        "value": "Gyógyfürdő mindennap 7:00–19:00. December 24-én 16:00-kor, december 31-én 18:00-kor zár.",
+        "verifiedSourceUrl": "https://hungarospa.hu/nyitvatartas/",
+        "sourceUrl": "https://hungarospa.hu/nyitvatartas/",
+        "fetchedAt": "2026-12-10T07:53:37Z",
+        "sourceFingerprint": "56b9ed2567225c518ef1",
+        "validThrough": "2026-12-31",
+        "status": "verified",
+        "note": "Az üzemeltető forrásában az érintett fürdőrész és a nyitvatartás azonosítható.",
+        "attemptedAt": "2026-12-10T07:53:37Z"
+      }
+    },
+    "hotel-beke-gyogyszallo": {
+      "price": {
+        "verifiedAt": "2026-12-10T07:53:37Z",
+        "value": "Felnőtt napijegy külső vendégeknek 5 000 Ft, egyszeri belépéssel.",
+        "sourceUrl": "https://www.hunguest.eu/hu/hotel/hajduszoboszlo/hunguest_hotel_beke/beke_thermal_spa/informacio_nem_szallovendegek_reszere/",
+        "fetchedAt": "2026-12-10T07:53:37Z",
+        "sourceFingerprint": "6b42afe7c482ab0b6534",
+        "verifiedSourceUrl": "https://www.hunguest.eu/hu/hotel/hajduszoboszlo/hunguest_hotel_beke/beke_thermal_spa/informacio_nem_szallovendegek_reszere/",
+        "amountHuf": 5000,
+        "status": "verified",
+        "note": "Az üzemeltető forrása megerősíti a feltüntetett díjat vagy jegyváltási feltételeket.",
+        "attemptedAt": "2026-12-10T07:53:37Z"
+      },
+      "hours": {
+        "verifiedAt": "2026-12-10T07:53:37Z",
+        "value": "Külső vendégeknek naponta 10:00–20:00, a medencéket 19:30-kor zárják. December 24. és január 1. között eltérő rend érvényes.",
+        "sourceUrl": "https://www.hunguest.eu/hu/hotel/hajduszoboszlo/hunguest_hotel_beke/beke_thermal_spa/informacio_nem_szallovendegek_reszere/",
+        "fetchedAt": "2026-12-10T07:53:37Z",
+        "sourceFingerprint": "e147842c5141c9856e38",
+        "verifiedSourceUrl": "https://www.hunguest.eu/hu/hotel/hajduszoboszlo/hunguest_hotel_beke/beke_thermal_spa/informacio_nem_szallovendegek_reszere/",
+        "validThrough": "2026-12-23",
+        "status": "verified",
+        "note": "Az üzemeltető forrásában az érintett fürdőrész és a nyitvatartás azonosítható.",
+        "attemptedAt": "2026-12-10T07:53:37Z"
+      }
+    },
+    "puspokladanyi-gyogyfurdo": {
+      "price": {
+        "verifiedAt": null,
+        "value": null,
+        "sourceUrl": "https://sarretkincse.hu/araink/",
+        "fetchedAt": "2026-12-10T07:53:37Z",
+        "sourceFingerprint": "6246714aff0faa313a2f",
+        "status": "uncertain",
+        "note": "Az árlistán strandfürdőjegy szerepel. A gyógyfürdő téli jegyára külön ellenőrzendő. Kézi ellenőrzés szükséges.",
+        "attemptedAt": "2026-12-10T07:53:37Z"
+      },
+      "hours": {
+        "verifiedAt": "2026-12-10T07:53:37Z",
+        "value": "Alaprend hétfő–csütörtök 8:00–17:00, péntek 8:00–19:00, hétvégén 10:00–19:00. December 18-án 8:00–12:00, december 21–30. között 10:00–19:00, december 24-én és 31-én zárva.",
+        "sourceUrl": "https://sarretkincse.hu/unnepi-nyitvatartas/",
+        "fetchedAt": "2026-12-10T07:53:37Z",
+        "sourceFingerprint": "032ea188d125ef174b62",
+        "verifiedSourceUrl": "https://sarretkincse.hu/unnepi-nyitvatartas/",
+        "validThrough": "2026-12-31",
+        "status": "verified",
+        "note": "Az üzemeltető forrásában az érintett fürdőrész és a nyitvatartás azonosítható.",
+        "attemptedAt": "2026-12-10T07:53:37Z"
+      }
+    },
+    "kamilla-gyogy-termal-es-strandfurdo": {
+      "price": {
+        "verifiedAt": null,
+        "value": null,
+        "sourceUrl": "https://www.kamillafurdo.com/araink/",
+        "fetchedAt": "2026-12-10T07:53:37Z",
+        "status": "uncertain",
+        "note": "Az árlista a nyári stranddal kombinált jegyet adja meg. A strand bezárt, a fedett rész aktuális jegyára külön ellenőrzendő. Kézi ellenőrzés szükséges.",
+        "attemptedAt": "2026-12-10T07:53:37Z"
+      },
+      "hours": {
+        "verifiedAt": "2026-12-10T07:53:37Z",
+        "value": "A fedett részleg minden nap 9:00–20:00, a medencéket 19:30-kor zárják.",
+        "sourceUrl": "https://www.kamillafurdo.com/nyitvatartas/",
+        "fetchedAt": "2026-12-10T07:53:37Z",
+        "sourceFingerprint": "646ebcdbac0d36ef0fd0",
+        "verifiedSourceUrl": "https://www.kamillafurdo.com/nyitvatartas/",
+        "status": "verified",
+        "note": "Az üzemeltető forrásában az érintett fürdőrész és a nyitvatartás azonosítható.",
+        "attemptedAt": "2026-12-10T07:53:37Z"
+      }
+    },
+    "hajdunanasi-gyogyfurdo": {
+      "price": {
+        "verifiedAt": null,
+        "value": null,
+        "sourceUrl": "http://www.nanasfurdo.hu/gyogyfurdo/arak",
+        "attemptedAt": "2026-12-10T07:54:55Z",
+        "fetchedAt": "2026-12-10T07:54:55Z",
+        "requestedUrl": "https://nanasfurdo.hu/gyogyfurdo/arak",
+        "sourceFingerprint": "9e7d2c7b38d98460d91b",
+        "status": "uncertain",
+        "note": "Az üzemeltető alapárlistája mellett téli akcióról is van közlés. Az aktuálisan fizetendő jegyár külön ellenőrzendő. Kézi ellenőrzés szükséges."
+      },
+      "hours": {
+        "verifiedAt": "2026-12-10T07:54:55Z",
+        "value": "A fedett fürdő hétfőtől csütörtökig 9:00–18:45, péntektől vasárnapig 9:00–19:45.",
+        "verifiedSourceUrl": "http://www.nanasfurdo.hu/gyogyfurdo/nyitvatartas",
+        "sourceUrl": "http://www.nanasfurdo.hu/gyogyfurdo/nyitvatartas",
+        "attemptedAt": "2026-12-10T07:54:55Z",
+        "fetchedAt": "2026-12-10T07:54:55Z",
+        "sourceFingerprint": "2c1de684502f2c3077e7",
+        "requestedUrl": "https://nanasfurdo.hu/gyogyfurdo/nyitvatartas",
+        "status": "verified",
+        "note": "Az üzemeltető forrásában az érintett fürdőrész és a nyitvatartás azonosítható."
+      }
+    },
+    "varosi-gyogyfurdo": {
+      "price": {
+        "verifiedAt": "2026-12-10T07:53:37Z",
+        "value": "Felnőtt napijegy nem kabai lakosoknak 2 100 Ft, kabai lakosoknak 1 600 Ft.",
+        "verifiedSourceUrl": "https://kaba.hu/gyogyfurdo/",
+        "sourceUrl": "https://kaba.hu/gyogyfurdo/",
+        "fetchedAt": "2026-12-10T07:53:37Z",
+        "sourceFingerprint": "1ab488c6490a4493cfdf",
+        "amountHuf": 2100,
+        "validThrough": "2026-12-31",
+        "status": "verified",
+        "note": "Az üzemeltető forrása megerősíti a feltüntetett díjat vagy jegyváltási feltételeket.",
+        "attemptedAt": "2026-12-10T07:53:37Z"
+      },
+      "hours": {
+        "verifiedAt": "2026-12-10T07:53:37Z",
+        "value": "Téli rend (január–március és október–december): hétfőn zárva, keddtől vasárnapig 12:00–18:00.",
+        "verifiedSourceUrl": "https://kaba.hu/gyogyfurdo/",
+        "sourceUrl": "https://kaba.hu/gyogyfurdo/",
+        "fetchedAt": "2026-12-10T07:53:37Z",
+        "sourceFingerprint": "4b0e5b3fd3dc6cfd5a30",
+        "status": "verified",
+        "note": "Az üzemeltető forrásában az érintett fürdőrész és a nyitvatartás azonosítható.",
+        "attemptedAt": "2026-12-10T07:53:37Z"
+      }
+    },
+    "nadudvari-gyogyfurdo": {
+      "price": {
+        "verifiedAt": null,
+        "value": null,
+        "sourceUrl": "https://tvgnadudvar.hu/letesitmenyek/gyogyfurdo/",
+        "fetchedAt": "2026-12-10T07:53:37Z",
+        "status": "uncertain",
+        "note": "A jegytípus és az érvényes tarifa nem igazolt. Kézi ellenőrzés szükséges.",
+        "attemptedAt": "2026-12-10T07:53:37Z"
+      },
+      "hours": {
+        "verifiedAt": null,
+        "value": null,
+        "sourceUrl": "https://tvgnadudvar.hu/letesitmenyek/gyogyfurdo/",
+        "fetchedAt": "2026-12-10T07:53:37Z",
+        "status": "uncertain",
+        "note": "A látogatható fürdőrész teljes, érvényes nyitvatartása nem igazolt. Kézi ellenőrzés szükséges.",
+        "attemptedAt": "2026-12-10T07:53:37Z"
+      }
+    },
+    "bocskai-strand-es-gyogyfurdo": {
+      "price": {
+        "verifiedAt": "2026-12-10T07:53:37Z",
+        "value": "Felnőtt gyógyfürdőjegy hétköznap 4 300 Ft, hétvégén, ünnepnapon és munkaszüneti napon 5 700 Ft.",
+        "sourceUrl": "https://bocskaitermal.hu/furdo/arak-bocskai-strand-es-gyogyfurdo/",
+        "attemptedAt": "2026-12-10T07:53:37Z",
+        "fetchedAt": "2026-12-10T07:53:37Z",
+        "sourceFingerprint": "20df92b32532df358fad",
+        "verifiedSourceUrl": "https://bocskaitermal.hu/furdo/arak-bocskai-strand-es-gyogyfurdo/",
+        "amountHuf": 4300,
+        "status": "verified",
+        "note": "Az üzemeltető forrása megerősíti a feltüntetett díjat vagy jegyváltási feltételeket."
+      },
+      "hours": {
+        "verifiedAt": "2026-12-10T07:53:37Z",
+        "value": "Gyógyfürdő mindennap 9:00–20:00.",
+        "verifiedSourceUrl": "https://bocskaitermal.hu/furdo/nyitvatartas/",
+        "sourceUrl": "https://bocskaitermal.hu/furdo/nyitvatartas/",
+        "fetchedAt": "2026-12-10T07:53:37Z",
+        "sourceFingerprint": "c4cf497b3a7225fc5233",
+        "status": "verified",
+        "note": "Az üzemeltető forrásában az érintett fürdőrész és a nyitvatartás azonosítható.",
+        "attemptedAt": "2026-12-10T07:53:37Z"
+      }
+    },
+    "demjeni-thermal-spa": {
+      "price": {
+        "verifiedAt": "2026-12-10T07:53:37Z",
+        "value": "Felnőtt fürdőbelépő külsős vendégeknek 3 000 Ft.",
+        "verifiedSourceUrl": "https://piramispihenopark.hu/termalfurdo",
+        "sourceUrl": "https://piramispihenopark.hu/termalfurdo",
+        "fetchedAt": "2026-12-10T07:53:37Z",
+        "sourceFingerprint": "b1b5f90f397abd504776",
+        "amountHuf": 3000,
+        "status": "verified",
+        "note": "Az üzemeltető forrása megerősíti a feltüntetett díjat vagy jegyváltási feltételeket.",
+        "attemptedAt": "2026-12-10T07:53:37Z"
+      },
+      "hours": {
+        "verifiedAt": "2026-12-10T07:53:37Z",
+        "value": "A fürdő egész évben 10:00–20:00.",
+        "verifiedSourceUrl": "https://piramispihenopark.hu/termalfurdo",
+        "sourceUrl": "https://piramispihenopark.hu/termalfurdo",
+        "fetchedAt": "2026-12-10T07:53:37Z",
+        "sourceFingerprint": "a4fc4e336f2fea3ecebd",
+        "status": "verified",
+        "note": "Az üzemeltető forrásában az érintett fürdőrész és a nyitvatartás azonosítható.",
+        "attemptedAt": "2026-12-10T07:53:37Z"
+      }
+    },
+    "varosi-egri-termalfurdo": {
+      "price": {
+        "verifiedAt": "2026-12-10T07:53:37Z",
+        "value": "Felnőtt napijegy 4 600 Ft.",
+        "sourceUrl": "https://egertermal.hu/jegy/",
+        "fetchedAt": "2026-12-10T07:53:37Z",
+        "sourceFingerprint": "956052c9f5b117b1c31d",
+        "verifiedSourceUrl": "https://egertermal.hu/jegy/",
+        "amountHuf": 4600,
+        "status": "verified",
+        "note": "Az üzemeltető forrása megerősíti a feltüntetett díjat vagy jegyváltási feltételeket.",
+        "attemptedAt": "2026-12-10T07:53:37Z"
+      },
+      "hours": {
+        "verifiedAt": "2026-12-10T07:53:37Z",
+        "value": "Alapnyitvatartás minden nap 9:00–18:00. December 24-én és 25-én zárva.",
+        "sourceUrl": "https://egertermal.hu/",
+        "fetchedAt": "2026-12-10T07:53:37Z",
+        "requestedUrl": "https://egertermal.hu",
+        "sourceFingerprint": "e00b75ae9dd68a9fcd76",
+        "verifiedSourceUrl": "https://egertermal.hu/",
+        "validThrough": "2026-12-31",
+        "status": "verified",
+        "note": "Az üzemeltető forrásában az érintett fürdőrész és a nyitvatartás azonosítható.",
+        "attemptedAt": "2026-12-10T07:53:37Z"
+      }
+    },
+    "saliris-resort-spa-gyogyfurdo": {
+      "price": {
+        "verifiedAt": "2026-12-10T07:53:37Z",
+        "value": "Egész napos felnőtt fürdőbelépő hétfőtől csütörtökig 10 700 Ft.",
+        "verifiedSourceUrl": "https://www.salirisfurdo.hu/arak",
+        "sourceUrl": "https://www.salirisfurdo.hu/arak",
+        "fetchedAt": "2026-12-10T07:53:37Z",
+        "sourceFingerprint": "6b379d100243ae51942c",
+        "amountHuf": 10700,
+        "status": "verified",
+        "note": "Az üzemeltető forrása megerősíti a feltüntetett díjat vagy jegyváltási feltételeket.",
+        "attemptedAt": "2026-12-10T07:53:37Z"
+      },
+      "hours": {
+        "verifiedAt": "2026-12-10T07:53:37Z",
+        "value": "Fürdővendégeknek vasárnaptól csütörtökig 10:00–20:00, pénteken és szombaton 10:00–21:00. Ünnepi kivételek a forrásban.",
+        "verifiedSourceUrl": "https://www.salirisfurdo.hu/nyitvatartas",
+        "sourceUrl": "https://www.salirisfurdo.hu/nyitvatartas",
+        "fetchedAt": "2026-12-10T07:53:37Z",
+        "sourceFingerprint": "0187f2b6e9e0def7dd9e",
+        "status": "verified",
+        "note": "Az üzemeltető forrásában az érintett fürdőrész és a nyitvatartás azonosítható.",
+        "attemptedAt": "2026-12-10T07:53:37Z"
+      }
+    },
+    "szendioxid-gyogygazfurdo-mofetta": {
+      "price": {
+        "verifiedAt": "2026-12-10T07:56:34Z",
+        "value": "Szén-dioxid-gyógygázkezelés alkalmanként 3 000 Ft, TB-támogatással 2 000 Ft, közgyógyellátással 1 800 Ft.",
+        "sourceUrl": "https://www.mofetta.info/szolgaltatasok",
+        "attemptedAt": "2026-12-10T07:56:34Z",
+        "fetchedAt": "2026-12-10T07:56:34Z",
+        "verifiedSourceUrl": "https://www.mofetta.info/szolgaltatasok",
+        "status": "verified",
+        "note": "Az üzemeltető forrása megerősíti a feltüntetett díjat vagy jegyváltási feltételeket."
+      },
+      "hours": {
+        "verifiedAt": "2026-12-10T07:56:34Z",
+        "value": "A gyógygázfürdő december 18-ig hétfőtől péntekig 7:00–14:00, szombaton 7:00–12:00 óráig fogad látogatókat.",
+        "verifiedSourceUrl": "https://www.mofetta.info/",
+        "sourceUrl": "https://www.mofetta.info/",
+        "attemptedAt": "2026-12-10T07:56:34Z",
+        "fetchedAt": "2026-12-10T07:56:34Z",
+        "sourceFingerprint": "2aac2567b82964130fe7",
+        "requestedUrl": "https://www.mofetta.info",
+        "validThrough": "2026-12-18",
+        "status": "verified",
+        "note": "Az üzemeltető forrásában az érintett fürdőrész és a nyitvatartás azonosítható."
+      }
+    },
+    "allami-gyogyfurdo-korhaz": {
+      "price": {
+        "verifiedAt": "2026-12-10T07:53:37Z",
+        "value": "Vényre felírt kádfürdők járóbeteg-önrésze alkalmanként: timsós 1 500 Ft, fenyő 2 000 Ft, kénes 3 500 Ft. Ezek kezelési díjak.",
+        "sourceUrl": "https://www.paradfurdo.hu/korhazi-szolgaltatasok/",
+        "fetchedAt": "2026-12-10T07:53:37Z",
+        "verifiedSourceUrl": "https://www.paradfurdo.hu/korhazi-szolgaltatasok/",
+        "status": "verified",
+        "note": "Az üzemeltető forrása megerősíti a feltüntetett díjat vagy jegyváltási feltételeket.",
+        "attemptedAt": "2026-12-10T07:53:37Z"
+      },
+      "hours": {
+        "verifiedAt": null,
+        "value": null,
+        "sourceUrl": "https://www.paradfurdo.hu/betegtajekoztato/",
+        "fetchedAt": "2026-12-10T07:53:37Z",
+        "sourceFingerprint": "9cc189aae34e4e77cba9",
+        "status": "uncertain",
+        "note": "A látogatható fürdőrész teljes, érvényes nyitvatartása nem igazolt. Kézi ellenőrzés szükséges.",
+        "attemptedAt": "2026-12-10T07:53:37Z"
+      }
+    },
+    "bukkszek-gyogy-es-strandfurdo": {
+      "price": {
+        "verifiedAt": "2026-12-10T07:53:37Z",
+        "value": "Felnőtt napijegy a fürdőházba 6 300 Ft.",
+        "verifiedSourceUrl": "https://bukkszekfurdo.hu/furdohaz-arlista",
+        "sourceUrl": "https://bukkszekfurdo.hu/furdohaz-arlista",
+        "fetchedAt": "2026-12-10T07:53:37Z",
+        "amountHuf": 6300,
+        "validThrough": "2027-05-31",
+        "status": "verified",
+        "note": "Az üzemeltető forrása megerősíti a feltüntetett díjat vagy jegyváltási feltételeket.",
+        "attemptedAt": "2026-12-10T07:53:37Z"
+      },
+      "hours": {
+        "verifiedAt": "2026-12-10T07:53:37Z",
+        "value": "Fürdőház vasárnap–csütörtök 9:00–19:00, pénteken és szombaton 9:00–22:00.",
+        "verifiedSourceUrl": "https://bukkszekfurdo.hu/furdohaz-nyitvatartas",
+        "sourceUrl": "https://bukkszekfurdo.hu/furdohaz-nyitvatartas",
+        "fetchedAt": "2026-12-10T07:53:37Z",
+        "status": "verified",
+        "note": "Az üzemeltető forrásában az érintett fürdőrész és a nyitvatartás azonosítható.",
+        "attemptedAt": "2026-12-10T07:53:37Z"
+      }
+    },
+    "tisza-szallo-gyogyfurdoje": {
+      "price": {
+        "verifiedAt": "2026-12-10T07:53:37Z",
+        "value": "A felszámoló 2026-os árverési hirdetménye szerint a szolnoki Tisza Szálló és Gyógyfürdő 2023 decembere óta nem üzemel. Az épületegyüttesre így látogatható fürdőidő és napijegy nincs igazolva.",
+        "sourceUrl": "https://eer.sztfh.hu/arveres/A4776897",
+        "fetchedAt": "2026-12-10T07:53:37Z",
+        "verifiedSourceUrl": "https://eer.sztfh.hu/arveres/A4776897",
+        "validThrough": "2026-12-31",
+        "status": "verified",
+        "note": "Az üzemeltető forrása megerősíti a feltüntetett díjat vagy jegyváltási feltételeket.",
+        "attemptedAt": "2026-12-10T07:53:37Z"
+      },
+      "hours": {
+        "verifiedAt": "2026-12-10T07:53:37Z",
+        "value": "A felszámoló 2026-os árverési hirdetménye szerint a szolnoki Tisza Szálló és Gyógyfürdő 2023 decembere óta nem üzemel. Az épületegyüttesre így látogatható fürdőidő és napijegy nincs igazolva.",
+        "sourceUrl": "https://eer.sztfh.hu/arveres/A4776897",
+        "fetchedAt": "2026-12-10T07:53:37Z",
+        "verifiedSourceUrl": "https://eer.sztfh.hu/arveres/A4776897",
+        "validThrough": "2026-12-31",
+        "status": "verified",
+        "note": "Az üzemeltető forrásában az érintett fürdőrész és a nyitvatartás azonosítható.",
+        "attemptedAt": "2026-12-10T07:53:37Z"
+      }
+    },
+    "cserkeszolo-gyogy-es-strandfurdo": {
+      "price": {
+        "verifiedAt": "2026-12-10T07:53:37Z",
+        "value": "Az utószezonban (október 1. – december 31.) a teljes árú felnőtt fürdőbelépő 3 800 Ft. A karszalag a váltás napján többszöri belépésre jogosít.",
+        "sourceUrl": "https://cserkeszolo.hu/furdo/arak",
+        "fetchedAt": "2026-12-10T07:53:37Z",
+        "verifiedSourceUrl": "https://cserkeszolo.hu/furdo/arak",
+        "amountHuf": 3800,
+        "validThrough": "2026-12-31",
+        "status": "verified",
+        "note": "Az üzemeltető forrása megerősíti a feltüntetett díjat vagy jegyváltási feltételeket.",
+        "attemptedAt": "2026-12-10T07:53:37Z"
+      },
+      "hours": {
+        "verifiedAt": "2026-12-10T07:53:37Z",
+        "value": "A strandfürdő vasárnaptól csütörtökig 8:00–19:00, pénteken és szombaton 8:00–20:00 között tart nyitva. A pénztár egy órával, a medencék fél órával korábban zárnak. Ünnepnapokon eltérhet.",
+        "sourceUrl": "https://cserkeszolo.hu/furdo/strandfurdo",
+        "fetchedAt": "2026-12-10T07:53:37Z",
+        "sourceFingerprint": "56f8a0877d0ee5d98735",
+        "verifiedSourceUrl": "https://cserkeszolo.hu/furdo/strandfurdo",
+        "validThrough": "2026-12-31",
+        "status": "verified",
+        "note": "Az üzemeltető forrásában az érintett fürdőrész és a nyitvatartás azonosítható.",
+        "attemptedAt": "2026-12-10T07:53:37Z"
+      }
+    },
+    "kumania-gyogy-es-standfurdo": {
+      "price": {
+        "verifiedAt": "2026-12-10T07:53:37Z",
+        "value": "Felnőtt napijegy 4 450 Ft.",
+        "verifiedSourceUrl": "https://kumania.hu/kumania-gyogy-es-strandfurdo/arak-furdo/furdo-arak",
+        "sourceUrl": "https://kumania.hu/kumania-gyogy-es-strandfurdo/arak-furdo/furdo-arak",
+        "fetchedAt": "2026-12-10T07:53:37Z",
+        "sourceFingerprint": "a2b5c0045bdf190391f2",
+        "amountHuf": 4450,
+        "status": "verified",
+        "note": "Az üzemeltető forrása megerősíti a feltüntetett díjat vagy jegyváltási feltételeket.",
+        "attemptedAt": "2026-12-10T07:53:37Z"
+      },
+      "hours": {
+        "verifiedAt": "2026-12-10T07:53:37Z",
+        "value": "Elő- és utószezonban hétfő–csütörtök és vasárnap 8:00–18:00, péntek–szombat és ünnepnapok 8:00–20:00.",
+        "verifiedSourceUrl": "https://kumania.hu/",
+        "sourceUrl": "https://kumania.hu/",
+        "fetchedAt": "2026-12-10T07:53:37Z",
+        "sourceFingerprint": "37d94deda83ffe847be7",
+        "requestedUrl": "https://kumania.hu",
+        "status": "verified",
+        "note": "Az üzemeltető forrásában az érintett fürdőrész és a nyitvatartás azonosítható.",
+        "attemptedAt": "2026-12-10T07:53:37Z"
+      }
+    },
+    "akacliget-gyogy-es-strandfurdo": {
+      "price": {
+        "verifiedAt": "2026-12-10T07:53:37Z",
+        "value": "Felnőtt napi fürdőbelépő vidéki lakosnak 3 200 Ft, karcagi lakosnak 2 550 Ft.",
+        "sourceUrl": "https://akacligetfurdo.hu/furdoarak",
+        "fetchedAt": "2026-12-10T07:53:37Z",
+        "verifiedSourceUrl": "https://akacligetfurdo.hu/furdoarak",
+        "amountHuf": 3200,
+        "validThrough": "2026-12-31",
+        "status": "verified",
+        "note": "Az üzemeltető forrása megerősíti a feltüntetett díjat vagy jegyváltási feltételeket.",
+        "attemptedAt": "2026-12-10T07:53:37Z"
+      },
+      "hours": {
+        "verifiedAt": "2026-12-10T07:53:37Z",
+        "value": "A fürdő általános nyitvatartása 8:00–20:00 minden nap, a belépés 19:00-ig lehetséges. December 14-től változik az üzemrend.",
+        "sourceUrl": "https://akacligetfurdo.hu/",
+        "fetchedAt": "2026-12-10T07:53:37Z",
+        "sourceFingerprint": "b76b73acd18f4e1c9c4c",
+        "requestedUrl": "https://akacligetfurdo.hu",
+        "verifiedSourceUrl": "https://akacligetfurdo.hu/",
+        "validThrough": "2026-12-13",
+        "status": "verified",
+        "note": "Az üzemeltető forrásában az érintett fürdőrész és a nyitvatartás azonosítható.",
+        "attemptedAt": "2026-12-10T07:53:37Z"
+      }
+    },
+    "tiszafuredi-gyogyfurdo": {
+      "price": {
+        "verifiedAt": null,
+        "value": null,
+        "sourceUrl": "https://www.thermal-camping.hu/szolgaltatas/thermal-strand-es-gyogyfurdo",
+        "fetchedAt": "2026-12-10T07:53:37Z",
+        "sourceFingerprint": "cc14a3c1da213f307899",
+        "status": "uncertain",
+        "note": "Az üzemeltető jelenleg zárva tart. A korábbi szezon díja nem érvényes belépőár. Kézi ellenőrzés szükséges.",
+        "attemptedAt": "2026-12-10T07:53:37Z"
+      },
+      "hours": {
+        "verifiedAt": "2026-12-10T07:53:37Z",
+        "value": "A gyógyfürdő zárva tart, a nyitást 2027 márciusára tervezik.",
+        "verifiedSourceUrl": "https://www.thermal-camping.hu/szolgaltatas/thermal-strand-es-gyogyfurdo",
+        "sourceUrl": "https://www.thermal-camping.hu/szolgaltatas/thermal-strand-es-gyogyfurdo",
+        "fetchedAt": "2026-12-10T07:53:37Z",
+        "validThrough": "2027-02-28",
+        "status": "verified",
+        "note": "Az üzemeltető forrásában az érintett fürdőrész és a nyitvatartás azonosítható.",
+        "attemptedAt": "2026-12-10T07:53:37Z"
+      }
+    },
+    "berekfurdoi-gyogyfurdo": {
+      "price": {
+        "verifiedAt": "2026-12-10T07:53:37Z",
+        "value": "A 2026-os utószezonban a felnőtt karszalagos napijegy hétfőtől vasárnapig 3 800 Ft, többszöri belépésre.",
+        "sourceUrl": "https://furdo.berekfurdo.hu/jegyarak/",
+        "fetchedAt": "2026-12-10T07:53:37Z",
+        "sourceFingerprint": "46128d9de40be40db997",
+        "verifiedSourceUrl": "https://furdo.berekfurdo.hu/jegyarak/",
+        "amountHuf": 3800,
+        "validThrough": "2026-12-31",
+        "status": "verified",
+        "note": "Az üzemeltető forrása megerősíti a feltüntetett díjat vagy jegyváltási feltételeket.",
+        "attemptedAt": "2026-12-10T07:53:37Z"
+      },
+      "hours": {
+        "verifiedAt": "2026-12-10T07:53:37Z",
+        "value": "Gyógy- és strandfürdő hétfőtől vasárnapig 8:00–20:00.",
+        "verifiedSourceUrl": "https://furdo.berekfurdo.hu/nyitvatartas",
+        "sourceUrl": "https://furdo.berekfurdo.hu/nyitvatartas",
+        "fetchedAt": "2026-12-10T07:53:37Z",
+        "sourceFingerprint": "266f772abbf8e5402f88",
+        "status": "verified",
+        "note": "Az üzemeltető forrásában az érintett fürdőrész és a nyitvatartás azonosítható.",
+        "attemptedAt": "2026-12-10T07:53:37Z"
+      }
+    },
+    "brigetio-gyogyfurdo": {
+      "price": {
+        "verifiedAt": "2026-12-10T07:53:37Z",
+        "value": "A Brigetio Gyógyfürdő medencéi zárva vannak a kút helyreállítása miatt. A medencékhez fürdőjegy jelenleg nem használható. A szauna és a gyógyászat külön üzemrendben működik.",
+        "sourceUrl": "http://www.komthermal.hu/hirek/2026/11/03/tajekoztatas/",
+        "fetchedAt": "2026-12-10T07:53:37Z",
+        "verifiedSourceUrl": "http://www.komthermal.hu/hirek/2026/11/03/tajekoztatas/",
+        "validThrough": "2026-12-17",
+        "status": "verified",
+        "note": "Az üzemeltető forrása megerősíti a feltüntetett díjat vagy jegyváltási feltételeket.",
+        "attemptedAt": "2026-12-10T07:53:37Z"
+      },
+      "hours": {
+        "verifiedAt": "2026-12-10T07:53:37Z",
+        "value": "A Brigetio Gyógyfürdő medencéi zárva vannak a kút helyreállítása miatt. A medencékhez fürdőjegy jelenleg nem használható. A szauna és a gyógyászat külön üzemrendben működik.",
+        "sourceUrl": "http://www.komthermal.hu/hirek/2026/11/03/tajekoztatas/",
+        "fetchedAt": "2026-12-10T07:53:37Z",
+        "verifiedSourceUrl": "http://www.komthermal.hu/hirek/2026/11/03/tajekoztatas/",
+        "validThrough": "2026-12-17",
+        "status": "verified",
+        "note": "Az üzemeltető forrásában az érintett fürdőrész és a nyitvatartás azonosítható.",
+        "attemptedAt": "2026-12-10T07:53:37Z"
+      }
+    },
+    "aquasziget": {
+      "price": {
+        "verifiedAt": "2026-12-10T07:53:37Z",
+        "value": "Egész napos felnőtt jegy hétköznap 5 700 Ft, hétvégén, ünnepnapon és iskolaszünetben 7 000 Ft.",
+        "sourceUrl": "https://aquasziget.hu/belepo-arak/",
+        "attemptedAt": "2026-12-10T07:53:37Z",
+        "fetchedAt": "2026-12-10T07:53:37Z",
+        "sourceFingerprint": "9dd8f621464b62f6c117",
+        "verifiedSourceUrl": "https://aquasziget.hu/belepo-arak/",
+        "amountHuf": 5700,
+        "status": "verified",
+        "note": "Az üzemeltető forrása megerősíti a feltüntetett díjat vagy jegyváltási feltételeket."
+      },
+      "hours": {
+        "verifiedAt": "2026-12-10T07:53:37Z",
+        "value": "Mindennap 9:00–20:00, munkaszüneti és ünnepnapokon is.",
+        "verifiedSourceUrl": "https://aquasziget.hu/nyitva-tartas/",
+        "sourceUrl": "https://aquasziget.hu/nyitva-tartas/",
+        "fetchedAt": "2026-12-10T07:53:37Z",
+        "sourceFingerprint": "b32edd4efbc6701f4104",
+        "status": "verified",
+        "note": "Az üzemeltető forrásában az érintett fürdőrész és a nyitvatartás azonosítható.",
+        "attemptedAt": "2026-12-10T07:53:37Z"
+      }
+    },
+    "cegledi-gyogy-es-strandfurdo": {
+      "price": {
+        "verifiedAt": "2026-12-10T07:53:37Z",
+        "value": "Szezonon kívüli teljes árú napijegy 5 000 Ft.",
+        "verifiedSourceUrl": "https://cegledfurdo.hu/gyogyfurdo-arak/",
+        "sourceUrl": "https://cegledfurdo.hu/gyogyfurdo-arak/",
+        "fetchedAt": "2026-12-10T07:53:37Z",
+        "amountHuf": 5000,
+        "status": "verified",
+        "note": "Az üzemeltető forrása megerősíti a feltüntetett díjat vagy jegyváltási feltételeket.",
+        "attemptedAt": "2026-12-10T07:53:37Z"
+      },
+      "hours": {
+        "verifiedAt": "2026-12-10T07:53:37Z",
+        "value": "Gyógy- és strandfürdő mindennap 9:00–19:00, ünnepi kivételekkel.",
+        "verifiedSourceUrl": "https://cegledfurdo.hu/nyitvatartas/",
+        "sourceUrl": "https://cegledfurdo.hu/nyitvatartas/",
+        "fetchedAt": "2026-12-10T07:53:37Z",
+        "sourceFingerprint": "7f5d8aafc5a8d024a8e7",
+        "status": "verified",
+        "note": "Az üzemeltető forrásában az érintett fürdőrész és a nyitvatartás azonosítható.",
+        "attemptedAt": "2026-12-10T07:53:37Z"
+      }
+    },
+    "thermal-hotel-lepence-spa": {
+      "price": {
+        "verifiedAt": null,
+        "value": null,
+        "sourceUrl": "https://thv.hu/wellness/belepo-berletek/",
+        "fetchedAt": "2026-12-10T07:53:37Z",
+        "sourceFingerprint": "09a750c4c9ea607fbb9c",
+        "status": "uncertain",
+        "note": "A jegytípus és az érvényes tarifa nem igazolt. Kézi ellenőrzés szükséges.",
+        "attemptedAt": "2026-12-10T07:53:37Z"
+      },
+      "hours": {
+        "verifiedAt": "2026-12-10T07:53:37Z",
+        "value": "A Lepence Spa 7:00–21:00 között működik. Külsős vendégeknek a pénztár 8:00-kor nyit és 21:00-kor zár, 11:30–12:00 és 16:30–16:40 között szünettel.",
+        "sourceUrl": "https://thv.hu/wellness/medence/",
+        "fetchedAt": "2026-12-10T07:53:37Z",
+        "sourceFingerprint": "539f24a72869cb2cb03e",
+        "verifiedSourceUrl": "https://thv.hu/wellness/medence/",
+        "status": "verified",
+        "note": "Az üzemeltető forrásában az érintett fürdőrész és a nyitvatartás azonosítható.",
+        "attemptedAt": "2026-12-10T07:53:37Z"
+      }
+    },
+    "abonyi-termal-es-strandfurdo": {
+      "price": {
+        "verifiedAt": "2026-12-10T07:53:37Z",
+        "value": "A városi termál- és strandfürdő szezonálisan zárva tart, az önkormányzat a következő nyitást májusra tervezi. Jelenleg nincs igénybe vehető napijegy.",
+        "sourceUrl": "https://abony.hu/varosunk/varosi-termal-es-strandfurdo",
+        "fetchedAt": "2026-12-10T07:53:37Z",
+        "verifiedSourceUrl": "https://abony.hu/varosunk/varosi-termal-es-strandfurdo",
+        "validThrough": "2027-04-30",
+        "status": "verified",
+        "note": "Az üzemeltető forrása megerősíti a feltüntetett díjat vagy jegyváltási feltételeket.",
+        "attemptedAt": "2026-12-10T07:53:37Z"
+      },
+      "hours": {
+        "verifiedAt": "2026-12-10T07:53:37Z",
+        "value": "A strand az önkormányzati tájékoztatás szerint zárva; újranyitás előtt érdemes érdeklődni.",
+        "verifiedSourceUrl": "https://abony.hu/varosunk/varosi-termal-es-strandfurdo",
+        "sourceUrl": "https://abony.hu/varosunk/varosi-termal-es-strandfurdo",
+        "fetchedAt": "2026-12-10T07:53:37Z",
+        "status": "verified",
+        "note": "Az üzemeltető forrásában az érintett fürdőrész és a nyitvatartás azonosítható.",
+        "attemptedAt": "2026-12-10T07:53:37Z"
+      }
+    },
+    "barcsi-gyogyfurdo": {
+      "price": {
+        "verifiedAt": "2026-12-10T07:53:37Z",
+        "value": "Felnőtt egész napos fürdőbelépő 4 600 Ft.",
+        "verifiedSourceUrl": "https://www.gyogyfurdo-barcs.hu/arlista",
+        "sourceUrl": "https://www.gyogyfurdo-barcs.hu/arlista",
+        "fetchedAt": "2026-12-10T07:53:37Z",
+        "sourceFingerprint": "b46d92924f4dcb213ddb",
+        "amountHuf": 4600,
+        "status": "verified",
+        "note": "Az üzemeltető forrása megerősíti a feltüntetett díjat vagy jegyváltási feltételeket.",
+        "attemptedAt": "2026-12-10T07:53:37Z"
+      },
+      "hours": {
+        "verifiedAt": "2026-12-10T07:53:37Z",
+        "value": "Hétköznap 10:00–19:00, hétvégén és ünnepnapon 9:00–19:00. Többnapos ünnepen a fürdő egyeztetést kér.",
+        "verifiedSourceUrl": "https://www.gyogyfurdo-barcs.hu/arlista",
+        "sourceUrl": "https://www.gyogyfurdo-barcs.hu/arlista",
+        "fetchedAt": "2026-12-10T07:53:37Z",
+        "sourceFingerprint": "f3381eee2c41b7f3dbdf",
+        "status": "verified",
+        "note": "Az üzemeltető forrásában az érintett fürdőrész és a nyitvatartás azonosítható.",
+        "attemptedAt": "2026-12-10T07:53:37Z"
+      }
+    },
+    "csokonyavisontai-gyogyfurdo": {
+      "price": {
+        "verifiedAt": "2026-12-10T07:53:37Z",
+        "value": "A teljes árú felnőtt fürdőjegy 3 990 Ft. A délutáni jegy külön díjtétel.",
+        "sourceUrl": "https://www.csokonyathermal.hu/gyogyfurdo-arak",
+        "fetchedAt": "2026-12-10T07:53:37Z",
+        "verifiedSourceUrl": "https://www.csokonyathermal.hu/gyogyfurdo-arak",
+        "amountHuf": 3990,
+        "status": "verified",
+        "note": "Az üzemeltető forrása megerősíti a feltüntetett díjat vagy jegyváltási feltételeket.",
+        "attemptedAt": "2026-12-10T07:53:37Z"
+      },
+      "hours": {
+        "verifiedAt": "2026-12-10T07:53:37Z",
+        "value": "Téli rend: hétfő–szerda zárva, csütörtök–vasárnap 10:00–17:00. December 24–25. és 2027. január 10–31. zárva.",
+        "verifiedSourceUrl": "https://www.csokonyathermal.hu/kapcsolat",
+        "sourceUrl": "https://www.csokonyathermal.hu/kapcsolat",
+        "fetchedAt": "2026-12-10T07:53:37Z",
+        "sourceFingerprint": "8ba9ea28a1c7101b5b3d",
+        "validThrough": "2027-04-13",
+        "status": "verified",
+        "note": "Az üzemeltető forrásában az érintett fürdőrész és a nyitvatartás azonosítható.",
+        "attemptedAt": "2026-12-10T07:53:37Z"
+      }
+    },
+    "igali-gyogyfurdo": {
+      "price": {
+        "verifiedAt": "2026-12-10T07:53:37Z",
+        "value": "Normál felnőtt belépő (20–60 év) 4 500 Ft.",
+        "verifiedSourceUrl": "https://igalfurdo.hu/nyitvatartas-arak",
+        "sourceUrl": "https://igalfurdo.hu/nyitvatartas-arak",
+        "fetchedAt": "2026-12-10T07:53:37Z",
+        "sourceFingerprint": "9390a5e32d70d56d12c5",
+        "amountHuf": 4500,
+        "status": "verified",
+        "note": "Az üzemeltető forrása megerősíti a feltüntetett díjat vagy jegyváltási feltételeket.",
+        "attemptedAt": "2026-12-10T07:53:37Z"
+      },
+      "hours": {
+        "verifiedAt": "2026-12-10T07:53:37Z",
+        "value": "Hétköznap és hétvégén 9:00–18:00.",
+        "verifiedSourceUrl": "https://igalfurdo.hu/nyitvatartas-arak",
+        "sourceUrl": "https://igalfurdo.hu/nyitvatartas-arak",
+        "fetchedAt": "2026-12-10T07:53:37Z",
+        "sourceFingerprint": "55a9fbf465f4ce5046e0",
+        "status": "verified",
+        "note": "Az üzemeltető forrásában az érintett fürdőrész és a nyitvatartás azonosítható.",
+        "attemptedAt": "2026-12-10T07:53:37Z"
+      }
+    },
+    "kaposvari-gyogyfurdo": {
+      "price": {
+        "verifiedAt": "2026-12-10T07:54:55Z",
+        "value": "A gyógyfürdő egész napos felnőttjegye 2 650 Ft. Az élményfürdővel és az uszodával kombinált jegy külön kategória.",
+        "sourceUrl": "https://www.viragfurdo.hu/arak-kartyak-elfogadasa",
+        "attemptedAt": "2026-12-10T07:54:55Z",
+        "fetchedAt": "2026-12-10T07:54:55Z",
+        "verifiedSourceUrl": "https://www.viragfurdo.hu/arak-kartyak-elfogadasa",
+        "amountHuf": 2650,
+        "status": "verified",
+        "note": "Az üzemeltető forrása megerősíti a feltüntetett díjat vagy jegyváltási feltételeket."
+      },
+      "hours": {
+        "verifiedAt": "2026-12-10T07:54:55Z",
+        "value": "A gyógyfürdő hétfőtől vasárnapig 9:00–20:00.",
+        "verifiedSourceUrl": "https://www.viragfurdo.hu/nyitvatartas",
+        "sourceUrl": "https://www.viragfurdo.hu/nyitvatartas",
+        "attemptedAt": "2026-12-10T07:54:55Z",
+        "fetchedAt": "2026-12-10T07:54:55Z",
+        "sourceFingerprint": "37e39a0387a2d2524ba9",
+        "status": "verified",
+        "note": "Az üzemeltető forrásában az érintett fürdőrész és a nyitvatartás azonosítható."
+      }
+    },
+    "nagyatadi-termal-es-gyogyfurdo": {
+      "price": {
+        "verifiedAt": "2026-12-10T07:53:37Z",
+        "value": "Felnőtt medencefürdőjegy a nagyatádi gyógyfürdőben 3 500 Ft a normál díjszabás szerint.",
+        "sourceUrl": "https://nagyatadifurdok.hu/elerhetoseg-nyitvatartas/",
+        "fetchedAt": "2026-12-10T07:53:37Z",
+        "verifiedSourceUrl": "https://nagyatadifurdok.hu/elerhetoseg-nyitvatartas/",
+        "amountHuf": 3500,
+        "status": "verified",
+        "note": "Az üzemeltető forrása megerősíti a feltüntetett díjat vagy jegyváltási feltételeket.",
+        "attemptedAt": "2026-12-10T07:53:37Z"
+      },
+      "hours": {
+        "verifiedAt": "2026-12-10T07:53:37Z",
+        "value": "A beltéri medencék egész évben mindennap 8:00–18:00.",
+        "verifiedSourceUrl": "https://nagyatad.hu/turizmus/nagyatadi-furdok/",
+        "sourceUrl": "https://nagyatad.hu/turizmus/nagyatadi-furdok/",
+        "fetchedAt": "2026-12-10T07:53:37Z",
+        "sourceFingerprint": "92307987a24a74c0de00",
+        "status": "verified",
+        "note": "Az üzemeltető forrásában az érintett fürdőrész és a nyitvatartás azonosítható.",
+        "attemptedAt": "2026-12-10T07:53:37Z"
+      }
+    },
+    "kisvardai-varfurdo": {
+      "price": {
+        "verifiedAt": "2026-12-10T07:53:37Z",
+        "value": "Felnőtt belépő az önkormányzati díjszabás szerint 4 200 Ft. A díjszabás nem igazolja az újranyitást.",
+        "verifiedSourceUrl": "https://www.kisvarda.hu/a-kisvardai-strand-a-varose/",
+        "sourceUrl": "https://www.kisvarda.hu/a-kisvardai-strand-a-varose/",
+        "fetchedAt": "2026-12-10T07:53:37Z",
+        "sourceFingerprint": "1bad8fc4f522c63985d8",
+        "amountHuf": 4200,
+        "validThrough": "2027-04-30",
+        "status": "verified",
+        "note": "Az üzemeltető forrása megerősíti a feltüntetett díjat vagy jegyváltási feltételeket.",
+        "attemptedAt": "2026-12-10T07:53:37Z"
+      },
+      "hours": {
+        "verifiedAt": "2026-12-10T07:53:37Z",
+        "value": "A Kisvárdai Várfürdő és Élménypark önkormányzati téli rendje: hétfőn zárva, kedden és szerdán 13:00–21:00, csütörtöktől vasárnapig 9:00–21:00.",
+        "sourceUrl": "https://www.kisvarda.hu/a-kisvardai-strand-a-varose/",
+        "fetchedAt": "2026-12-10T07:53:37Z",
+        "sourceFingerprint": "7e292641bbef6e550b30",
+        "verifiedSourceUrl": "https://www.kisvarda.hu/a-kisvardai-strand-a-varose/",
+        "validThrough": "2027-04-30",
+        "status": "verified",
+        "note": "Az üzemeltető forrásában az érintett fürdőrész és a nyitvatartás azonosítható.",
+        "attemptedAt": "2026-12-10T07:53:37Z"
+      }
+    },
+    "aquarius-elmenyfurdo": {
+      "price": {
+        "verifiedAt": "2026-12-10T07:53:37Z",
+        "value": "Felnőtt komplex jegy az Élmény- és Termálvilágba hétköznap 7 600 Ft, hétvégén és munkaszüneti napon 7 900 Ft.",
+        "verifiedSourceUrl": "https://www.aquariusspa.hu/hu/prices",
+        "sourceUrl": "https://www.aquariusspa.hu/hu/prices",
+        "fetchedAt": "2026-12-10T07:53:37Z",
+        "status": "verified",
+        "note": "Az üzemeltető forrása megerősíti a feltüntetett díjat vagy jegyváltási feltételeket.",
+        "attemptedAt": "2026-12-10T07:53:37Z"
+      },
+      "hours": {
+        "verifiedAt": "2026-12-10T07:53:37Z",
+        "value": "Az Aquarius Élményfürdő alapnyitvatartása mindennap 9:00–20:00.",
+        "verifiedSourceUrl": "https://www.aquariusspa.hu/hu/nyitvatartas",
+        "sourceUrl": "https://www.aquariusspa.hu/hu/nyitvatartas",
+        "fetchedAt": "2026-12-10T07:53:37Z",
+        "sourceFingerprint": "c0770593837fa01b0f1f",
+        "status": "verified",
+        "note": "Az üzemeltető forrásában az érintett fürdőrész és a nyitvatartás azonosítható.",
+        "attemptedAt": "2026-12-10T07:53:37Z"
+      }
+    },
+    "gunarasi-gyogyfurdo": {
+      "price": {
+        "verifiedAt": "2026-12-10T07:53:37Z",
+        "value": "A fedett gyógyfürdő egész napos teljes árú felnőtt belépője 5 000 Ft.",
+        "sourceUrl": "http://www.gunarasfurdo.hu/arak.html",
+        "fetchedAt": "2026-12-10T07:53:37Z",
+        "sourceFingerprint": "f4a0987db91ac785560f",
+        "verifiedSourceUrl": "http://www.gunarasfurdo.hu/arak.html",
+        "amountHuf": 5000,
+        "status": "verified",
+        "note": "Az üzemeltető forrása megerősíti a feltüntetett díjat vagy jegyváltási feltételeket.",
+        "attemptedAt": "2026-12-10T07:53:37Z"
+      },
+      "hours": {
+        "verifiedAt": "2026-12-10T07:53:37Z",
+        "value": "A fedett gyógyfürdő hétfőtől péntekig 8:00–19:00, szombaton és vasárnap 9:00–19:00 között látogatható.",
+        "sourceUrl": "http://www.gunarasfurdo.hu/",
+        "fetchedAt": "2026-12-10T07:53:37Z",
+        "sourceFingerprint": "0052d02796c7c847646c",
+        "verifiedSourceUrl": "http://www.gunarasfurdo.hu/",
+        "status": "verified",
+        "note": "Az üzemeltető forrásában az érintett fürdőrész és a nyitvatartás azonosítható.",
+        "attemptedAt": "2026-12-10T07:53:37Z"
+      }
+    },
+    "dunafoldvari-gyogyfurdo": {
+      "price": {
+        "verifiedAt": "2026-12-10T07:53:37Z",
+        "value": "A gyógyfürdő és strand egész napos felnőttjegye 2 800 Ft.",
+        "sourceUrl": "https://dunafoldvar.hu/storage/media/files/strand-ar-hun-2026-05-01-tol.pdf",
+        "fetchedAt": "2026-12-10T07:53:37Z",
+        "verifiedSourceUrl": "https://dunafoldvar.hu/storage/media/files/strand-ar-hun-2026-05-01-tol.pdf",
+        "amountHuf": 2800,
+        "status": "verified",
+        "note": "Az üzemeltető forrása megerősíti a feltüntetett díjat vagy jegyváltási feltételeket.",
+        "attemptedAt": "2026-12-10T07:53:37Z"
+      },
+      "hours": {
+        "verifiedAt": "2026-12-10T07:53:37Z",
+        "value": "A gyógyfürdő egész évben 8:30–19:00.",
+        "verifiedSourceUrl": "https://dunafoldvar.hu/oldal/dunafoldvari-gyogyfurdo/",
+        "sourceUrl": "https://dunafoldvar.hu/oldal/dunafoldvari-gyogyfurdo/",
+        "fetchedAt": "2026-12-10T07:53:37Z",
+        "sourceFingerprint": "f9844d0fb9d110dbaed9",
+        "status": "verified",
+        "note": "Az üzemeltető forrásában az érintett fürdőrész és a nyitvatartás azonosítható.",
+        "attemptedAt": "2026-12-10T07:53:37Z"
+      }
+    },
+    "bukfurdo-thermal-spa": {
+      "price": {
+        "verifiedAt": "2026-12-10T07:53:37Z",
+        "value": "Felnőtt fürdőbelépő hétfőtől csütörtökig 6 550 Ft, péntektől vasárnapig és kiemelt időszakban 7 650 Ft.",
+        "verifiedSourceUrl": "https://bukfurdo.hu/furdo-arak",
+        "sourceUrl": "https://bukfurdo.hu/furdo-arak",
+        "fetchedAt": "2026-12-10T07:53:37Z",
+        "sourceFingerprint": "a59fc234b581783a7801",
+        "status": "verified",
+        "note": "Az üzemeltető forrása megerősíti a feltüntetett díjat vagy jegyváltási feltételeket.",
+        "attemptedAt": "2026-12-10T07:53:37Z"
+      },
+      "hours": {
+        "verifiedAt": "2026-12-10T07:53:37Z",
+        "value": "A fürdő alapnyitvatartása hétfő–csütörtök 9:00–18:00, pénteken és vasárnap 9:00–19:00, szombaton 9:00–20:00. A téli szünetre külön rend érvényes.",
+        "verifiedSourceUrl": "https://bukfurdo.hu/nyitvatartas",
+        "sourceUrl": "https://bukfurdo.hu/nyitvatartas",
+        "fetchedAt": "2026-12-10T07:53:37Z",
+        "sourceFingerprint": "55ce8ed4455e6febe852",
+        "status": "verified",
+        "note": "Az üzemeltető forrásában az érintett fürdőrész és a nyitvatartás azonosítható.",
+        "attemptedAt": "2026-12-10T07:53:37Z"
+      }
+    },
+    "vulkan-gyogy-es-elmenyfurdo": {
+      "price": {
+        "verifiedAt": "2026-12-10T07:53:37Z",
+        "value": "Felnőtt napijegy szeptember–május hétköznapjain 1 950 Ft, kiemelt időben, hétvégén és ünnepnapon 2 950 Ft.",
+        "verifiedSourceUrl": "https://vulkanfurdo.hu/arak/",
+        "sourceUrl": "https://vulkanfurdo.hu/arak/",
+        "fetchedAt": "2026-12-10T07:53:37Z",
+        "sourceFingerprint": "ed12b25fc22d1f51aa74",
+        "status": "verified",
+        "note": "Az üzemeltető forrása megerősíti a feltüntetett díjat vagy jegyváltási feltételeket.",
+        "attemptedAt": "2026-12-10T07:53:37Z"
+      },
+      "hours": {
+        "verifiedAt": "2026-12-10T07:53:37Z",
+        "value": "Elő- és utószezonban (szeptember–május) mindennap 10:00–19:00.",
+        "verifiedSourceUrl": "https://vulkanfurdo.hu/kapcsolat/",
+        "sourceUrl": "https://vulkanfurdo.hu/kapcsolat/",
+        "fetchedAt": "2026-12-10T07:53:37Z",
+        "sourceFingerprint": "a25bdc29681f7caab3f1",
+        "status": "verified",
+        "note": "Az üzemeltető forrásában az érintett fürdőrész és a nyitvatartás azonosítható.",
+        "attemptedAt": "2026-12-10T07:53:37Z"
+      }
+    },
+    "sarvari-gyogy-es-wellnessfurdo": {
+      "price": {
+        "verifiedAt": "2026-12-10T07:53:37Z",
+        "value": "Fürdő-világ felnőtt napijegy 6 600 Ft a kiemelt időszakon kívül, 8 900 Ft minden pénteken, szombaton, vasárnap és a kiemelt időszakokban. December 21–31. végig kiemelt időszak.",
+        "sourceUrl": "https://sarvarfurdo.hu/arak",
+        "fetchedAt": "2026-12-10T07:53:37Z",
+        "sourceFingerprint": "cd3c4a91bbe11a43314f",
+        "verifiedSourceUrl": "https://sarvarfurdo.hu/arak",
+        "validThrough": "2026-12-31",
+        "status": "verified",
+        "note": "Az üzemeltető forrása megerősíti a feltüntetett díjat vagy jegyváltási feltételeket.",
+        "attemptedAt": "2026-12-10T07:53:37Z"
+      },
+      "hours": {
+        "verifiedAt": "2026-12-10T07:53:37Z",
+        "value": "Gyógyfürdő 9:00–21:00, nyugdíjas keddeken 8:30–21:00. December 24-én zárva.",
+        "verifiedSourceUrl": "https://sarvarfurdo.hu/nyitvatartas",
+        "sourceUrl": "https://sarvarfurdo.hu/nyitvatartas",
+        "fetchedAt": "2026-12-10T07:53:37Z",
+        "sourceFingerprint": "5ffb500e9a493b123e04",
+        "status": "verified",
+        "note": "Az üzemeltető forrásában az érintett fürdőrész és a nyitvatartás azonosítható.",
+        "attemptedAt": "2026-12-10T07:53:37Z"
+      }
+    },
+    "st-gotthard-spa-wellness": {
+      "price": {
+        "verifiedAt": "2026-12-10T07:53:37Z",
+        "value": "Felnőtt napijegy 5 700 Ft, kiemelt időszakban 6 000 Ft.",
+        "verifiedSourceUrl": "https://gotthardfurdo.hu/furdo-arak",
+        "sourceUrl": "https://gotthardfurdo.hu/furdo-arak",
+        "fetchedAt": "2026-12-10T07:53:37Z",
+        "sourceFingerprint": "6191896f96424871c5f4",
+        "status": "verified",
+        "note": "Az üzemeltető forrása megerősíti a feltüntetett díjat vagy jegyváltási feltételeket.",
+        "attemptedAt": "2026-12-10T07:53:37Z"
+      },
+      "hours": {
+        "verifiedAt": "2026-12-10T07:53:37Z",
+        "value": "Élményfürdő vasárnap–csütörtök 9:00–19:00, péntek–szombat és ünnepnapok 9:00–20:00; rendkívüli ünnepi rend lehetséges.",
+        "verifiedSourceUrl": "https://gotthardfurdo.hu/nyitvatartas",
+        "sourceUrl": "https://gotthardfurdo.hu/nyitvatartas",
+        "fetchedAt": "2026-12-10T07:53:37Z",
+        "sourceFingerprint": "5ad13d7a5a98f00a7584",
+        "status": "verified",
+        "note": "Az üzemeltető forrásában az érintett fürdőrész és a nyitvatartás azonosítható.",
+        "attemptedAt": "2026-12-10T07:53:37Z"
+      }
+    },
+    "varkertfurdo": {
+      "price": {
+        "verifiedAt": "2026-12-10T07:53:37Z",
+        "value": "Teljes árú egész napos belépőjegy 5 900 Ft. A pápai lakosok kedvezményes jegye külön kategória.",
+        "sourceUrl": "https://varkertfurdo.hu/belepojegyek-es-berletek/",
+        "fetchedAt": "2026-12-10T07:53:37Z",
+        "sourceFingerprint": "6c965bdf2c47b39b57e8",
+        "verifiedSourceUrl": "https://varkertfurdo.hu/belepojegyek-es-berletek/",
+        "amountHuf": 5900,
+        "status": "verified",
+        "note": "Az üzemeltető forrása megerősíti a feltüntetett díjat vagy jegyváltási feltételeket.",
+        "attemptedAt": "2026-12-10T07:53:37Z"
+      },
+      "hours": {
+        "verifiedAt": "2026-12-10T07:53:37Z",
+        "value": "Termálfürdő mindennap 9:00–20:00.",
+        "verifiedSourceUrl": "https://varkertfurdo.hu/nyitvatartas/",
+        "sourceUrl": "https://varkertfurdo.hu/nyitvatartas/",
+        "fetchedAt": "2026-12-10T07:53:37Z",
+        "sourceFingerprint": "e4f3e0fe950dcbca6dc5",
+        "status": "verified",
+        "note": "Az üzemeltető forrásában az érintett fürdőrész és a nyitvatartás azonosítható.",
+        "attemptedAt": "2026-12-10T07:53:37Z"
+      }
+    },
+    "hevizi-tofurdo": {
+      "price": {
+        "verifiedAt": "2026-12-10T07:53:37Z",
+        "value": "Egész napos jegy ebben a díjszabási időszakban nem kapható. A teljes árú, kétórás tófürdőjegy 3 000 Ft.",
+        "sourceUrl": "https://www.heviz.hu/hu/a-hevizi-to/tofurdo-arak-es-nyitvatartas",
+        "fetchedAt": "2026-12-10T07:53:37Z",
+        "sourceFingerprint": "3faad1d8ecef7510e848",
+        "verifiedSourceUrl": "https://www.heviz.hu/hu/a-hevizi-to/tofurdo-arak-es-nyitvatartas",
+        "validThrough": "2027-03-21",
+        "status": "verified",
+        "note": "Az üzemeltető forrása megerősíti a feltüntetett díjat vagy jegyváltási feltételeket.",
+        "attemptedAt": "2026-12-10T07:53:37Z"
+      },
+      "hours": {
+        "verifiedAt": "2026-12-10T07:53:37Z",
+        "value": "A Tófürdő november 2. és február 14. között 9:00–16:30-ig tart nyitva. Belépés a Festetics Fürdőházon keresztül.",
+        "sourceUrl": "https://www.heviz.hu/hu/a-hevizi-to/tofurdo-arak-es-nyitvatartas",
+        "fetchedAt": "2026-12-10T07:53:37Z",
+        "sourceFingerprint": "b2f35eee1bfdf9c39fd0",
+        "verifiedSourceUrl": "https://www.heviz.hu/hu/a-hevizi-to/tofurdo-arak-es-nyitvatartas",
+        "validThrough": "2027-02-14",
+        "status": "verified",
+        "note": "Az üzemeltető forrásában az érintett fürdőrész és a nyitvatartás azonosítható.",
+        "attemptedAt": "2026-12-10T07:53:37Z"
+      }
+    },
+    "lenti-termalfurdo-szent-gyorgy": {
+      "price": {
+        "verifiedAt": "2026-12-10T07:53:37Z",
+        "value": "Egész napos felnőtt fürdőbelépő normál időszakban 5 700 Ft (18 év felett, általános ár).",
+        "verifiedSourceUrl": "https://therme.balanceresort.hu/arak",
+        "sourceUrl": "https://therme.balanceresort.hu/arak",
+        "fetchedAt": "2026-12-10T07:53:37Z",
+        "sourceFingerprint": "cc7c29859caa820a1493",
+        "amountHuf": 5700,
+        "status": "verified",
+        "note": "Az üzemeltető forrása megerősíti a feltüntetett díjat vagy jegyváltási feltételeket.",
+        "attemptedAt": "2026-12-10T07:53:37Z"
+      },
+      "hours": {
+        "verifiedAt": "2026-12-10T07:53:37Z",
+        "value": "A fürdő nyitvatartása 9:00–19:00; a medencékre külön rend vonatkozik.",
+        "verifiedSourceUrl": "https://therme.balanceresort.hu/nyitvatartas",
+        "sourceUrl": "https://therme.balanceresort.hu/nyitvatartas",
+        "fetchedAt": "2026-12-10T07:53:37Z",
+        "sourceFingerprint": "6f9c918a6d2bb1e1ad79",
+        "status": "verified",
+        "note": "Az üzemeltető forrásában az érintett fürdőrész és a nyitvatartás azonosítható.",
+        "attemptedAt": "2026-12-10T07:53:37Z"
+      }
+    },
+    "zalakarosi-furdo-granit": {
+      "price": {
+        "verifiedAt": "2026-12-10T07:53:37Z",
+        "value": "Felnőtt napijegy a fedett- és élményfürdőbe december 17-ig 6 700 Ft, kiemelt időszakban 7 400 Ft. Péntek, szombat, vasárnap, a tanévközi szünetek, hosszú hétvégék és ünnepnapok kiemeltek. December 18-tól az új árak 6 900 és 7 630 Ft.",
+        "sourceUrl": "https://zkf.hu/araink/belepojegyarak/",
+        "fetchedAt": "2026-12-10T07:53:37Z",
+        "sourceFingerprint": "a10427d7cc70dd681f1b",
+        "verifiedSourceUrl": "https://zkf.hu/araink/belepojegyarak/",
+        "validThrough": "2026-12-17",
+        "status": "verified",
+        "note": "Az üzemeltető forrása megerősíti a feltüntetett díjat vagy jegyváltási feltételeket.",
+        "attemptedAt": "2026-12-10T07:53:37Z"
+      },
+      "hours": {
+        "verifiedAt": "2026-12-10T07:53:37Z",
+        "value": "A fedett fürdő kiemelt és normál időszakban egyaránt 9:00–19:00.",
+        "verifiedSourceUrl": "https://zkf.hu/nyitvatartas/",
+        "sourceUrl": "https://zkf.hu/nyitvatartas/",
+        "fetchedAt": "2026-12-10T07:53:37Z",
+        "sourceFingerprint": "40414d1b13dffa51a3cc",
+        "status": "verified",
+        "note": "Az üzemeltető forrásában az érintett fürdőrész és a nyitvatartás azonosítható.",
+        "attemptedAt": "2026-12-10T07:53:37Z"
+      }
+    },
+    "kehida-termal-gyogyfurdo": {
+      "price": {
+        "verifiedAt": "2026-12-10T07:53:37Z",
+        "value": "Felnőtt egész napos alapjegy szezonon kívül 5 600 Ft, kiemelt időszakban 6 400 Ft.",
+        "verifiedSourceUrl": "https://kehidatermal.hu/arak",
+        "sourceUrl": "https://kehidatermal.hu/arak",
+        "fetchedAt": "2026-12-10T07:53:37Z",
+        "sourceFingerprint": "d794e57e12a9f06ce8aa",
+        "status": "verified",
+        "note": "Az üzemeltető forrása megerősíti a feltüntetett díjat vagy jegyváltási feltételeket.",
+        "attemptedAt": "2026-12-10T07:53:37Z"
+      },
+      "hours": {
+        "verifiedAt": "2026-12-10T07:53:37Z",
+        "value": "A gyógy- és élményfürdő mindennap 9:00–20:00.",
+        "verifiedSourceUrl": "https://kehidatermal.hu/nyitva-tartas",
+        "sourceUrl": "https://kehidatermal.hu/nyitva-tartas",
+        "fetchedAt": "2026-12-10T07:53:37Z",
+        "sourceFingerprint": "07f78df5ec32c7f96659",
+        "status": "verified",
+        "note": "Az üzemeltető forrásában az érintett fürdőrész és a nyitvatartás azonosítható.",
+        "attemptedAt": "2026-12-10T07:53:37Z"
+      }
+    }
+  }
+}

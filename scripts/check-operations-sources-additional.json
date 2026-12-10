@@ -1,0 +1,117 @@
+{
+  "varosi-gyogy-es-strandfurdo": {
+    "site": "https://csongradfurdo.hu/",
+    "price": {
+      "url": "https://csongradfurdo.hu/arak-akciok/",
+      "checks": [
+        "ÁRLISTÁNK"
+      ],
+      "value": "Felnőtt napijegy 2 700 Ft.",
+      "assetUrl": "https://csongradfurdo.hu/wp-content/uploads/2025/04/Arjegyzek-2025.05.01.pdf",
+      "assetSha256": "8b4503e70d52cc861af139b8f286b08d877f6894971e42cca68660a464c39c14",
+      "amountHuf": 2700
+    },
+    "hours": {
+      "url": "https://csongradfurdo.hu/uj-nyitvatartas/",
+      "checks": [
+        "A Csongrádi Gyógyfürdő és Uszoda Április 1-től"
+      ],
+      "value": "Hétfő–csütörtök 6:00–20:00, péntek 6:00–21:00, szombat és vasárnap 8:00–21:00. A gyógyászatnak és a szaunának külön nyitvatartása van.",
+      "assetUrl": "https://csongradfurdo.hu/wp-content/uploads/2026/03/0-69c2bf41c42e4.jpg",
+      "assetSha256": "1f14560735314e950646025c4699a0b772b761fbc502be0034b732edb6d6be8d"
+    }
+  },
+  "szentesi-gyogyfurdo": {
+    "site": "https://www.szentes.hu/intezmenyek/egeszsegugyi/gyogyfurdo/",
+    "price": {
+      "url": "https://www.szentes.hu/intezmenyek/egeszsegugyi/gyogyfurdo/"
+    },
+    "hours": {
+      "url": "https://www.szentes.hu/intezmenyek/egeszsegugyi/gyogyfurdo/",
+      "checks": [
+        "Nyitvatartás: Hétfő 08 – 16 óra, Kedd – Péntek 08- 20 óra, Szombat, Vasárnap 09-20 óra"
+      ],
+      "value": "Hétfő 8:00–16:00, keddtől péntekig 8:00–20:00, szombaton és vasárnap 9:00–20:00."
+    }
+  },
+  "balfi-gyogyfurdokorhaz": {
+    "site": "https://sopronigyogykozpont.hu/Szakteruleteink/MozgasszerviRehabilitacioBalf",
+    "price": {
+      "url": "https://sopronigyogykozpont.hu/Szakteruleteink/MozgasszerviRehabilitacioBalf"
+    },
+    "hours": {
+      "url": "https://sopronigyogykozpont.hu/Szakteruleteink/MozgasszerviRehabilitacioBalf",
+      "checks": [
+        "Felhívjuk figyelmüket, hogy a pénztár szombaton és vasárnap nem üzemel,",
+        "így a hétvégére tervezett fürdőzéshez szükséges jegyeiket, kérjük,",
+        "szíveskedjenek elővételben megváltani!",
+        "Uszoda működési rendje:",
+        "Fürdővendégeinket keddtől péntekig, 07:00 órától 15:00 óráig,",
+        "szombaton 08:00 órától 12:00 óráig várjuk.",
+        "Tájékoztatjuk betegeinket és fürdővendégeinket, hogy uszodánk műszaki karbantartási munkálatok miatt",
+        "2026. december 24-től 2027. január 4-ig zárva tart.",
+        "Tájékoztatjuk fürdővendégeinket és betegeinket, hogy a gyógymedence 2026.11.24-től karbantartási munkálatok miatt zárva tart."
+      ],
+      "value": "Az uszoda keddtől péntekig 7:00–15:00, szombaton 8:00–12:00 látogatható. Szombatra előre kell jegyet váltani. Az uszoda 2026. december 24-től 2027. január 4-ig zárva tart. A gyógymedence külön karbantartás miatt november 24-től zárva van.",
+      "validThrough": "2027-01-04"
+    }
+  },
+  "hotel-beke-gyogyszallo": {
+    "site": "https://www.hunguest.eu/hu/hotel/hajduszoboszlo/hunguest_hotel_beke/beke_thermal_spa/informacio_nem_szallovendegek_reszere/",
+    "price": {
+      "url": "https://www.hunguest.eu/hu/hotel/hajduszoboszlo/hunguest_hotel_beke/beke_thermal_spa/informacio_nem_szallovendegek_reszere/",
+      "checks": [
+        "Fürdőbelépők árai (egyszeri belépésre vonatkozik) Napi jegy – felnőtt 5 000 Ft"
+      ],
+      "value": "Felnőtt napijegy külső vendégeknek 5 000 Ft, egyszeri belépéssel.",
+      "amountHuf": 5000
+    },
+    "hours": {
+      "url": "https://www.hunguest.eu/hu/hotel/hajduszoboszlo/hunguest_hotel_beke/beke_thermal_spa/informacio_nem_szallovendegek_reszere/",
+      "checks": [
+        "NYITVATARTÁS NEM SZÁLLÓVENDÉGEK RÉSZÉRE:",
+        "Minden nap: 10:00-20:00 (a medencék zárása 19:30)",
+        "Ünnepnapokon: normál nyitvatartási rend szerint | kivéve december 24-január 1 között"
+      ],
+      "value": "Külső vendégeknek naponta 10:00–20:00, a medencéket 19:30-kor zárják. December 24. és január 1. között eltérő rend érvényes.",
+      "validThrough": "2026-12-23"
+    }
+  },
+  "allami-gyogyfurdo-korhaz": {
+    "site": "https://www.paradfurdo.hu/korhazi-szolgaltatasok/",
+    "price": {
+      "url": "https://www.paradfurdo.hu/korhazi-szolgaltatasok/",
+      "checks": [
+        "Járóbetegek által fizetett térítési díjak, vényre felírt gyógyászati ellátások igénybevétele esetén:",
+        "GYÓGYVIZES KÁDFÜRDŐ (FENYŐ) | 2000 Ft",
+        "GYÓGYVIZES KÁDFÜRDŐ (TIMSÓS) | 1500 Ft",
+        "GYÓGYVIZES KÁDFÜRDŐ (KÉNES) | 3500 Ft"
+      ],
+      "value": "Vényre felírt kádfürdők járóbeteg-önrésze alkalmanként: timsós 1 500 Ft, fenyő 2 000 Ft, kénes 3 500 Ft. Ezek kezelési díjak."
+    },
+    "hours": {
+      "url": "https://www.paradfurdo.hu/betegtajekoztato/"
+    }
+  },
+  "borbala-gyogyfurdo": {
+    "site": "https://borbalafurdo.hu/",
+    "price": {
+      "url": "https://borbalafurdo.hu/borbala-gyogyfurdo/arjegyzek/"
+    },
+    "hours": {
+      "url": "https://borbalafurdo.hu/"
+    }
+  },
+  "szendioxid-gyogygazfurdo-mofetta": {
+    "site": "https://www.mofetta.info/",
+    "price": {
+      "url": "https://www.mofetta.info/szolgaltatasok",
+      "checks": [
+        "Érvényes: 2026. június 1-től.",
+        "Széndioxid gyógygáz kezelés​ Teljes áron 3.000.- Ft./fő TB támogatással 2.000.- Ft./fő Közgyógyellátásra 1.800.- Ft./fő"
+      ],
+      "value": "Szén-dioxid-gyógygázkezelés alkalmanként 3 000 Ft, TB-támogatással 2 000 Ft, közgyógyellátással 1 800 Ft.",
+      "validFrom": "2026-06-01"
+    }
+  }
+}

@@ -1,0 +1,973 @@
+{
+  "checkedAt": "2026-12-10",
+  "provider": "Mangrove",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "baths": {
+    "kalocsa-csajda-uszoda-es-gyogyfurdo": {
+      "status": "no_match",
+      "checkedAt": "2026-12-10",
+      "sourceUrl": "https://mangrove.reviews/search?sub=geo%3A46.5325371%2C18.9894075%3Fq%3DKalocsa%2BCsajda-Uszoda%2B%25C3%25A9s%2BGy%25C3%25B3gyf%25C3%25BCrd%25C5%2591%26u%3D500",
+      "sampleCount": 0,
+      "ratedCount": 0,
+      "averageOutOf5": null,
+      "latestReviewAt": null,
+      "summary": null,
+      "credits": []
+    },
+    "kecskemeti-furdo": {
+      "status": "no_match",
+      "checkedAt": "2026-12-10",
+      "sourceUrl": "https://mangrove.reviews/search?sub=geo%3A46.9015642%2C19.6658157%3Fq%3DKecskem%25C3%25A9ti%2BF%25C3%25BCrd%25C5%2591%26u%3D500",
+      "sampleCount": 0,
+      "ratedCount": 0,
+      "averageOutOf5": null,
+      "latestReviewAt": null,
+      "summary": null,
+      "credits": []
+    },
+    "korhaz-rendelointezet-gyogyfurdo": {
+      "status": "no_match",
+      "checkedAt": "2026-12-10",
+      "sourceUrl": "https://mangrove.reviews/search?sub=geo%3A46.711815%2C19.837089%3Fq%3DKiskunf%25C3%25A9legyh%25C3%25A1zi%2BV%25C3%25A1rosi%2BK%25C3%25B3rh%25C3%25A1z-Rendel%25C5%2591int%25C3%25A9zet%2BGy%25C3%25B3gyf%25C3%25BCrd%25C5%2591%2B%25C3%25A9s%2BRehabilit%25C3%25A1ci%25C3%25B3s%2BK%25C3%25B6zpont%26u%3D500",
+      "sampleCount": 0,
+      "ratedCount": 0,
+      "averageOutOf5": null,
+      "latestReviewAt": null,
+      "summary": null,
+      "credits": []
+    },
+    "halasthermal-gyogyfurdo": {
+      "status": "no_match",
+      "checkedAt": "2026-12-10",
+      "sourceUrl": "https://mangrove.reviews/search?sub=geo%3A46.4313406%2C19.4700605%3Fq%3DKiskunhalasi%2BTerm%25C3%25A1l%2BGy%25C3%25B3gyf%25C3%25BCrd%25C5%2591%2B%25C3%25A9s%2BStrand%26u%3D500",
+      "sampleCount": 0,
+      "ratedCount": 0,
+      "averageOutOf5": null,
+      "latestReviewAt": null,
+      "summary": null,
+      "credits": []
+    },
+    "jonathermal-gyogy-es-elmenyfurdo": {
+      "status": "no_match",
+      "checkedAt": "2026-12-10",
+      "sourceUrl": "https://mangrove.reviews/search?sub=geo%3A46.5238426%2C19.749046%3Fq%3DJonatherm%25C3%25A1l%2BGy%25C3%25B3gy-%2B%25C3%25A9s%2B%25C3%2589lm%25C3%25A9nyf%25C3%25BCrd%25C5%2591%26u%3D500",
+      "sampleCount": 0,
+      "ratedCount": 0,
+      "averageOutOf5": null,
+      "latestReviewAt": null,
+      "summary": null,
+      "credits": []
+    },
+    "barack-thermal-resort": {
+      "status": "no_match",
+      "checkedAt": "2026-12-10",
+      "sourceUrl": "https://mangrove.reviews/search?sub=geo%3A46.9370864%2C20.1224787%3Fq%3DBarack%2BThermal%2BResort%26u%3D500",
+      "sampleCount": 0,
+      "ratedCount": 0,
+      "averageOutOf5": null,
+      "latestReviewAt": null,
+      "summary": null,
+      "credits": []
+    },
+    "hullam-uszoda-strand-es-gyogyfurdo": {
+      "status": "no_match",
+      "checkedAt": "2026-12-10",
+      "sourceUrl": "https://mangrove.reviews/search?sub=geo%3A46.0716343%2C18.2201925%3Fq%3DHull%25C3%25A1mf%25C3%25BCrd%25C5%2591%26u%3D500",
+      "sampleCount": 0,
+      "ratedCount": 0,
+      "averageOutOf5": null,
+      "latestReviewAt": null,
+      "summary": null,
+      "credits": []
+    },
+    "eva-gyogyhaz": {
+      "status": "no_match",
+      "checkedAt": "2026-12-10",
+      "sourceUrl": "https://mangrove.reviews/search?sub=geo%3A46.0393401%2C18.2159662%3Fq%3D%25C3%2589rted-Veled%2BBarany%25C3%25A1ban%2BAlap%25C3%25ADtv%25C3%25A1ny%2B%25C3%2589va%2BGy%25C3%25B3gyh%25C3%25A1z%26u%3D500",
+      "sampleCount": 0,
+      "ratedCount": 0,
+      "averageOutOf5": null,
+      "latestReviewAt": null,
+      "summary": null,
+      "credits": []
+    },
+    "barathegyi-gyogyhaz-gyogyfurdo": {
+      "status": "no_match",
+      "checkedAt": "2026-12-10",
+      "sourceUrl": "https://mangrove.reviews/search?sub=geo%3A46.1573813%2C18.4087036%3Fq%3DBar%25C3%25A1thegyi%2BGy%25C3%25B3gyh%25C3%25A1z%2BGy%25C3%25B3gyf%25C3%25BCrd%25C5%2591%26u%3D500",
+      "sampleCount": 0,
+      "ratedCount": 0,
+      "averageOutOf5": null,
+      "latestReviewAt": null,
+      "summary": null,
+      "credits": []
+    },
+    "harkanyi-gyogy-es-strandfurdo": {
+      "status": "no_match",
+      "checkedAt": "2026-12-10",
+      "sourceUrl": "https://mangrove.reviews/search?sub=geo%3A45.8518077%2C18.238444%3Fq%3DHark%25C3%25A1nyi%2BGy%25C3%25B3gy-%2B%25C3%25A9s%2BStrandf%25C3%25BCrd%25C5%2591%26u%3D500",
+      "sampleCount": 0,
+      "ratedCount": 0,
+      "averageOutOf5": null,
+      "latestReviewAt": null,
+      "summary": null,
+      "credits": []
+    },
+    "termal-rehabilitacios-centrum": {
+      "status": "no_match",
+      "checkedAt": "2026-12-10",
+      "sourceUrl": "https://mangrove.reviews/search?sub=geo%3A45.8505169%2C18.239864%3Fq%3DPTE%2BKK%2BHark%25C3%25A1nyi%2BTerm%25C3%25A1l%2BRehabilit%25C3%25A1ci%25C3%25B3s%2BK%25C3%25B3rh%25C3%25A1z%26u%3D500",
+      "sampleCount": 0,
+      "ratedCount": 0,
+      "averageOutOf5": null,
+      "latestReviewAt": null,
+      "summary": null,
+      "credits": []
+    },
+    "szigetvari-gyogyfurdo": {
+      "status": "no_match",
+      "checkedAt": "2026-12-10",
+      "sourceUrl": "https://mangrove.reviews/search?sub=geo%3A46.0515933%2C17.8011935%3Fq%3DSzigetv%25C3%25A1ri%2BGy%25C3%25B3gyf%25C3%25BCrd%25C5%2591%26u%3D500",
+      "sampleCount": 0,
+      "ratedCount": 0,
+      "averageOutOf5": null,
+      "latestReviewAt": null,
+      "summary": null,
+      "credits": []
+    },
+    "arpad-gyogy-es-strandfurdo": {
+      "status": "no_match",
+      "checkedAt": "2026-12-10",
+      "sourceUrl": "https://mangrove.reviews/search?sub=geo%3A46.6755176%2C21.1034991%3Fq%3D%25C3%2581rp%25C3%25A1d%2BGy%25C3%25B3gy-%2B%25C3%25A9s%2BStrandf%25C3%25BCrd%25C5%2591%26u%3D500",
+      "sampleCount": 0,
+      "ratedCount": 0,
+      "averageOutOf5": null,
+      "latestReviewAt": null,
+      "summary": null,
+      "credits": []
+    },
+    "gyulai-varfurdo": {
+      "status": "no_match",
+      "checkedAt": "2026-12-10",
+      "sourceUrl": "https://mangrove.reviews/search?sub=geo%3A46.6437832%2C21.2846534%3Fq%3DGyulai%2BV%25C3%25A1rf%25C3%25BCrd%25C5%2591%26u%3D500",
+      "sampleCount": 0,
+      "ratedCount": 0,
+      "averageOutOf5": null,
+      "latestReviewAt": null,
+      "summary": null,
+      "credits": []
+    },
+    "liget-gyogyfurdo": {
+      "status": "no_match",
+      "checkedAt": "2026-12-10",
+      "sourceUrl": "https://mangrove.reviews/search?sub=geo%3A46.9367719%2C20.8383636%3Fq%3DLiget%2BGy%25C3%25B3gyf%25C3%25BCrd%25C5%2591%2B%25C3%25A9s%2BKemping%26u%3D500",
+      "sampleCount": 0,
+      "ratedCount": 0,
+      "averageOutOf5": null,
+      "latestReviewAt": null,
+      "summary": null,
+      "credits": []
+    },
+    "gyoparosfurdo-gyogy-es-elmenyfurdo": {
+      "status": "no_match",
+      "checkedAt": "2026-12-10",
+      "sourceUrl": "https://mangrove.reviews/search?sub=geo%3A46.5654613%2C20.62753%3Fq%3DGyop%25C3%25A1rosf%25C3%25BCrd%25C5%2591%2BGy%25C3%25B3gy-%252C%2BPark-%2B%25C3%25A9s%2B%25C3%2589lm%25C3%25A9nyf%25C3%25BCrd%25C5%2591%26u%3D500",
+      "sampleCount": 0,
+      "ratedCount": 0,
+      "averageOutOf5": null,
+      "latestReviewAt": null,
+      "summary": null,
+      "credits": []
+    },
+    "szent-klara-gyogyfurdo": {
+      "status": "no_match",
+      "checkedAt": "2026-12-10",
+      "sourceUrl": "https://mangrove.reviews/search?sub=geo%3A46.8630102%2C20.5490891%3Fq%3DSzarvasi%2BSzent%2BKl%25C3%25A1ra%2BGy%25C3%25B3gyf%25C3%25BCrd%25C5%2591%26u%3D500",
+      "sampleCount": 0,
+      "ratedCount": 0,
+      "averageOutOf5": null,
+      "latestReviewAt": null,
+      "summary": null,
+      "credits": []
+    },
+    "bekesi-gyogyaszati-kozpont": {
+      "status": "no_match",
+      "checkedAt": "2026-12-10",
+      "sourceUrl": "https://mangrove.reviews/search?sub=geo%3A46.767352%2C21.140812%3Fq%3DB%25C3%25A9k%25C3%25A9si%2BGy%25C3%25B3gy%25C3%25A1szati%2BK%25C3%25B6zpont%2B%25C3%25A9s%2BGy%25C3%25B3gyf%25C3%25BCrd%25C5%2591%26u%3D500",
+      "sampleCount": 0,
+      "ratedCount": 0,
+      "averageOutOf5": null,
+      "latestReviewAt": null,
+      "summary": null,
+      "credits": []
+    },
+    "zsory-gyogy-es-strandfurdo": {
+      "status": "no_match",
+      "checkedAt": "2026-12-10",
+      "sourceUrl": "https://mangrove.reviews/search?sub=geo%3A47.793977%2C20.523484%3Fq%3DZs%25C3%25B3ry%2BGy%25C3%25B3gy-%2B%25C3%25A9s%2BStrandf%25C3%25BCrd%25C5%2591%26u%3D500",
+      "sampleCount": 0,
+      "ratedCount": 0,
+      "averageOutOf5": null,
+      "latestReviewAt": null,
+      "summary": null,
+      "credits": []
+    },
+    "barlang-es-gyogyfurdo-ellipsum": {
+      "status": "limited_sample",
+      "checkedAt": "2026-12-10",
+      "sourceUrl": "https://mangrove.reviews/search?sub=geo%3A48.0602161%2C20.7450941%3Fq%3DMiskolctapolca%2520Cave%2520Bath%2520and%2520Aquatherapy%26u%3D30",
+      "sampleCount": 1,
+      "ratedCount": 1,
+      "averageOutOf5": 3.8,
+      "latestReviewAt": "2018-12-31",
+      "summary": null,
+      "credits": [
+        {
+          "author": "Mangrove-közreműködő",
+          "url": "https://api.mangrove.reviews/review/sFllKIG7geTKIjFnQcd5LiKGyE5iluCuQlG9BtDOJu48zWkVCy1q0v-5QdU7n0Jf6xOGwUZ54l4SnlSSY4EL1g"
+        }
+      ]
+    },
+    "gyogyfurdo-tiszaujvaros": {
+      "status": "no_match",
+      "checkedAt": "2026-12-10",
+      "sourceUrl": "https://mangrove.reviews/search?sub=geo%3A47.9315667%2C21.0491717%3Fq%3DTisza%25C3%25BAjv%25C3%25A1rosi%2BGy%25C3%25B3gy-%2B%25C3%25A9s%2BStrandf%25C3%25BCrd%25C5%2591%26u%3D500",
+      "sampleCount": 0,
+      "ratedCount": 0,
+      "averageOutOf5": null,
+      "latestReviewAt": null,
+      "summary": null,
+      "credits": []
+    },
+    "bogacsi-gyogy-es-strandfurdo": {
+      "status": "no_match",
+      "checkedAt": "2026-12-10",
+      "sourceUrl": "https://mangrove.reviews/search?sub=geo%3A47.9092683%2C20.5280165%3Fq%3DBog%25C3%25A1csi%2BGy%25C3%25B3gy-%2B%25C3%25A9s%2BStrandf%25C3%25BCrd%25C5%2591%26u%3D500",
+      "sampleCount": 0,
+      "ratedCount": 0,
+      "averageOutOf5": null,
+      "latestReviewAt": null,
+      "summary": null,
+      "credits": []
+    },
+    "rudas-gyogyfurdo-es-uszoda": {
+      "status": "no_match",
+      "checkedAt": "2026-12-10",
+      "sourceUrl": "https://mangrove.reviews/search?sub=geo%3A47.4890665%2C19.0478%3Fq%3DRudas%2BGy%25C3%25B3gyf%25C3%25BCrd%25C5%2591%2B%25C3%25A9s%2BUszoda%26u%3D500",
+      "sampleCount": 0,
+      "ratedCount": 0,
+      "averageOutOf5": null,
+      "latestReviewAt": null,
+      "summary": null,
+      "credits": []
+    },
+    "racz-gyogyfurdo": {
+      "status": "no_match",
+      "checkedAt": "2026-12-10",
+      "sourceUrl": "https://mangrove.reviews/search?sub=geo%3A47.4905615%2C19.0433271%3Fq%3DR%25C3%25A1c%2Bf%25C3%25BCrd%25C5%2591%26u%3D500",
+      "sampleCount": 0,
+      "ratedCount": 0,
+      "averageOutOf5": null,
+      "latestReviewAt": null,
+      "summary": null,
+      "credits": []
+    },
+    "szt-lukacs-gyogyfurdo": {
+      "status": "no_match",
+      "checkedAt": "2026-12-10",
+      "sourceUrl": "https://mangrove.reviews/search?sub=geo%3A47.5180127%2C19.0370568%3Fq%3DSzent%2BLuk%25C3%25A1cs%2BGy%25C3%25B3gyf%25C3%25BCrd%25C5%2591%2B%25C3%25A9s%2BUszoda%26u%3D500",
+      "sampleCount": 0,
+      "ratedCount": 0,
+      "averageOutOf5": null,
+      "latestReviewAt": null,
+      "summary": null,
+      "credits": []
+    },
+    "kiraly-gyogyfurdo": {
+      "status": "no_match",
+      "checkedAt": "2026-12-10",
+      "sourceUrl": "https://mangrove.reviews/search?sub=geo%3A47.5106781%2C19.0378653%3Fq%3DKir%25C3%25A1ly%2Bf%25C3%25BCrd%25C5%2591%26u%3D500",
+      "sampleCount": 0,
+      "ratedCount": 0,
+      "averageOutOf5": null,
+      "latestReviewAt": null,
+      "summary": null,
+      "credits": []
+    },
+    "dandar-gyogyfurdo": {
+      "status": "no_match",
+      "checkedAt": "2026-12-10",
+      "sourceUrl": "https://mangrove.reviews/search?sub=geo%3A47.4763779%2C19.0711041%3Fq%3DDand%25C3%25A1r%2BGy%25C3%25B3gyf%25C3%25BCrd%25C5%2591%26u%3D500",
+      "sampleCount": 0,
+      "ratedCount": 0,
+      "averageOutOf5": null,
+      "latestReviewAt": null,
+      "summary": null,
+      "credits": []
+    },
+    "gellert-gyogyfurdo": {
+      "status": "limited_sample",
+      "checkedAt": "2026-12-10",
+      "sourceUrl": "https://mangrove.reviews/search?sub=geo%3A47.4837444%2C19.0516211%3Fq%3DGell%25C3%25A9rt%2520Thermal%2520Bath%26u%3D30",
+      "sampleCount": 1,
+      "ratedCount": 1,
+      "averageOutOf5": 5,
+      "latestReviewAt": "2018-07-11",
+      "summary": null,
+      "credits": [
+        {
+          "author": "Mangrove-közreműködő",
+          "url": "https://api.mangrove.reviews/review/TSQljCm3YFckX45W8f3qbjJ6PdJekpmErv16YCGpC_cm3RHp_GG618MPYjY4qXlguNi2dvqHrhlW1GR9iRjOOA"
+        }
+      ]
+    },
+    "szechenyi-gyogyfurdo": {
+      "status": "limited_sample",
+      "checkedAt": "2026-12-10",
+      "sourceUrl": "https://mangrove.reviews/search?sub=geo%3A47.5184354%2C19.082522306777406%3Fq%3DSz%25C3%25A9chenyi%2520Thermal%2520Bath%26u%3D30",
+      "sampleCount": 1,
+      "ratedCount": 1,
+      "averageOutOf5": 5,
+      "latestReviewAt": "2020-07-21",
+      "summary": null,
+      "credits": [
+        {
+          "author": "jonsger",
+          "url": "https://api.mangrove.reviews/review/9UrX8KmGT1WYy-dtyuJFRc0HXyNVpE5Qw_QxlDj5B6R6lbcLJRJb4YfXQyXiU4zukj-co84fiSZyxrF-43_0Vg"
+        }
+      ]
+    },
+    "paskal-gyogy-es-strandfurdo": {
+      "status": "limited_sample",
+      "checkedAt": "2026-12-10",
+      "sourceUrl": "https://mangrove.reviews/search?sub=geo%3A47.52096%2C19.128207%3Fq%3DPask%25C3%25A1l%2520Gy%25C3%25B3gy-%2520%25C3%25A9s%2520Strandf%25C3%25BCrd%25C5%2591%26u%3D30",
+      "sampleCount": 1,
+      "ratedCount": 1,
+      "averageOutOf5": 5,
+      "latestReviewAt": "2017-07-17",
+      "summary": null,
+      "credits": [
+        {
+          "author": "thegrasshopper104",
+          "url": "https://api.mangrove.reviews/review/3DCfKrSrTuRT5jO5h1UI6GYVTzIyluJbFeFO81IrgWDlRproW8aX-SjznhlWv8aSwiVaUWzIFcypNZ6qCtPl-A"
+        }
+      ]
+    },
+    "varosi-gyogy-es-strandfurdo": {
+      "status": "no_match",
+      "checkedAt": "2026-12-10",
+      "sourceUrl": "https://mangrove.reviews/search?sub=geo%3A46.7096778%2C20.1452097%3Fq%3DCsongr%25C3%25A1di%2BGy%25C3%25B3gyf%25C3%25BCrd%25C5%2591%2B%25C3%25A9s%2BUszoda%26u%3D500",
+      "sampleCount": 0,
+      "ratedCount": 0,
+      "averageOutOf5": null,
+      "latestReviewAt": null,
+      "summary": null,
+      "credits": []
+    },
+    "hagymatikum-gyogyfurdo": {
+      "status": "no_match",
+      "checkedAt": "2026-12-10",
+      "sourceUrl": "https://mangrove.reviews/search?sub=geo%3A46.2153036%2C20.4731404%3Fq%3DHagymatikum%2BGy%25C3%25B3gyf%25C3%25BCrd%25C5%2591%26u%3D500",
+      "sampleCount": 0,
+      "ratedCount": 0,
+      "averageOutOf5": null,
+      "latestReviewAt": null,
+      "summary": null,
+      "credits": []
+    },
+    "szent-erzsebet-gyogyfurdo": {
+      "status": "no_match",
+      "checkedAt": "2026-12-10",
+      "sourceUrl": "https://mangrove.reviews/search?sub=geo%3A46.218085%2C19.886994%3Fq%3DSzent%2BErzs%25C3%25A9bet%2BM%25C3%25B3rahalmi%2BGy%25C3%25B3gyf%25C3%25BCrd%25C5%2591%26u%3D500",
+      "sampleCount": 0,
+      "ratedCount": 0,
+      "averageOutOf5": null,
+      "latestReviewAt": null,
+      "summary": null,
+      "credits": []
+    },
+    "anna-gyogy-termal-es-elmenyfurdo": {
+      "status": "no_match",
+      "checkedAt": "2026-12-10",
+      "sourceUrl": "https://mangrove.reviews/search?sub=geo%3A46.2559202%2C20.1492698%3Fq%3DAnna%2BF%25C3%25BCrd%25C5%2591%26u%3D500",
+      "sampleCount": 0,
+      "ratedCount": 0,
+      "averageOutOf5": null,
+      "latestReviewAt": null,
+      "summary": null,
+      "credits": []
+    },
+    "napfenyfurdo-aquapolis": {
+      "status": "no_match",
+      "checkedAt": "2026-12-10",
+      "sourceUrl": "https://mangrove.reviews/search?sub=geo%3A46.25140625398058%2C20.159415421521206%3Fq%3DNapf%25C3%25A9nyf%25C3%25BCrd%25C5%2591%2BAquapolis%2BSzeged%26u%3D500",
+      "sampleCount": 0,
+      "ratedCount": 0,
+      "averageOutOf5": null,
+      "latestReviewAt": null,
+      "summary": null,
+      "credits": []
+    },
+    "szentesi-gyogyfurdo": {
+      "status": "no_match",
+      "checkedAt": "2026-12-10",
+      "sourceUrl": "https://mangrove.reviews/search?sub=geo%3A46.6590088%2C20.2558028%3Fq%3DSzentesi%2BTerm%25C3%25A1l%2BGy%25C3%25B3gyf%25C3%25BCrd%25C5%2591%26u%3D500",
+      "sampleCount": 0,
+      "ratedCount": 0,
+      "averageOutOf5": null,
+      "latestReviewAt": null,
+      "summary": null,
+      "credits": []
+    },
+    "borbala-gyogyfurdo": {
+      "status": "no_match",
+      "checkedAt": "2026-12-10",
+      "sourceUrl": "https://mangrove.reviews/search?sub=geo%3A46.32654%2C20.20042%3Fq%3DBorb%25C3%25A1la%2BGy%25C3%25B3gyf%25C3%25BCrd%25C5%2591%2BAlgy%25C5%2591%26u%3D500",
+      "sampleCount": 0,
+      "ratedCount": 0,
+      "averageOutOf5": null,
+      "latestReviewAt": null,
+      "summary": null,
+      "credits": []
+    },
+    "agardi-termal-es-gyogyfurdo": {
+      "status": "no_match",
+      "checkedAt": "2026-12-10",
+      "sourceUrl": "https://mangrove.reviews/search?sub=geo%3A47.1893%2C18.6243014%3Fq%3DAg%25C3%25A1rdi%2BGy%25C3%25B3gy-%2B%25C3%25A9s%2BTerm%25C3%25A1lf%25C3%25BCrd%25C5%2591%26u%3D500",
+      "sampleCount": 0,
+      "ratedCount": 0,
+      "averageOutOf5": null,
+      "latestReviewAt": null,
+      "summary": null,
+      "credits": []
+    },
+    "balfi-gyogyfurdokorhaz": {
+      "status": "no_match",
+      "checkedAt": "2026-12-10",
+      "sourceUrl": "https://mangrove.reviews/search?sub=geo%3A47.651031%2C16.6624863%3Fq%3DBalfi%2BGy%25C3%25B3gyf%25C3%25BCrd%25C5%2591k%25C3%25B3rh%25C3%25A1z%26u%3D500",
+      "sampleCount": 0,
+      "ratedCount": 0,
+      "averageOutOf5": null,
+      "latestReviewAt": null,
+      "summary": null,
+      "credits": []
+    },
+    "rq-vizi-elmenypark-raba-quelle": {
+      "status": "no_match",
+      "checkedAt": "2026-12-10",
+      "sourceUrl": "https://mangrove.reviews/search?sub=geo%3A47.6891878%2C17.6269857%3Fq%3DRQ%2BV%25C3%25ADzi%2B%25C3%2589lm%25C3%25A9nypark%2B%25C3%25A9s%2BGy%25C3%25B3gyf%25C3%25BCrd%25C5%2591%26u%3D500",
+      "sampleCount": 0,
+      "ratedCount": 0,
+      "averageOutOf5": null,
+      "latestReviewAt": null,
+      "summary": null,
+      "credits": []
+    },
+    "flexum-thermal-spa": {
+      "status": "no_match",
+      "checkedAt": "2026-12-10",
+      "sourceUrl": "https://mangrove.reviews/search?sub=geo%3A47.8755055%2C17.2767986%3Fq%3DFlexum%2BThermal%2BSpa%26u%3D500",
+      "sampleCount": 0,
+      "ratedCount": 0,
+      "averageOutOf5": null,
+      "latestReviewAt": null,
+      "summary": null,
+      "credits": []
+    },
+    "termal-es-elmenyfurdo-lipot": {
+      "status": "no_match",
+      "checkedAt": "2026-12-10",
+      "sourceUrl": "https://mangrove.reviews/search?sub=geo%3A47.8633455%2C17.4549704%3Fq%3DTerm%25C3%25A1l%2B%25C3%25A9s%2B%25C3%2589lm%25C3%25A9nyf%25C3%25BCrd%25C5%2591%2BLip%25C3%25B3t%26u%3D500",
+      "sampleCount": 0,
+      "ratedCount": 0,
+      "averageOutOf5": null,
+      "latestReviewAt": null,
+      "summary": null,
+      "credits": []
+    },
+    "aquaticum-spa-debreceni-gyogyfurdo": {
+      "status": "no_match",
+      "checkedAt": "2026-12-10",
+      "sourceUrl": "https://mangrove.reviews/search?sub=geo%3A47.5522379%2C21.6297831%3Fq%3DAquaticum%2BDebrecen%2BTerm%25C3%25A1lf%25C3%25BCrd%25C5%2591%26u%3D500",
+      "sampleCount": 0,
+      "ratedCount": 0,
+      "averageOutOf5": null,
+      "latestReviewAt": null,
+      "summary": null,
+      "credits": []
+    },
+    "hungarospa-gyogyfurdo": {
+      "status": "no_match",
+      "checkedAt": "2026-12-10",
+      "sourceUrl": "https://mangrove.reviews/search?sub=geo%3A47.4537994%2C21.3967645%3Fq%3DHungarospa%2BHajd%25C3%25BAszoboszl%25C3%25B3%2BGy%25C3%25B3gyf%25C3%25BCrd%25C5%2591%26u%3D500",
+      "sampleCount": 0,
+      "ratedCount": 0,
+      "averageOutOf5": null,
+      "latestReviewAt": null,
+      "summary": null,
+      "credits": []
+    },
+    "hotel-beke-gyogyszallo": {
+      "status": "no_match",
+      "checkedAt": "2026-12-10",
+      "sourceUrl": "https://mangrove.reviews/search?sub=geo%3A47.4528751%2C21.4040928%3Fq%3DHunguest%2BHotel%2BB%25C3%25A9ke%2BGy%25C3%25B3gy%25C3%25A1szat%26u%3D500",
+      "sampleCount": 0,
+      "ratedCount": 0,
+      "averageOutOf5": null,
+      "latestReviewAt": null,
+      "summary": null,
+      "credits": []
+    },
+    "puspokladanyi-gyogyfurdo": {
+      "status": "no_match",
+      "checkedAt": "2026-12-10",
+      "sourceUrl": "https://mangrove.reviews/search?sub=geo%3A47.3203569%2C21.1016424%3Fq%3DS%25C3%25A1rr%25C3%25A9t%2BKincse%2BP%25C3%25BCsp%25C3%25B6klad%25C3%25A1nyi%2BGy%25C3%25B3gy-%2B%25C3%25A9s%2BStrandf%25C3%25BCrd%25C5%2591%26u%3D500",
+      "sampleCount": 0,
+      "ratedCount": 0,
+      "averageOutOf5": null,
+      "latestReviewAt": null,
+      "summary": null,
+      "credits": []
+    },
+    "kamilla-gyogy-termal-es-strandfurdo": {
+      "status": "no_match",
+      "checkedAt": "2026-12-10",
+      "sourceUrl": "https://mangrove.reviews/search?sub=geo%3A47.6127489%2C21.3460109%3Fq%3DKamilla%2BGy%25C3%25B3gyf%25C3%25BCrd%25C5%2591%2BBalmaz%25C3%25BAjv%25C3%25A1ros%26u%3D500",
+      "sampleCount": 0,
+      "ratedCount": 0,
+      "averageOutOf5": null,
+      "latestReviewAt": null,
+      "summary": null,
+      "credits": []
+    },
+    "hajdunanasi-gyogyfurdo": {
+      "status": "no_match",
+      "checkedAt": "2026-12-10",
+      "sourceUrl": "https://mangrove.reviews/search?sub=geo%3A47.8331385%2C21.415538%3Fq%3DHajd%25C3%25BAn%25C3%25A1n%25C3%25A1si%2BGy%25C3%25B3gyf%25C3%25BCrd%25C5%2591%26u%3D500",
+      "sampleCount": 0,
+      "ratedCount": 0,
+      "averageOutOf5": null,
+      "latestReviewAt": null,
+      "summary": null,
+      "credits": []
+    },
+    "varosi-gyogyfurdo": {
+      "status": "no_match",
+      "checkedAt": "2026-12-10",
+      "sourceUrl": "https://mangrove.reviews/search?sub=geo%3A47.35498%2C21.275524%3Fq%3DKabai%2BV%25C3%25A1rosi%2BGy%25C3%25B3gyf%25C3%25BCrd%25C5%2591%26u%3D500",
+      "sampleCount": 0,
+      "ratedCount": 0,
+      "averageOutOf5": null,
+      "latestReviewAt": null,
+      "summary": null,
+      "credits": []
+    },
+    "nadudvari-gyogyfurdo": {
+      "status": "no_match",
+      "checkedAt": "2026-12-10",
+      "sourceUrl": "https://mangrove.reviews/search?sub=geo%3A47.429967%2C21.160473%3Fq%3DN%25C3%25A1dudvari%2BTerm%25C3%25A1l-%2B%25C3%25A9s%2BGy%25C3%25B3gyf%25C3%25BCrd%25C5%2591%26u%3D500",
+      "sampleCount": 0,
+      "ratedCount": 0,
+      "averageOutOf5": null,
+      "latestReviewAt": null,
+      "summary": null,
+      "credits": []
+    },
+    "bocskai-strand-es-gyogyfurdo": {
+      "status": "no_match",
+      "checkedAt": "2026-12-10",
+      "sourceUrl": "https://mangrove.reviews/search?sub=geo%3A47.6823243%2C21.500858%3Fq%3DBocskai%2BStrand-%2B%25C3%25A9s%2BGy%25C3%25B3gyf%25C3%25BCrd%25C5%2591%26u%3D500",
+      "sampleCount": 0,
+      "ratedCount": 0,
+      "averageOutOf5": null,
+      "latestReviewAt": null,
+      "summary": null,
+      "credits": []
+    },
+    "demjeni-thermal-spa": {
+      "status": "no_match",
+      "checkedAt": "2026-12-10",
+      "sourceUrl": "https://mangrove.reviews/search?sub=geo%3A47.8412813%2C20.331803%3Fq%3DDemj%25C3%25A9ni%2BPiramis-F%25C3%25BCrd%25C5%2591%2B%25C3%25A9s%2B%25C3%259Cd%25C3%25BCl%25C5%2591park%26u%3D500",
+      "sampleCount": 0,
+      "ratedCount": 0,
+      "averageOutOf5": null,
+      "latestReviewAt": null,
+      "summary": null,
+      "credits": []
+    },
+    "varosi-egri-termalfurdo": {
+      "status": "no_match",
+      "checkedAt": "2026-12-10",
+      "sourceUrl": "https://mangrove.reviews/search?sub=geo%3A47.8986382%2C20.3808831%3Fq%3DEgri%2BTerm%25C3%25A1l-%2B%25C3%25A9s%2BStrandf%25C3%25BCrd%25C5%2591%26u%3D500",
+      "sampleCount": 0,
+      "ratedCount": 0,
+      "averageOutOf5": null,
+      "latestReviewAt": null,
+      "summary": null,
+      "credits": []
+    },
+    "saliris-resort-spa-gyogyfurdo": {
+      "status": "no_match",
+      "checkedAt": "2026-12-10",
+      "sourceUrl": "https://mangrove.reviews/search?sub=geo%3A47.8540082%2C20.3356255%3Fq%3DSaliris%2BResort%2BGy%25C3%25B3gy%2B%25C3%25A9s%2BWellness%2BF%25C3%25BCrd%25C5%2591%26u%3D500",
+      "sampleCount": 0,
+      "ratedCount": 0,
+      "averageOutOf5": null,
+      "latestReviewAt": null,
+      "summary": null,
+      "credits": []
+    },
+    "szendioxid-gyogygazfurdo-mofetta": {
+      "status": "no_match",
+      "checkedAt": "2026-12-10",
+      "sourceUrl": "https://mangrove.reviews/search?sub=geo%3A47.9518079%2C20.0866224%3Fq%3DM%25C3%25A1traderecskei%2BSz%25C3%25A9ndioxid%2BGy%25C3%25B3gyg%25C3%25A1zf%25C3%25BCrd%25C5%2591%26u%3D500",
+      "sampleCount": 0,
+      "ratedCount": 0,
+      "averageOutOf5": null,
+      "latestReviewAt": null,
+      "summary": null,
+      "credits": []
+    },
+    "allami-gyogyfurdo-korhaz": {
+      "status": "no_match",
+      "checkedAt": "2026-12-10",
+      "sourceUrl": "https://mangrove.reviews/search?sub=geo%3A47.9262559%2C20.0597328%3Fq%3DPar%25C3%25A1df%25C3%25BCrd%25C5%2591i%2B%25C3%2581llami%2BK%25C3%25B3rh%25C3%25A1z%26u%3D500",
+      "sampleCount": 0,
+      "ratedCount": 0,
+      "averageOutOf5": null,
+      "latestReviewAt": null,
+      "summary": null,
+      "credits": []
+    },
+    "bukkszek-gyogy-es-strandfurdo": {
+      "status": "no_match",
+      "checkedAt": "2026-12-10",
+      "sourceUrl": "https://mangrove.reviews/search?sub=geo%3A47.9944647%2C20.1746903%3Fq%3DB%25C3%25BCkksz%25C3%25A9ki%2BGy%25C3%25B3gy-%2B%25C3%25A9s%2BStrandf%25C3%25BCrd%25C5%2591%26u%3D500",
+      "sampleCount": 0,
+      "ratedCount": 0,
+      "averageOutOf5": null,
+      "latestReviewAt": null,
+      "summary": null,
+      "credits": []
+    },
+    "tisza-szallo-gyogyfurdoje": {
+      "status": "no_match",
+      "checkedAt": "2026-12-10",
+      "sourceUrl": "https://mangrove.reviews/search?sub=geo%3A47.1718252%2C20.1969529%3Fq%3DTisza%2BSz%25C3%25A1ll%25C3%25B3%2B%25C3%25A9s%2BGy%25C3%25B3gyf%25C3%25BCrd%25C5%2591%26u%3D500",
+      "sampleCount": 0,
+      "ratedCount": 0,
+      "averageOutOf5": null,
+      "latestReviewAt": null,
+      "summary": null,
+      "credits": []
+    },
+    "cserkeszolo-gyogy-es-strandfurdo": {
+      "status": "no_match",
+      "checkedAt": "2026-12-10",
+      "sourceUrl": "https://mangrove.reviews/search?sub=geo%3A46.8657347%2C20.2033577%3Fq%3DCserkesz%25C5%2591l%25C5%2591%2BF%25C3%25BCrd%25C5%2591%2B%25C3%25A9s%2BGy%25C3%25B3gy%25C3%25A1szati%2BK%25C3%25B6zpont%26u%3D500",
+      "sampleCount": 0,
+      "ratedCount": 0,
+      "averageOutOf5": null,
+      "latestReviewAt": null,
+      "summary": null,
+      "credits": []
+    },
+    "kumania-gyogy-es-standfurdo": {
+      "status": "no_match",
+      "checkedAt": "2026-12-10",
+      "sourceUrl": "https://mangrove.reviews/search?sub=geo%3A47.2211267%2C20.7554576%3Fq%3DKum%25C3%25A1nia%2BGy%25C3%25B3gy-%2B%25C3%25A9s%2BStrandf%25C3%25BCrd%25C5%2591%26u%3D500",
+      "sampleCount": 0,
+      "ratedCount": 0,
+      "averageOutOf5": null,
+      "latestReviewAt": null,
+      "summary": null,
+      "credits": []
+    },
+    "akacliget-gyogy-es-strandfurdo": {
+      "status": "no_match",
+      "checkedAt": "2026-12-10",
+      "sourceUrl": "https://mangrove.reviews/search?sub=geo%3A47.3222992%2C20.9094257%3Fq%3DAk%25C3%25A1cliget%2BGy%25C3%25B3gy-%2B%25C3%25A9s%2BStrandf%25C3%25BCrd%25C5%2591%26u%3D500",
+      "sampleCount": 0,
+      "ratedCount": 0,
+      "averageOutOf5": null,
+      "latestReviewAt": null,
+      "summary": null,
+      "credits": []
+    },
+    "tiszafuredi-gyogyfurdo": {
+      "status": "no_match",
+      "checkedAt": "2026-12-10",
+      "sourceUrl": "https://mangrove.reviews/search?sub=geo%3A47.626383%2C20.7526579%3Fq%3DTiszaf%25C3%25BCredi%2BThermal%2BStrand-%2B%25C3%25A9s%2BGy%25C3%25B3gyf%25C3%25BCrd%25C5%2591%26u%3D500",
+      "sampleCount": 0,
+      "ratedCount": 0,
+      "averageOutOf5": null,
+      "latestReviewAt": null,
+      "summary": null,
+      "credits": []
+    },
+    "berekfurdoi-gyogyfurdo": {
+      "status": "no_match",
+      "checkedAt": "2026-12-10",
+      "sourceUrl": "https://mangrove.reviews/search?sub=geo%3A47.3867154%2C20.8407985%3Fq%3DBerekf%25C3%25BCrd%25C5%2591i%2BGy%25C3%25B3gy-%2B%25C3%25A9s%2BStrandf%25C3%25BCrd%25C5%2591%26u%3D500",
+      "sampleCount": 0,
+      "ratedCount": 0,
+      "averageOutOf5": null,
+      "latestReviewAt": null,
+      "summary": null,
+      "credits": []
+    },
+    "brigetio-gyogyfurdo": {
+      "status": "no_match",
+      "checkedAt": "2026-12-10",
+      "sourceUrl": "https://mangrove.reviews/search?sub=geo%3A47.7443188%2C18.1301134%3Fq%3DBrigetio%2BGy%25C3%25B3gyf%25C3%25BCrd%25C5%2591%26u%3D500",
+      "sampleCount": 0,
+      "ratedCount": 0,
+      "averageOutOf5": null,
+      "latestReviewAt": null,
+      "summary": null,
+      "credits": []
+    },
+    "aquasziget": {
+      "status": "no_match",
+      "checkedAt": "2026-12-10",
+      "sourceUrl": "https://mangrove.reviews/search?sub=geo%3A47.7948035%2C18.7371938%3Fq%3DAquasziget%2BEsztergom%26u%3D500",
+      "sampleCount": 0,
+      "ratedCount": 0,
+      "averageOutOf5": null,
+      "latestReviewAt": null,
+      "summary": null,
+      "credits": []
+    },
+    "cegledi-gyogy-es-strandfurdo": {
+      "status": "no_match",
+      "checkedAt": "2026-12-10",
+      "sourceUrl": "https://mangrove.reviews/search?sub=geo%3A47.2012458%2C19.7354544%3Fq%3DCegl%25C3%25A9di%2BGy%25C3%25B3gyf%25C3%25BCrd%25C5%2591%2B%25C3%25A9s%2BSzabadid%25C5%2591k%25C3%25B6zpont%26u%3D500",
+      "sampleCount": 0,
+      "ratedCount": 0,
+      "averageOutOf5": null,
+      "latestReviewAt": null,
+      "summary": null,
+      "credits": []
+    },
+    "thermal-hotel-lepence-spa": {
+      "status": "no_match",
+      "checkedAt": "2026-12-10",
+      "sourceUrl": "https://mangrove.reviews/search?sub=geo%3A47.7645098%2C18.9528486%3Fq%3DThermal%2BHotel%2BVisegr%25C3%25A1d%2BLepence%2BSpa%26u%3D500",
+      "sampleCount": 0,
+      "ratedCount": 0,
+      "averageOutOf5": null,
+      "latestReviewAt": null,
+      "summary": null,
+      "credits": []
+    },
+    "abonyi-termal-es-strandfurdo": {
+      "status": "no_match",
+      "checkedAt": "2026-12-10",
+      "sourceUrl": "https://mangrove.reviews/search?sub=geo%3A47.180833%2C20.005833%3Fq%3DAbony%2BV%25C3%25A1rosi%2BStrand-%2B%25C3%25A9s%2BTerm%25C3%25A1lf%25C3%25BCrd%25C5%2591%26u%3D500",
+      "sampleCount": 0,
+      "ratedCount": 0,
+      "averageOutOf5": null,
+      "latestReviewAt": null,
+      "summary": null,
+      "credits": []
+    },
+    "barcsi-gyogyfurdo": {
+      "status": "no_match",
+      "checkedAt": "2026-12-10",
+      "sourceUrl": "https://mangrove.reviews/search?sub=geo%3A45.9592215%2C17.4502522%3Fq%3DBarcsi%2BGy%25C3%25B3gyf%25C3%25BCrd%25C5%2591%26u%3D500",
+      "sampleCount": 0,
+      "ratedCount": 0,
+      "averageOutOf5": null,
+      "latestReviewAt": null,
+      "summary": null,
+      "credits": []
+    },
+    "csokonyavisontai-gyogyfurdo": {
+      "status": "no_match",
+      "checkedAt": "2026-12-10",
+      "sourceUrl": "https://mangrove.reviews/search?sub=geo%3A46.1062246%2C17.4369927%3Fq%3DCsokonya%2BThermal%26u%3D500",
+      "sampleCount": 0,
+      "ratedCount": 0,
+      "averageOutOf5": null,
+      "latestReviewAt": null,
+      "summary": null,
+      "credits": []
+    },
+    "igali-gyogyfurdo": {
+      "status": "no_match",
+      "checkedAt": "2026-12-10",
+      "sourceUrl": "https://mangrove.reviews/search?sub=geo%3A46.5420475%2C17.9436869%3Fq%3DIgali%2BGy%25C3%25B3gyf%25C3%25BCrd%25C5%2591%26u%3D500",
+      "sampleCount": 0,
+      "ratedCount": 0,
+      "averageOutOf5": null,
+      "latestReviewAt": null,
+      "summary": null,
+      "credits": []
+    },
+    "kaposvari-gyogyfurdo": {
+      "status": "no_match",
+      "checkedAt": "2026-12-10",
+      "sourceUrl": "https://mangrove.reviews/search?sub=geo%3A46.3500522%2C17.8000613%3Fq%3DVir%25C3%25A1gf%25C3%25BCrd%25C5%2591%2BKaposv%25C3%25A1r%26u%3D500",
+      "sampleCount": 0,
+      "ratedCount": 0,
+      "averageOutOf5": null,
+      "latestReviewAt": null,
+      "summary": null,
+      "credits": []
+    },
+    "nagyatadi-termal-es-gyogyfurdo": {
+      "status": "no_match",
+      "checkedAt": "2026-12-10",
+      "sourceUrl": "https://mangrove.reviews/search?sub=geo%3A46.2287865%2C17.3645652%3Fq%3DNagyat%25C3%25A1di%2BTerm%25C3%25A1l-%2B%25C3%25A9s%2BGy%25C3%25B3gyf%25C3%25BCrd%25C5%2591%26u%3D500",
+      "sampleCount": 0,
+      "ratedCount": 0,
+      "averageOutOf5": null,
+      "latestReviewAt": null,
+      "summary": null,
+      "credits": []
+    },
+    "kisvardai-varfurdo": {
+      "status": "no_match",
+      "checkedAt": "2026-12-10",
+      "sourceUrl": "https://mangrove.reviews/search?sub=geo%3A48.2312928%2C22.0689127%3Fq%3DKisv%25C3%25A1rdai%2BV%25C3%25A1rf%25C3%25BCrd%25C5%2591%26u%3D500",
+      "sampleCount": 0,
+      "ratedCount": 0,
+      "averageOutOf5": null,
+      "latestReviewAt": null,
+      "summary": null,
+      "credits": []
+    },
+    "aquarius-elmenyfurdo": {
+      "status": "no_match",
+      "checkedAt": "2026-12-10",
+      "sourceUrl": "https://mangrove.reviews/search?sub=geo%3A48.0064461%2C21.7267429%3Fq%3DAquarius%2B%25C3%2589lm%25C3%25A9nyf%25C3%25BCrd%25C5%2591%26u%3D500",
+      "sampleCount": 0,
+      "ratedCount": 0,
+      "averageOutOf5": null,
+      "latestReviewAt": null,
+      "summary": null,
+      "credits": []
+    },
+    "gunarasi-gyogyfurdo": {
+      "status": "no_match",
+      "checkedAt": "2026-12-10",
+      "sourceUrl": "https://mangrove.reviews/search?sub=geo%3A46.4027275%2C18.1678382%3Fq%3DGunarasf%25C3%25BCrd%25C5%2591%26u%3D500",
+      "sampleCount": 0,
+      "ratedCount": 0,
+      "averageOutOf5": null,
+      "latestReviewAt": null,
+      "summary": null,
+      "credits": []
+    },
+    "dunafoldvari-gyogyfurdo": {
+      "status": "no_match",
+      "checkedAt": "2026-12-10",
+      "sourceUrl": "https://mangrove.reviews/search?sub=geo%3A46.8091061%2C18.9296594%3Fq%3DDunaf%25C3%25B6ldv%25C3%25A1ri%2BGy%25C3%25B3gyf%25C3%25BCrd%25C5%2591%26u%3D500",
+      "sampleCount": 0,
+      "ratedCount": 0,
+      "averageOutOf5": null,
+      "latestReviewAt": null,
+      "summary": null,
+      "credits": []
+    },
+    "bukfurdo-thermal-spa": {
+      "status": "no_match",
+      "checkedAt": "2026-12-10",
+      "sourceUrl": "https://mangrove.reviews/search?sub=geo%3A47.3808599%2C16.7814264%3Fq%3DB%25C3%25BCkf%25C3%25BCrd%25C5%2591%2BThermal%2B%2526%2BSpa%26u%3D500",
+      "sampleCount": 0,
+      "ratedCount": 0,
+      "averageOutOf5": null,
+      "latestReviewAt": null,
+      "summary": null,
+      "credits": []
+    },
+    "vulkan-gyogy-es-elmenyfurdo": {
+      "status": "no_match",
+      "checkedAt": "2026-12-10",
+      "sourceUrl": "https://mangrove.reviews/search?sub=geo%3A47.244335%2C17.146441%3Fq%3DVulk%25C3%25A1n%2BGy%25C3%25B3gy-%2B%25C3%25A9s%2B%25C3%2589lm%25C3%25A9nyf%25C3%25BCrd%25C5%2591%26u%3D500",
+      "sampleCount": 0,
+      "ratedCount": 0,
+      "averageOutOf5": null,
+      "latestReviewAt": null,
+      "summary": null,
+      "credits": []
+    },
+    "sarvari-gyogy-es-wellnessfurdo": {
+      "status": "no_match",
+      "checkedAt": "2026-12-10",
+      "sourceUrl": "https://mangrove.reviews/search?sub=geo%3A47.2469365%2C16.9465447%3Fq%3DS%25C3%25A1rv%25C3%25A1ri%2BGy%25C3%25B3gy-%2B%25C3%25A9s%2BWellnessf%25C3%25BCrd%25C5%2591%26u%3D500",
+      "sampleCount": 0,
+      "ratedCount": 0,
+      "averageOutOf5": null,
+      "latestReviewAt": null,
+      "summary": null,
+      "credits": []
+    },
+    "st-gotthard-spa-wellness": {
+      "status": "no_match",
+      "checkedAt": "2026-12-10",
+      "sourceUrl": "https://mangrove.reviews/search?sub=geo%3A46.9554601%2C16.2789747%3Fq%3DSzentgotth%25C3%25A1rd%2BSpa%2B%2526%2BWellness%26u%3D500",
+      "sampleCount": 0,
+      "ratedCount": 0,
+      "averageOutOf5": null,
+      "latestReviewAt": null,
+      "summary": null,
+      "credits": []
+    },
+    "varkertfurdo": {
+      "status": "no_match",
+      "checkedAt": "2026-12-10",
+      "sourceUrl": "https://mangrove.reviews/search?sub=geo%3A47.33808333%2C17.47366667%3Fq%3DV%25C3%25A1rkertf%25C3%25BCrd%25C5%2591%2BP%25C3%25A1pai%2BGy%25C3%25B3gy-%2B%25C3%25A9s%2BTerm%25C3%25A1lf%25C3%25BCrd%25C5%2591%26u%3D500",
+      "sampleCount": 0,
+      "ratedCount": 0,
+      "averageOutOf5": null,
+      "latestReviewAt": null,
+      "summary": null,
+      "credits": []
+    },
+    "hevizi-tofurdo": {
+      "status": "no_match",
+      "checkedAt": "2026-12-10",
+      "sourceUrl": "https://mangrove.reviews/search?sub=geo%3A46.7864656%2C17.1911%3Fq%3DH%25C3%25A9v%25C3%25ADzi%2BT%25C3%25B3f%25C3%25BCrd%25C5%2591%26u%3D500",
+      "sampleCount": 0,
+      "ratedCount": 0,
+      "averageOutOf5": null,
+      "latestReviewAt": null,
+      "summary": null,
+      "credits": []
+    },
+    "lenti-termalfurdo-szent-gyorgy": {
+      "status": "no_match",
+      "checkedAt": "2026-12-10",
+      "sourceUrl": "https://mangrove.reviews/search?sub=geo%3A46.6195741%2C16.5335661%3Fq%3DLenti%2BTerm%25C3%25A1lf%25C3%25BCrd%25C5%2591%2B%25C3%25A9s%2BSzent%2BGy%25C3%25B6rgy%2BEnergiapark%26u%3D500",
+      "sampleCount": 0,
+      "ratedCount": 0,
+      "averageOutOf5": null,
+      "latestReviewAt": null,
+      "summary": null,
+      "credits": []
+    },
+    "zalakarosi-furdo-granit": {
+      "status": "no_match",
+      "checkedAt": "2026-12-10",
+      "sourceUrl": "https://mangrove.reviews/search?sub=geo%3A46.548989%2C17.124127%3Fq%3DZalakarosi%2BF%25C3%25BCrd%25C5%2591%26u%3D500",
+      "sampleCount": 0,
+      "ratedCount": 0,
+      "averageOutOf5": null,
+      "latestReviewAt": null,
+      "summary": null,
+      "credits": []
+    },
+    "kehida-termal-gyogyfurdo": {
+      "status": "no_match",
+      "checkedAt": "2026-12-10",
+      "sourceUrl": "https://mangrove.reviews/search?sub=geo%3A46.8328683%2C17.1063473%3Fq%3DKehida%2BTerm%25C3%25A1l%2BGy%25C3%25B3gyf%25C3%25BCrd%25C5%2591%26u%3D500",
+      "sampleCount": 0,
+      "ratedCount": 0,
+      "averageOutOf5": null,
+      "latestReviewAt": null,
+      "summary": null,
+      "credits": []
+    }
+  }
+}

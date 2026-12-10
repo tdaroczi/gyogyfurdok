@@ -1,0 +1,20 @@
+{
+  "kiraly-gyogyfurdo": {
+    "price": {
+      "url": "https://www.kiralyfurdo.hu",
+      "checks": [
+        "Határozatlan ideig zárva! Tájékoztatjuk Vendégeinket, hogy a fürdő határozatlan ideig zárva tart."
+      ],
+      "value": "A fürdő határozatlan ideig zárva tart, fürdőzésre napijegy nem váltható."
+    }
+  },
+  "gellert-gyogyfurdo": {
+    "price": {
+      "url": "https://www.gellertfurdo.hu/nyitvatartas",
+      "checks": [
+        "Kedves Látogatók! A fürdő 2025. október 1-jétől zárva tart. Várható nyitás 2028-ban."
+      ],
+      "value": "A zárva tartó Gellért fürdőbe napijegy nem váltható. Az üzemeltető 2028-ra várja az újranyitást."
+    }
+  }
+}

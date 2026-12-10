@@ -1,0 +1,520 @@
+{
+  "records": {
+    "kalocsa-csajda-uszoda-es-gyogyfurdo": {
+      "summary": "A Csajda utcai uszoda története 1927-ig nyúlik vissza. Ha úszni mennél, indulás előtt érdeklődj közvetlenül az uszodánál a látogathatóságról.",
+      "sourceUrl": "https://www.kalocsavagyon.hu/termekeink-szolgaltatasaink/uszoda/",
+      "verifiedAt": "2026-12-10",
+      "basis": "official"
+    },
+    "kecskemeti-furdo": {
+      "summary": "Kecskeméten egy helyen találod a gyógymedencéket és a szaunavilágot. Ha felöntésre is beülnél, a fürdő külön programnaptárában választhatsz időpontot.",
+      "sourceUrl": "https://kecskemetifurdo.hu/",
+      "verifiedAt": "2026-12-10",
+      "basis": "official"
+    },
+    "korhaz-rendelointezet-gyogyfurdo": {
+      "summary": "A Róna Kincse Kiskunfélegyházán, a kórházhoz tartozó gyógyfürdő. A vízi tornát, a medencefürdőt és a masszázst is felsorolja a vármegye tájékoztatója.",
+      "sourceUrl": "https://www.bacskiskun.hu/latnivalok/rona-kincse-gyogyfurdo-kiskunfelegyhaza",
+      "verifiedAt": "2026-12-10",
+      "basis": "official"
+    },
+    "halasthermal-gyogyfurdo": {
+      "summary": "A halasi fürdőt a belvárosban, a kórház szomszédságában találod. Fedett uszodája mellett nyári strandja és saját kempingje is van.",
+      "sourceUrl": "https://halasthermal.hu/",
+      "verifiedAt": "2026-12-10",
+      "basis": "official"
+    },
+    "jonathermal-gyogy-es-elmenyfurdo": {
+      "summary": "Ha együtt fürdőzne több korosztály, Kiskunmajsán gyógymedence, hullámfürdő és csúszdapark közül lehet választani. A fürdőhöz kemping is tartozik.",
+      "sourceUrl": "https://jonathermal.hu/",
+      "verifiedAt": "2026-12-10",
+      "basis": "official"
+    },
+    "barack-thermal-resort": {
+      "summary": "A tiszakécskei Barackban a szaunavilág és a csúszdapark egészen különböző programot kínál. A szabadtéri csúszdázással nyáron érdemes számolni.",
+      "sourceUrl": "https://barackresort.hu/",
+      "verifiedAt": "2026-12-10",
+      "basis": "official"
+    },
+    "hullam-uszoda-strand-es-gyogyfurdo": {
+      "summary": "A pécsi Hullámfürdő strandján a hullámmedence mellett külön úszómedence van. A parton nagy füves terület, hinta és homokozó ad helyet a pihenésnek és a játéknak.",
+      "sourceUrl": "https://pecs.hu/hullamfurdo/",
+      "verifiedAt": "2026-12-10",
+      "basis": "official"
+    },
+    "eva-gyogyhaz": {
+      "summary": "A pécsi Éva Gyógyház a katalógusban a Testvérvárosok tere 2/1. alatt szerepel. A látogatás feltételeiről egyelőre nincs ellenőrzött tájékoztatás.",
+      "sourceUrl": null,
+      "verifiedAt": null,
+      "basis": "catalogue"
+    },
+    "barathegyi-gyogyhaz-gyogyfurdo": {
+      "summary": "Pécsváradon a Várkert közben találod a Baráthegyi Gyógyházat. A panzió wellness-szolgáltatásokat kínál a környékbeli gyalogos és kerékpáros kirándulások mellé.",
+      "sourceUrl": "https://barathegyigyogyhaz.hu/",
+      "verifiedAt": "2026-12-10",
+      "basis": "official"
+    },
+    "harkanyi-gyogy-es-strandfurdo": {
+      "summary": "Harkányban a gyógyfürdő és a Vízivilág, illetve a strand külön árlistán szerepel. Jegyválasztás előtt nézd meg, melyik részen szeretnéd tölteni a napot.",
+      "sourceUrl": "https://harkanyfurdo.hu/",
+      "verifiedAt": "2026-12-10",
+      "basis": "official"
+    },
+    "termal-rehabilitacios-centrum": {
+      "summary": "A harkányi egyetemi rehabilitációs kórház gyógyvízre épülő intézmény. Ha ide tartasz, a Pécsi Tudományegyetem kórházi elérhetőségein egyeztess a felvételről vagy ellátásról.",
+      "sourceUrl": "https://kk.pte.hu/hu/korhazi-betegellato-egysegek/harkanyi-termal-rehabilitacios",
+      "verifiedAt": "2026-12-10",
+      "basis": "official"
+    },
+    "szigetvari-gyogyfurdo": {
+      "summary": "Szigetváron a gyógyfürdő mellett tanuszoda is működik. Más lehet a két részleg nyitvatartása, ezért úszáshoz a tanuszoda külön közleményeit keresd.",
+      "sourceUrl": "https://www.szigetvarigyogyfurdo.hu/",
+      "verifiedAt": "2026-12-10",
+      "basis": "official"
+    },
+    "arpad-gyogy-es-strandfurdo": {
+      "summary": "A békéscsabai Árpád fürdő több mint száz éve része a város fürdőéletének. Gyógyfürdő és strand tartozik hozzá, így az úti cél kiválasztásánál a strand idényével is érdemes számolni.",
+      "sourceUrl": "https://arpadfurdo.hu/",
+      "verifiedAt": "2026-12-10",
+      "basis": "official"
+    },
+    "gyulai-varfurdo": {
+      "summary": "A gyulai vár szomszédságában fekvő fürdő gyógyvizét több mint kétezer méter mélyről hozzák a felszínre. A gyógymedencék mellett nyáron a szabadtéri strandra is lehet programot tervezni.",
+      "sourceUrl": "https://varfurdo.hu/",
+      "verifiedAt": "2026-12-10",
+      "basis": "official"
+    },
+    "liget-gyogyfurdo": {
+      "summary": "A gyomaendrődi Ligetben a fedett tanmedencétől a kültéri pancsolóig többféle vízmélység közül választhattok. Hosszabb tartózkodáshoz a fürdő saját kempinget is működtet.",
+      "sourceUrl": "https://ligetfurdo.hu/",
+      "verifiedAt": "2026-12-10",
+      "basis": "official"
+    },
+    "gyoparosfurdo-gyogy-es-elmenyfurdo": {
+      "summary": "Gyopárosfürdőn a termálfürdő mellett nagy zöldterületű parkstrand és külön szaunapark található. A szaunapark szezonális nyitvatartását önállóan közli az üzemeltető.",
+      "sourceUrl": "https://gyoparosfurdo-oroshaza.hu/",
+      "verifiedAt": "2026-12-10",
+      "basis": "official"
+    },
+    "szent-klara-gyogyfurdo": {
+      "summary": "A szarvasi Szent Klárában a két gyógymedence mellett 25 méteres sportmedence is van. Ha hosszokat úsznál, a látogatásod napjára nézd meg a pályabeosztást.",
+      "sourceUrl": "https://szarvasigyogyfurdo.hu/",
+      "verifiedAt": "2026-12-10",
+      "basis": "official"
+    },
+    "bekesi-gyogyaszati-kozpont": {
+      "summary": "A békési fürdő 1939-ben nyitotta meg kapuit. Az első medencék vizét a közeli Asztalos utcából vezették ide, később már a fürdő területén is fúrtak termálkutat.",
+      "sourceUrl": "https://bekesirendelo.hu/a-furdorol/",
+      "verifiedAt": "2026-12-10",
+      "basis": "official"
+    },
+    "zsory-gyogy-es-strandfurdo": {
+      "summary": "A Zsóry fürdő Mezőkövesd központjától négy kilométerre fekszik. A fedett részben három különböző hőfokú gyógymedence van, a parkos strandon pedig hullámmedence és csúszdapark is helyet kapott.",
+      "sourceUrl": "https://zsory-furdo.hu/",
+      "verifiedAt": "2026-12-10",
+      "basis": "official"
+    },
+    "barlang-es-gyogyfurdo-ellipsum": {
+      "summary": "Miskolctapolcán a Barlangfürdő medencéi részben természetes mészkőbarlangban húzódnak. A szabadtéri Kagylómedence és a barlangi rész üzemrendjét külön nézd meg.",
+      "sourceUrl": "https://barlangfurdo.hu/",
+      "verifiedAt": "2026-12-10",
+      "basis": "official"
+    },
+    "gyogyfurdo-tiszaujvaros": {
+      "summary": "A tiszaújvárosi fürdő fedett részében kör alakú gyógymedence, pezsgőfürdő és nyakzuhany is van. A strand úszómedencéje 50 méteres, a kicsiknek külön vármedence készült.",
+      "sourceUrl": "https://termal.tiszaujvaros.hu/hu/",
+      "verifiedAt": "2026-12-10",
+      "basis": "official"
+    },
+    "bogacsi-gyogy-es-strandfurdo": {
+      "summary": "Bogácson fedett és szabadtéri gyógyvizes medencék közül választhatsz. A fürdő honlapján medencénként jelzik a karbantartást, ami akkor is jól jön, ha egy kedvenc medencéd miatt indulsz útnak.",
+      "sourceUrl": "https://bogacsigyogyfurdo.hu/",
+      "verifiedAt": "2026-12-10",
+      "basis": "official"
+    },
+    "rudas-gyogyfurdo-es-uszoda": {
+      "summary": "A Rudas törökfürdőjében hétköznap eltérő női és férfi fürdőzési idősávok is vannak. Páros látogatáshoz a török részleg órarendjében keresd a közös fürdőzés időpontját.",
+      "sourceUrl": "https://www.rudasfurdo.hu/",
+      "verifiedAt": "2026-12-10",
+      "basis": "official"
+    },
+    "racz-gyogyfurdo": {
+      "summary": "A budai Rác fürdő török kori nyolcszögletű kupolacsarnokáról is ismert. Az üzemeltető a bezárás és a helyreállítás történetét közli az oldalán. Fürdőprogramot csak meghirdetett újranyitás után tervezz ide.",
+      "sourceUrl": "https://www.budapestgyogyfurdoi.hu/informaciok-a-rac-furdorol",
+      "verifiedAt": "2026-12-10",
+      "basis": "official"
+    },
+    "szt-lukacs-gyogyfurdo": {
+      "summary": "A Lukács fedett termálrészében 32, 36 és 40 °C-os gyógymedence közül választhatsz. A szabadtéri élménymedencében sodrófolyosó és nyakzuhany is van. Az úszómedencék mellett érdemes megállni a fürdőhöz kötődő művészek emléktáblájánál.",
+      "sourceUrl": "https://www.lukacsfurdo.hu/medencek-es-szaunak",
+      "verifiedAt": "2026-12-10",
+      "basis": "official"
+    },
+    "kiraly-gyogyfurdo": {
+      "summary": "A budai Király fürdő üzemeltetője határozatlan idejű zárvatartást jelez. Ha ezt a fürdőt szeretnéd felkeresni, indulás előtt az újranyitásról szóló közleményt keresd a honlapon.",
+      "sourceUrl": "https://www.kiralyfurdo.hu/",
+      "verifiedAt": "2026-12-10",
+      "basis": "official"
+    },
+    "dandar-gyogyfurdo": {
+      "summary": "A Dandárban a kültéri, 36 °C-os medence és a szaunarészleg is szerepel a kínálatban. A fürdő honlapján azt is jelzik, ha egy medence valamelyik élményeleme átmenetileg kiesik.",
+      "sourceUrl": "https://www.dandarfurdo.hu/",
+      "verifiedAt": "2026-12-10",
+      "basis": "official"
+    },
+    "gellert-gyogyfurdo": {
+      "summary": "A Gellért fürdő 2025 októberében bezárt. Az üzemeltető 2028-ra várja az újranyitást, ezért a budapesti programod összeállításakor érdemes ránézni a hivatalos tájékoztatóra.",
+      "sourceUrl": "https://www.gellertfurdo.hu/",
+      "verifiedAt": "2026-12-10",
+      "basis": "official"
+    },
+    "szechenyi-gyogyfurdo": {
+      "summary": "A Széchenyi neobarokk udvarában külön úszó-, termál- és élménymedence kapott helyet. A kültéri élménymedencében sodrófolyosó, nyakzuhany és víz alatti masszázsfúvókák is vannak.",
+      "sourceUrl": "https://www.szechenyifurdo.hu/medencek",
+      "verifiedAt": "2026-12-10",
+      "basis": "official"
+    },
+    "paskal-gyogy-es-strandfurdo": {
+      "summary": "A Paskálban gyógymedencét és élménymedencét is találsz. Az üzemeltető a honlapján külön felsorolja, ha valamelyik kabin vagy vízi élményelem csak részben használható.",
+      "sourceUrl": "https://www.paskalfurdo.hu/",
+      "verifiedAt": "2026-12-10",
+      "basis": "official"
+    },
+    "varosi-gyogy-es-strandfurdo": {
+      "summary": "Csongrádon a fedett fürdő három medencéjéből kettőt egész évben gyógyvízzel töltenek. A szauna mellé sószobát és aromakabint is kialakítottak.",
+      "sourceUrl": "https://csongradfurdo.hu/",
+      "verifiedAt": "2026-12-10",
+      "basis": "official"
+    },
+    "hagymatikum-gyogyfurdo": {
+      "summary": "A makói Hagymatikumban a termálmedencék mellé csúszdapark, szaunavilág és az Atlantisz részleg is választható. A tanuszodának saját pénztára és külön nyitvatartása van.",
+      "sourceUrl": "https://hagymatikum.hu/",
+      "verifiedAt": "2026-12-10",
+      "basis": "official"
+    },
+    "szent-erzsebet-gyogyfurdo": {
+      "summary": "Mórahalmon a gyerekfürdő mellett fedett és szabadtéri csúszdák is vannak. Csendesebb programhoz a fürdő elkülönített, prémium wellnessrészleget is kínál.",
+      "sourceUrl": "https://erzsebetfurdo.morahalom.hu/hu",
+      "verifiedAt": "2026-12-10",
+      "basis": "official"
+    },
+    "anna-gyogy-termal-es-elmenyfurdo": {
+      "summary": "A szegedi Anna Fürdőben az éjszakai fürdőzés is választható program. Az esti alkalmakat, a nyitvatartást és az árlistát a Szegedi Sport és Fürdők oldalán találod.",
+      "sourceUrl": "https://www.szegedsport.hu/letesitmenyek/anna-furdo",
+      "verifiedAt": "2026-12-10",
+      "basis": "official"
+    },
+    "napfenyfurdo-aquapolis": {
+      "summary": "A szegedi Aquapolis csúszdaparkjának fedett része is van, a szaunákat pedig külön üzemrend szerint működtetik. Ha főként csúszdázni vagy szaunázni mennél, a kiválasztott részleg nyitási idejét keresd.",
+      "sourceUrl": "https://www.napfenyfurdoaquapolis.com/",
+      "verifiedAt": "2026-12-10",
+      "basis": "official"
+    },
+    "szentesi-gyogyfurdo": {
+      "summary": "A szentesi fürdő vizét adó Kórház I. kút a város első termálkútja. 1957-ben fúrták, 1735 méter mélyre.",
+      "sourceUrl": "https://www.szentes.hu/mult/turizmus/sport/termal-gyogyfurdo/",
+      "verifiedAt": "2026-12-10",
+      "basis": "official"
+    },
+    "borbala-gyogyfurdo": {
+      "summary": "Az algyői Borbála szabadtéri sportmedencéje 33 méter hosszú és 25 méter széles. A medence építésével együtt új termálkutat is bekötöttek a fürdőben.",
+      "sourceUrl": "https://www.algyo.hu/hirek/hosszu-ido-utan-atadasra-kerult-algyo-uj-kulteri-medenceje",
+      "verifiedAt": "2026-12-10",
+      "basis": "official"
+    },
+    "agardi-termal-es-gyogyfurdo": {
+      "summary": "Az agárdi termálfürdőben szabadtéri termálmedence és családi élménymedence is van. A szaunázást vagy a kempingezést tervezők külön tájékoztatót találnak a fürdő oldalán.",
+      "sourceUrl": "https://www.agarditermal.hu/",
+      "verifiedAt": "2026-12-10",
+      "basis": "official"
+    },
+    "balfi-gyogyfurdokorhaz": {
+      "summary": "A balfi fürdőrészleg a Soproni Gyógyközpont rehabilitációs intézetéhez tartozik. Utazás előtt a kórház tájékoztatóját nézd meg, mert külön jelzi a gyógymedence karbantartását és a jegyváltás rendjét.",
+      "sourceUrl": "https://sopronigyogykozpont.hu/Szakteruleteink/MozgasszerviRehabilitacioBalf",
+      "verifiedAt": "2026-12-10",
+      "basis": "official"
+    },
+    "rq-vizi-elmenypark-raba-quelle": {
+      "summary": "A győri RQ jellegzetessége a szifon alakú, 32 méteres torony, amelyből négy csúszda indul különböző magasságokból. A fürdőnek kétszintes, japán témájú szaunavilága is van.",
+      "sourceUrl": "https://rabaquelle.hu/",
+      "verifiedAt": "2026-12-10",
+      "basis": "official"
+    },
+    "flexum-thermal-spa": {
+      "summary": "Mosonmagyaróváron gyógyvizes ülőmedencék és külön gyermekrészleg szerepelnek a Flexum kínálatában. A kültéri medencék és a gyermekrészleg időjárástól, illetve évszaktól függő rendjét a medencelistán találod.",
+      "sourceUrl": "https://flexumthermal.hu/medencek/",
+      "verifiedAt": "2026-12-10",
+      "basis": "official"
+    },
+    "termal-es-elmenyfurdo-lipot": {
+      "summary": "Lipóton a 34 és 38 °C-os gyógyvizes medencék mellett a medencejegyzékben egy mini várral berendezett gyermekmedence is szerepel. A medencelistából külön-külön kiderül, melyik működik a választott évszakban.",
+      "sourceUrl": "https://lipotfurdo.hu/medencek/",
+      "verifiedAt": "2026-12-10",
+      "basis": "official"
+    },
+    "aquaticum-spa-debreceni-gyogyfurdo": {
+      "summary": "A debreceni Nagyerdőben az Aquaticum termálrészét kupolás medencecsarnok fedi. Három különböző hőfokú gyógymedence, úszómedence és váltófürdő is helyet kapott benne.",
+      "sourceUrl": "https://visitdebrecen.com/hu/experiences/lazitas-a-termalfurdoben/",
+      "verifiedAt": "2026-12-10",
+      "basis": "official"
+    },
+    "hungarospa-gyogyfurdo": {
+      "summary": "A hajdúszoboszlói Hungarospa fedett gyógycsarnokában három különböző hőmérsékletű medence sorakozik. A zárt udvarban további négy szabadtéri gyógyvizes medence kapott helyet.",
+      "sourceUrl": "https://hungarospa.hu/gyogyfurdo/",
+      "verifiedAt": "2026-12-10",
+      "basis": "official"
+    },
+    "hotel-beke-gyogyszallo": {
+      "summary": "A hajdúszoboszlói Béke szállodának saját fürdője van a Hungarospa közelében. A Béke Thermal & Spa területén beltéri élménymedencét és kültéri szaunás pihenőteret alakítottak ki.",
+      "sourceUrl": "https://www.hunguesthotels.hu/hu/hotel/hajduszoboszlo/hunguest_hotel_beke/beke_hotel/",
+      "verifiedAt": "2026-12-10",
+      "basis": "official"
+    },
+    "puspokladanyi-gyogyfurdo": {
+      "summary": "A püspökladányi strandon tanmedence, gyermekmedence és szabadtéri gyógymedencék is vannak. Ha a fürdőzés mellé mozgást terveztek, strandröplabdapálya és füves futballpálya is tartozik hozzá.",
+      "sourceUrl": "https://sarretkincse.hu/",
+      "verifiedAt": "2026-12-10",
+      "basis": "official"
+    },
+    "kamilla-gyogy-termal-es-strandfurdo": {
+      "summary": "A balmazújvárosi Kamilla egyik külön programja az éjszakai szaunázás. Erre előre kell regisztrálni. A napközbeni fürdőzéshez a termálmedence és a jakuzzi is szerepel a kínálatban.",
+      "sourceUrl": "https://www.kamillafurdo.com/",
+      "verifiedAt": "2026-12-10",
+      "basis": "official"
+    },
+    "hajdunanasi-gyogyfurdo": {
+      "summary": "A hajdúnánási strand 1962-ben nyitott meg. Termálkútjából több mint ezer méter mélyről érkezik a víz, a felszínen 67 °C-osan.",
+      "sourceUrl": "https://www.nanaskonyvtar.hu/uploads/005%20hajdunanasi_gyogyviz.pdf",
+      "verifiedAt": "2026-12-10",
+      "basis": "official"
+    },
+    "varosi-gyogyfurdo": {
+      "summary": "Kabán a református templom szomszédságában találod a városi fürdőt. A két különböző hőfokú termálmedence mellett úszómedencét és gyermekmedencét is kialakítottak.",
+      "sourceUrl": "https://kaba.hu/gyogyfurdo/",
+      "verifiedAt": "2026-12-10",
+      "basis": "official"
+    },
+    "nadudvari-gyogyfurdo": {
+      "summary": "Nádudvar belvárosában zöldövezeti strandon fürödhettek. A több mint egyhektáros területen a nyugodtabb lazítómedence és a gyermekmedence mellett úszómedence is van.",
+      "sourceUrl": "https://nadudvar.hu/nadudvari-gyogyfurdo/",
+      "verifiedAt": "2026-12-10",
+      "basis": "official"
+    },
+    "bocskai-strand-es-gyogyfurdo": {
+      "summary": "A hajdúböszörményi Bocskai fürdő a strand és a gyógyfürdő mellett fedett uszodát is működtet. Az oldalon külön megnézheted az aktuális telítettséget, mielőtt útnak indulsz.",
+      "sourceUrl": "https://bocskaitermal.hu/",
+      "verifiedAt": "2026-12-10",
+      "basis": "official"
+    },
+    "demjeni-thermal-spa": {
+      "summary": "A demjéni Piramis Fürdő az üdülőpark saját termálfürdője. A medencézés mellé a parkban szabadulószobát és szabadtéri programot is lehet választani.",
+      "sourceUrl": "https://piramispihenopark.hu/",
+      "verifiedAt": "2026-12-10",
+      "basis": "official"
+    },
+    "varosi-egri-termalfurdo": {
+      "summary": "Egerben a fürdő térképe az Érsekkert, a Petőfi tér és a Hadnagy út felőli bejáratot is jelöli. A családi program megtervezéséhez a gyermek- és babamedence, az úszáshoz a versenymedence helyét keresd rajta.",
+      "sourceUrl": "https://egertermal.hu/",
+      "verifiedAt": "2026-12-10",
+      "basis": "official"
+    },
+    "saliris-resort-spa-gyogyfurdo": {
+      "summary": "Az egerszalóki Saliris a sódomb lábánál épült. A fedett és kültéri medencék mellett rönkfaszaunák is vannak a szaunarészlegben.",
+      "sourceUrl": "https://www.salirisfurdo.hu/",
+      "verifiedAt": "2026-12-10",
+      "basis": "official"
+    },
+    "szendioxid-gyogygazfurdo-mofetta": {
+      "summary": "Mátraderecskén a mofetta szén-dioxidos szárazfürdő. A hely különlegessége a természetes úton a felszínre jutó gyógygáz. Az időpontokról a gyógygázfürdőnél érdeklődj.",
+      "sourceUrl": "https://www.mofetta.info/mofetta",
+      "verifiedAt": "2026-12-10",
+      "basis": "official"
+    },
+    "allami-gyogyfurdo-korhaz": {
+      "summary": "A parádfürdői intézmény a Kossuth úton működő rehabilitációs szakkórház. Az oldalán külön találod a járóbeteg-szakellátás és a kórházi szolgáltatások tájékoztatóit.",
+      "sourceUrl": "https://www.paradfurdo.hu/",
+      "verifiedAt": "2026-12-10",
+      "basis": "official"
+    },
+    "bukkszek-gyogy-es-strandfurdo": {
+      "summary": "Bükkszék egyik jellegzetessége a gyógyvízzel töltött szabadtéri körmedence. A nyári strand csúszdaparkja és a fürdőház szaunarészlege külön program, külön nyitvatartással.",
+      "sourceUrl": "https://bukkszekfurdo.hu/",
+      "verifiedAt": "2026-12-10",
+      "basis": "official"
+    },
+    "tisza-szallo-gyogyfurdoje": {
+      "summary": "A szolnoki Tisza Szálló és fürdő 1926 és 1928 között épült. Az árkádos, neobarokk épületben a szálloda és az étterem mellett külön fürdőrészt alakítottak ki a helyi termálvízhez.",
+      "sourceUrl": "https://mandadb.hu/tetel/616753/Szolnok__Tisza_Szallo_es_Gyogyfurdo",
+      "verifiedAt": "2026-12-10",
+      "basis": "official"
+    },
+    "cserkeszolo-gyogy-es-strandfurdo": {
+      "summary": "A cserkeszőlői fürdőben a strand és a gyógyászati központ mellett külön szaunasziget is van. Ha a fürdőzés mellé wellnessprogramot tervezel, a település honlapján külön megtalálod ezt a részleget.",
+      "sourceUrl": "https://cserkeszolo.hu/furdo-es-gyogyaszati-kozpont",
+      "verifiedAt": "2026-12-10",
+      "basis": "official"
+    },
+    "kumania-gyogy-es-standfurdo": {
+      "summary": "A kisújszállási Kumániában a gyógymedencék és a strand mellett szaunaprogramokat is tartanak. Ha több napra érkeztek, a fürdőt működtető intézmény szállodát, ifjúsági szállást és kempinget is kínál.",
+      "sourceUrl": "https://kumania.hu/",
+      "verifiedAt": "2026-12-10",
+      "basis": "official"
+    },
+    "akacliget-gyogy-es-strandfurdo": {
+      "summary": "A karcagi Akácliget vizét csaknem másfél kilométer mélyről hozzák felszínre. Az egész éven át működő fürdőben fedett és szabadtéri medencék is vannak.",
+      "sourceUrl": "https://akacligetfurdo.hu/",
+      "verifiedAt": "2026-12-10",
+      "basis": "official"
+    },
+    "tiszafuredi-gyogyfurdo": {
+      "summary": "A tiszafüredi kempinghez tartozó fürdő kültéri ülőpados gyógymedencével és strandmedencével rendelkezik. Az üzemeltető szünetet és 2027 márciusára tervezett nyitást jelez, ezért utazás előtt ellenőrizd a nyitás hírét.",
+      "sourceUrl": "https://www.thermal-camping.hu/szolgaltatas/thermal-strand-es-gyogyfurdo",
+      "verifiedAt": "2026-12-10",
+      "basis": "official"
+    },
+    "berekfurdoi-gyogyfurdo": {
+      "summary": "Berekfürdőn fedett és kültéri medencék, valamint külön szaunaház található. A fürdő kempingje faházakat és mobilházakat is kínál, ha egy napnál tovább maradnátok.",
+      "sourceUrl": "https://furdo.berekfurdo.hu/",
+      "verifiedAt": "2026-12-10",
+      "basis": "official"
+    },
+    "brigetio-gyogyfurdo": {
+      "summary": "A komáromi Brigetióban a fedett úszó- és tanmedence mellett két, egész évre meghirdetett szabadtéri gyógymedence van. A csúszdás élménymedence és a gyermekmedencék a nyári kínálathoz tartoznak.",
+      "sourceUrl": "https://visitkomarom.hu/hu/brigetio-gyogyfurdo-komarom",
+      "verifiedAt": "2026-12-10",
+      "basis": "official"
+    },
+    "aquasziget": {
+      "summary": "Az esztergomi Aquasziget 25 méteres úszómedencéje a hűvösebb hónapokra sátorfedést kap. Az uszoda aloldalán az aznapi pályabeosztást is meg lehet nézni.",
+      "sourceUrl": "https://aquasziget.hu/",
+      "verifiedAt": "2026-12-10",
+      "basis": "official"
+    },
+    "cegledi-gyogy-es-strandfurdo": {
+      "summary": "A ceglédi fürdő mellett csúszdapark, kalandpark és kemping is működik. Jegyválasztáskor külön keresd a gyógy- és strandfürdőt vagy az Aqua Centrum csúszdaparkot.",
+      "sourceUrl": "https://cegledfurdo.hu/",
+      "verifiedAt": "2026-12-10",
+      "basis": "official"
+    },
+    "thermal-hotel-lepence-spa": {
+      "summary": "A visegrádi Lepence Spában télen is használható a fűtött szabadtéri úszómedence és a kinti-benti élménymedence. A szálloda az Acapulco strandmedencét nyári programként sorolja fel.",
+      "sourceUrl": "https://thv.hu/wellness/",
+      "verifiedAt": "2026-12-10",
+      "basis": "official"
+    },
+    "abonyi-termal-es-strandfurdo": {
+      "summary": "Az abonyi strand a főtértől gyalog is elérhető, a pénztárat a Kálvin János utca felől találod. Szezonális fürdő, ezért indulás előtt nézd meg a város nyitási közleményét.",
+      "sourceUrl": "https://abony.hu/varosunk/varosi-termal-es-strandfurdo",
+      "verifiedAt": "2026-12-10",
+      "basis": "official"
+    },
+    "barcsi-gyogyfurdo": {
+      "summary": "Barcson a mozgásukban korlátozott vendégek személyemelővel is bejuthatnak a gyógymedencébe. Az akadálymentes fürdőzés részleteit a gyógyfürdő közvetlenül ismerteti.",
+      "sourceUrl": "https://www.gyogyfurdo-barcs.hu/",
+      "verifiedAt": "2026-12-10",
+      "basis": "official"
+    },
+    "csokonyavisontai-gyogyfurdo": {
+      "summary": "Csokonyavisontán két 35–37 °C-os gyógymedence található a fedett részben. A szauna után hűvösebb, 20 °C-os merülőmedencében lehet megmártózni.",
+      "sourceUrl": "https://www.csokonyathermal.hu/medencek",
+      "verifiedAt": "2026-12-10",
+      "basis": "official"
+    },
+    "igali-gyogyfurdo": {
+      "summary": "Az igali fürdőben gyógy- és élményfürdő, strand, valamint külön szaunarészleg található. A belső gyógymedence karbantartását külön jelzik, érdemes ezt is megnézni a tervezett napra.",
+      "sourceUrl": "https://igalfurdo.hu/",
+      "verifiedAt": "2026-12-10",
+      "basis": "official"
+    },
+    "kaposvari-gyogyfurdo": {
+      "summary": "Kaposváron a Virágfürdő strandfürdőből és wellnessrészlegből áll. Az esti szaunaprogramokat külön, dátum szerint hirdetik meg, így a látogatást akár egy adott felöntéshez is igazíthatod.",
+      "sourceUrl": "https://www.viragfurdo.hu/",
+      "verifiedAt": "2026-12-10",
+      "basis": "official"
+    },
+    "nagyatadi-termal-es-gyogyfurdo": {
+      "summary": "A nagyatádi gyógyfürdő természetvédelmi oltalom alatt álló parkban helyezkedik el. A fedett térben eltérő hőfokú gyógymedencék vannak, a kádfürdők pedig külön helyiségekben találhatók.",
+      "sourceUrl": "https://nagyatad.hu/turizmus/nagyatadi-furdok/",
+      "verifiedAt": "2026-12-10",
+      "basis": "official"
+    },
+    "kisvardai-varfurdo": {
+      "summary": "A kisvárdai Várfürdő és Élménypark fenntartása visszakerült a városhoz. A két rész közös belépővel látogatható a meghirdetett rend szerint. A nyitás részleteit az önkormányzat közli.",
+      "sourceUrl": "https://www.kisvarda.hu/a-kisvardai-strand-a-varose/",
+      "verifiedAt": "2026-12-10",
+      "basis": "official"
+    },
+    "aquarius-elmenyfurdo": {
+      "summary": "Az Aquarius a nyíregyházi Sóstógyógyfürdő élményfürdője. A szomszédos Parkfürdőnek és a Tófürdőnek saját adatlapja van, ezért az ide szóló programokat az Aquarius neve alatt keresd.",
+      "sourceUrl": "https://www.aquariusspa.hu/hu",
+      "verifiedAt": "2026-12-10",
+      "basis": "official"
+    },
+    "gunarasi-gyogyfurdo": {
+      "summary": "A dombóvári Gunarasban a gyógyvizes ülőmedencék mellett gyermekeknek kialakított kalandmedence és trambulinmedence is szerepel a kínálatban. A fürdőtelep jellegzetes szökőkútján egy fürdőző gúnárt láthatsz.",
+      "sourceUrl": "https://dombovar.hu/turizmus/latnivalok/",
+      "verifiedAt": "2026-12-10",
+      "basis": "official"
+    },
+    "dunafoldvari-gyogyfurdo": {
+      "summary": "A dunaföldvári gyógyfürdő a Duna partján fekszik. A fedett fürdő mellé a nyári strandszezonban 25 méteres úszómedence és két gyermekmedence társul.",
+      "sourceUrl": "https://dunafoldvar.hu/oldal/dunafoldvari-gyogyfurdo/",
+      "verifiedAt": "2026-12-10",
+      "basis": "official"
+    },
+    "bukfurdo-thermal-spa": {
+      "summary": "Bükfürdőt négy kút táplálja. A Szent Kelemen-forrás összetételét a fürdő külön közli. A beltéri gyógymedencék mellett egy félig fedett medence is ezt a nevet viseli.",
+      "sourceUrl": "https://bukfurdo.hu/gyogyfurdo",
+      "verifiedAt": "2026-12-10",
+      "basis": "official"
+    },
+    "vulkan-gyogy-es-elmenyfurdo": {
+      "summary": "A celldömölki Vulkánfürdőben 25 méteres sportmedencében lehet úszni. Szaunázáshoz külön textiles és textilmentes részleg közül lehet választani.",
+      "sourceUrl": "https://vulkanfurdo.hu/",
+      "verifiedAt": "2026-12-10",
+      "basis": "official"
+    },
+    "sarvari-gyogy-es-wellnessfurdo": {
+      "summary": "Sárváron a gyógyfürdő mellett fedett családi élményfürdő is működik. A szabadtéri strandtól függetlenül rossz időre is lehet fürdőprogramot tervezni.",
+      "sourceUrl": "https://sarvarfurdo.hu/",
+      "verifiedAt": "2026-12-10",
+      "basis": "official"
+    },
+    "st-gotthard-spa-wellness": {
+      "summary": "A szentgotthárdi élménymedencék mellett ötsávos úszómedence is van. Szaunázás előtt érdemes a részleg saját közleményét megnézni, mert egyes kabinok eltérő rendben működhetnek.",
+      "sourceUrl": "https://gotthardfurdo.hu/",
+      "verifiedAt": "2026-12-10",
+      "basis": "official"
+    },
+    "varkertfurdo": {
+      "summary": "A pápai Várkertfürdőnél a Várkert úton találod a bejáratot. A fürdő külön közli a nyári strand és a termálszauna nyitvatartását, így a választott programhoz igazíthatod az érkezést.",
+      "sourceUrl": "https://varkertfurdo.hu/",
+      "verifiedAt": "2026-12-10",
+      "basis": "official"
+    },
+    "hevizi-tofurdo": {
+      "summary": "Hévízen magában a termáltóban lehet fürödni. A 2026–2027-es téli rendben a Festetics Fürdőház felől lehet bejutni, ezért a szokásos főbejárat helyett az aktuális bejáratot keresd a térképen.",
+      "sourceUrl": "https://www.heviz.hu/hu/a-hevizi-to/tofurdo-arak-es-nyitvatartas",
+      "verifiedAt": "2026-12-10",
+      "basis": "official"
+    },
+    "lenti-termalfurdo-szent-gyorgy": {
+      "summary": "A lenti fürdő a Táncsics Mihály utcában található. A részlegenkénti nyitvatartásban külön ellenőrizheted a szaunavilágot és a kültéri medencéket, köztük a pancsolót is.",
+      "sourceUrl": "https://voucher.balanceresort.hu/nyitvatartas",
+      "verifiedAt": "2026-12-10",
+      "basis": "official"
+    },
+    "zalakarosi-furdo-granit": {
+      "summary": "Zalakaros központjában a fürdőhöz gyermekvilág, fedett élményfürdő, strand és szaunarészleg is tartozik. A honlapon külön találod az Adrenalin csúszdaparkot, ha főként a csúszdákért jönnétek.",
+      "sourceUrl": "https://zkf.hu/",
+      "verifiedAt": "2026-12-10",
+      "basis": "official"
+    },
+    "kehida-termal-gyogyfurdo": {
+      "summary": "Kehidakustányban a nyári strand mellett a gyermekcsúszdás medence, a sodrómedence és a hideg vizes merülő is szerepel a kínálatban. A fürdő saját medencetérképén nézheted meg, melyik részt keresed.",
+      "sourceUrl": "https://kehidatermal.hu/",
+      "verifiedAt": "2026-12-10",
+      "basis": "official"
+    }
+  }
+}

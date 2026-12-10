@@ -101,28 +101,9 @@
         } else if (profile) {
             section.append(element('p', 'A fürdő katalógusadatai alapján.', 'bd-source'));
         }
+        const gallery = window.bathPhotoGalleries[bath.id];
+        if (gallery) section.append(sourceLink(gallery, 'Helyszíni fotók megnyitása'));
         return section;
-    }
-
-    function photoFigure(bath) {
-        const photo = window.bathPhotos?.[bath.id];
-        if (!photo?.src) return null;
-        const figure = element('figure', '', 'bd-photo');
-        const image = element('img');
-        image.alt = photo.alt || bath.name;
-        image.src = photo.src;
-        image.addEventListener('error', () => figure.remove(), {once: true});
-        const credit = element('figcaption', '', 'bd-photo-credit');
-        if (photo.sourceUrl) appendLink(credit, photo.sourceUrl, photo.author ? 'Fotó · ' + photo.author : 'A fénykép forrása');
-        else if (photo.author) credit.append('Fotó · ' + photo.author);
-        if (photo.license) {
-            if (credit.childNodes.length) credit.append(' · ');
-            if (photo.licenseUrl) appendLink(credit, photo.licenseUrl, photo.license);
-            else credit.append(photo.license);
-        }
-        figure.append(image);
-        if (credit.childNodes.length) figure.append(credit);
-        return figure;
     }
 
     function currentPriceRows(bath, field) {
@@ -293,7 +274,7 @@
         close.addEventListener('click', () => requestClose());
         header.append(heading, close);
         const body = element('div', '', 'bd-body');
-        const photo = photoFigure(bath);
+        const photo = createBathPhotoFigure(bath.id, 'bd-photo');
         if (photo) body.append(photo);
         const content = element('div', '', 'bd-content');
         const practical = element('div', '', 'bd-practical');

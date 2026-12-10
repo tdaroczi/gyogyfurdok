@@ -21,7 +21,7 @@ async function startLocal() {
     const directory = process.env.DIARY_TEST_DIR || await mkdtemp(join(tmpdir(), 'gyogyfurdok-naplo-'));
     const storage = await startBlobs(directory);
     const root = new URL('../', import.meta.url);
-    const types = { js: 'text/javascript', css: 'text/css', html: 'text/html', json: 'application/json' };
+    const types = { js: 'text/javascript', css: 'text/css', html: 'text/html', json: 'application/json', jpg: 'image/jpeg' };
     const server = createServer(async (req, res) => {
         try {
             const origin = 'http://127.0.0.1:' + server.address().port;
@@ -37,7 +37,7 @@ async function startLocal() {
                 return;
             }
             const asset = url.pathname === '/' ? 'index.html' : url.pathname.slice(1);
-            if (asset !== 'index.html' && !/^(?:css|js|data)\/[\w.-]+\.(?:css|js|json)$/.test(asset)) {
+            if (asset !== 'index.html' && !/^assets\/[a-z0-9-]+\.jpg$/.test(asset) && !/^(?:css|js|data)\/[\w.-]+\.(?:css|js|json)$/.test(asset)) {
                 res.writeHead(404).end();
                 return;
             }

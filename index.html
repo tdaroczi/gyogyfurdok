@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Gyógyfürdők Térkép - Magyarország</title>
+    <title>Gyógyfürdők – Magyar fürdőkalauz</title>
 
     <!-- Leaflet CSS -->
     <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
@@ -18,13 +18,6 @@
         integrity="sha512-6ZCLMiYwTeli2rVh3XAPxy3YoR5fVxGdH/pz+KMCzRY2M65Emgkw00Yqmhh8qLGeYQ3LbVZGdmOX9KUjSKr0TA=="
         crossorigin="anonymous">
 
-    <!-- Google Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@500;700&display=swap"
-        rel="stylesheet">
-
     <!-- Font Awesome -->
     <link rel="stylesheet"
         href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
@@ -32,22 +25,45 @@
         crossorigin="anonymous">
 
     <!-- Custom CSS -->
-    <link rel="stylesheet" href="css/style.css?v=20260522">
+    <link rel="stylesheet" href="css/style.css?v=20261210-guide">
     <link rel="stylesheet" href="css/diary.css">
     <link rel="stylesheet" href="css/bath-details.css">
 </head>
 
 <body>
-    <div class="app-container">
-        <!-- Sidebar -->
-        <div class="sidebar">
-            <header class="header">
-                <h1>Gyógyfürdők <span class="highlight">Térkép</span></h1>
-                <p>Magyarországi gyógyfürdők kereshető térképe</p>
-                <button type="button" class="diary-open" id="open-diary">Fürdőnaplóm</button>
-            </header>
-
-            <div class="controls">
+    <header class="masthead">
+        <div class="wordmark"><i class="fa-solid fa-water" aria-hidden="true"></i> Fürdőkalauz</div>
+        <button type="button" class="diary-open" id="open-diary"><i class="fa-regular fa-bookmark" aria-hidden="true"></i> Fürdőnaplóm</button>
+    </header>
+    <main class="app-container" data-view="list">
+        <section class="sidebar" aria-labelledby="guide-title">
+            <div class="guide-head">
+                <h1 id="guide-title">Gyógyfürdők</h1>
+                <div class="search-wrapper">
+                    <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+                    <label class="sr-only" for="search-input">Fürdő keresése</label>
+                    <input type="search" id="search-input" placeholder="Név, település, megye vagy javallat">
+                    <button id="clear-search-btn" type="button" aria-label="Keresés törlése" hidden><i class="fa-solid fa-xmark" aria-hidden="true"></i></button>
+                </div>
+                <div class="guide-tools">
+                    <button type="button" id="open-filters" aria-haspopup="dialog"><i class="fa-solid fa-sliders" aria-hidden="true"></i> Szűrők<span id="filter-count"></span></button>
+                    <div class="view-switch" role="group" aria-label="Találatok nézete">
+                        <button type="button" id="view-list" aria-pressed="true" aria-controls="bath-list"><i class="fa-solid fa-list" aria-hidden="true"></i> Lista</button>
+                        <button type="button" id="view-map" aria-pressed="false" aria-controls="map"><i class="fa-regular fa-map" aria-hidden="true"></i> Térkép</button>
+                    </div>
+                    <p class="list-summary" id="list-summary" role="status"></p>
+                </div>
+            </div>
+            <div id="bath-list" class="bath-list" aria-label="Fürdők"></div>
+        </section>
+        <div id="map" class="map-container" aria-label="Fürdőtérkép"></div>
+    </main>
+    <dialog id="filter-dialog" class="filter-dialog" aria-labelledby="filter-title">
+        <div class="filter-top">
+            <h2 id="filter-title">Szűrők és rendezés</h2>
+            <button type="button" id="close-filters" aria-label="Szűrők bezárása">×</button>
+        </div>
+        <div class="controls">
                 <div class="control-group" id="visit-filter-group" hidden>
                     <label for="visit-filter">Saját látogatások</label>
                     <select id="visit-filter">
@@ -57,15 +73,7 @@
                     </select>
                 </div>
                 <div class="control-group">
-                    <label for="search-input">Keresés:</label>
-                    <div class="input-wrapper search-wrapper">
-                        <input type="text" id="search-input" placeholder="Név, település, megye vagy javallat">
-                        <button id="clear-search-btn" title="Keresés törlése"><i class="fa-solid fa-xmark" aria-hidden="true"></i></button>
-                    </div>
-                </div>
-
-                <div class="control-group">
-                    <label for="indication-select">Javallat:</label>
+                    <label for="indication-select">Javallat</label>
                     <select id="indication-select">
                         <option value="all">Összes javallat</option>
                     </select>
@@ -73,7 +81,7 @@
 
                 <div class="control-group county-group" id="county-group">
                     <div class="filter-heading">
-                        <label>Megyék:</label>
+                        <span>Vármegyék és Budapest</span>
                         <button type="button" class="county-toggle" id="toggle-counties" aria-expanded="true">
                             Megyék elrejtése
                         </button>
@@ -87,7 +95,7 @@
                 <div class="control-group">
                     <label for="sort-select">Rendezés</label>
                     <select id="sort-select">
-                        <option value="default">Alapértelmezett</option>
+                        <option value="default">Kalauz sorrendje</option>
                         <option value="price-asc">Felnőtt napijegy minimumára · növekvő</option>
                         <option value="price-desc">Felnőtt napijegy minimumára · csökkenő</option>
                         <option value="rating-desc">Vendégpontszám szerint</option>
@@ -97,22 +105,16 @@
 
                 <div class="control-group" id="distance-group" style="display: none;">
                     <div class="input-wrapper">
-                        <input type="text" id="user-address" placeholder="Pl. Budapest, Deák tér">
-                        <button id="calc-distance-btn" title="Távolság számítása"><i
+                        <input type="text" id="user-address" aria-label="Kiindulási cím" placeholder="Pl. Budapest, Deák tér">
+                        <button id="calc-distance-btn" aria-label="Távolság számítása"><i
                                 class="fa-solid fa-location-arrow" aria-hidden="true"></i></button>
                     </div>
                     <small id="geo-status"></small>
                 </div>
             </div>
 
-            <div class="list-summary" id="list-summary"></div>
-            <div id="bath-list" class="bath-list"></div>
-            <div id="scroll-indicator" class="scroll-indicator"></div>
-        </div>
-
-        <!-- Map Container -->
-        <div id="map" class="map-container"></div>
-    </div>
+        <div class="filter-footer"><button type="button" id="show-results">Találatok megtekintése</button></div>
+    </dialog>
 
     <dialog id="diary-dialog" class="diary-dialog" aria-labelledby="diary-title">
         <div class="diary-top">
@@ -162,9 +164,10 @@
 
     <!-- App Data and Logic -->
     <script src="js/bath-info.js"></script>
+    <script src="js/bath-photos.js"></script>
     <script src="js/bath-details.js"></script>
     <script src="js/diary.js"></script>
-    <script src="js/app.js?v=20261210"></script>
+    <script src="js/app.js?v=20261210-guide"></script>
 </body>
 
 </html>

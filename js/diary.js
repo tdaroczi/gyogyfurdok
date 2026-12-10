@@ -8,7 +8,7 @@ const diary = (() => {
     });
     let signedIn = false;
     let visits = [];
-    let visitedIds = new Set();
+    const latestVisits = new Map();
     let selectedBath = null;
     let busy = false;
     let version = 0;
@@ -49,10 +49,14 @@ const diary = (() => {
     }
 
     function setAccount(member, entries = []) {
+        if (!member) entries = [];
         const redraw = signedIn !== member || JSON.stringify(visits) !== JSON.stringify(entries);
         signedIn = member;
         visits = entries;
-        visitedIds = new Set(entries.map(entry => entry.bathId));
+        latestVisits.clear();
+        for (const {bathId, date} of entries) {
+            if (date > (latestVisits.get(bathId) || '')) latestVisits.set(bathId, date);
+        }
         byId('visit-filter-group').hidden = !member;
         if (!member) filter.value = 'all';
         if (redraw && state.baths.length) applyFiltersAndRender();
@@ -141,7 +145,7 @@ const diary = (() => {
         }
     }
 
-    function open(bath = null) {
+    function showDialog(bath) {
         selectedBath = bath;
         byId('visit-date').value = '';
         if (!dialog.open) dialog.showModal();
@@ -151,10 +155,40 @@ const diary = (() => {
         refresh();
     }
 
+    function open(bath = null) {
+        if (!dialog.open && !history.state?.diaryOpen) {
+            history.pushState({ ...history.state, diaryOpen: true, diaryBathId: bath?.id || null }, '');
+        }
+        showDialog(bath);
+    }
+
+    function requestClose() {
+        if (busy || page === 'recovery') return;
+        if (history.state?.diaryOpen) history.back();
+        else dialog.close();
+    }
+
+    window.addEventListener('popstate', event => {
+        if (event.state?.diaryOpen) {
+            if (!dialog.open) showDialog(state.baths.find(item => item.id === event.state.diaryBathId) || null);
+        } else if (dialog.open) {
+            if (busy || page === 'recovery') {
+                history.pushState({ ...event.state, diaryOpen: true, diaryBathId: selectedBath?.id || null }, '');
+                event.stopImmediatePropagation();
+            } else {
+                dialog.close();
+            }
+        }
+    }, { capture: true });
+
     byId('open-diary').addEventListener('click', () => open());
-    byId('diary-close').addEventListener('click', () => dialog.close());
-    dialog.addEventListener('cancel', event => { if (busy || page === 'recovery') event.preventDefault(); });
+    byId('diary-close').addEventListener('click', requestClose);
+    dialog.addEventListener('cancel', event => {
+        event.preventDefault();
+        requestClose();
+    });
     dialog.addEventListener('close', () => {
+        if (dialog.open) return;
         byId('login-code').value = '';
         selectedBath = null;
         if (document.activeElement === document.body) byId('open-diary').focus();
@@ -205,6 +239,8 @@ const diary = (() => {
     });
     return {
         open, refresh,
-        includes: bathId => !signedIn || filter.value === 'all' || (filter.value === 'visited') === visitedIds.has(bathId)
+        blocksNavigation: () => dialog.open && (busy || page === 'recovery'),
+        latestVisitDate: bathId => latestVisits.get(bathId) || '',
+        includes: bathId => !signedIn || filter.value === 'all' || (filter.value === 'visited') === latestVisits.has(bathId)
     };
 })();

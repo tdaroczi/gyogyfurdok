@@ -7,6 +7,7 @@ const state = {
     markers: {},
     activeId: null,
     userMarker: null,
+    mapNeedsFit: true,
     highlightMarker: null,
     activeCounties: new Set(),
     allCounties: [],
@@ -62,11 +63,7 @@ function hasVerifiedLocation(bath) {
 
 document.addEventListener('DOMContentLoaded', async () => {
     await loadBathData();
-    if (window.L?.markerClusterGroup) {
-        initMap();
-    } else {
-        document.getElementById('map').textContent = 'A térkép most nem tölthető be. A fürdők listája és a napló továbbra is használható.';
-    }
+    if (!window.matchMedia(MOBILE_QUERY).matches) prepareMap();
     renderCountyFilters();
     renderIndicationFilter();
     applyFiltersAndRender();
@@ -93,6 +90,7 @@ function renderCountyFilters() {
         const button = document.createElement('button');
         button.className = 'chip active';
         button.dataset.county = county;
+        button.setAttribute('aria-pressed', 'true');
         button.textContent = county;
         countyFilters.appendChild(button);
     });
@@ -109,22 +107,33 @@ function renderIndicationFilter() {
     });
 }
 
-function initMap() {
+function prepareMap() {
+    if (state.map) return;
+    if (!window.L?.markerClusterGroup) {
+        document.getElementById('map').textContent = 'A térkép most nem tölthető be. A fürdők a listán továbbra is elérhetők.';
+        return;
+    }
     state.map = L.map('map').setView(HUNGARY_CENTER, DEFAULT_ZOOM);
-
     L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
-        attribution: '&copy; OpenStreetMap contributors'
+        attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
     }).addTo(state.map);
-
-    state.clusterGroup = L.markerClusterGroup({
-        showCoverageOnHover: false,
-        spiderfyOnMaxZoom: true,
-        maxClusterRadius: 45
-    });
+    state.clusterGroup = L.markerClusterGroup({ showCoverageOnHover: false, spiderfyOnMaxZoom: true, maxClusterRadius: 45 });
     state.map.addLayer(state.clusterGroup);
+    renderMarkers(state.filteredBaths);
+    if (state.userLocation) showStartingPoint();
+}
 
-    renderMarkers(state.baths);
-    fitMapToMarkers();
+function showView(view) {
+    document.querySelector('.app-container').dataset.view = view;
+    document.getElementById('view-list').setAttribute('aria-pressed', String(view === 'list'));
+    document.getElementById('view-map').setAttribute('aria-pressed', String(view === 'map'));
+    if (view === 'map' || !window.matchMedia(MOBILE_QUERY).matches) {
+        prepareMap();
+        if (state.map) {
+            state.map.invalidateSize();
+            if (state.mapNeedsFit) fitMapToMarkers();
+        }
+    }
 }
 
 function renderMarkers(baths) {
@@ -142,9 +151,19 @@ function renderMarkers(baths) {
 
 function fitMapToMarkers() {
     const markers = Object.values(state.markers);
-    if (!state.map || markers.length === 0) return;
+    if (!state.map || !state.map.getContainer().clientWidth) {
+        state.mapNeedsFit = true;
+        return;
+    }
+    state.mapNeedsFit = false;
+    if (markers.length === 0) {
+        state.map.closePopup();
+        state.map.setView(HUNGARY_CENTER, DEFAULT_ZOOM);
+        return;
+    }
+    if (state.userMarker && state.sortCriteria === 'distance-asc') markers.push(state.userMarker);
     const group = new L.featureGroup(markers);
-    state.map.fitBounds(group.getBounds().pad(0.12));
+    state.map.fitBounds(group.getBounds().pad(0.12), {maxZoom: 14});
 }
 
 function bathActions(bath) {
@@ -218,75 +237,80 @@ function createPopupContent(bath) {
     `;
 }
 
+const sentenceFormatter = typeof Intl.Segmenter === 'function' ? new Intl.Segmenter('hu', {granularity: 'sentence'}) : null;
+
+function cardSummary(bath) {
+    if (bath.id === 'szt-lukacs-gyogyfurdo') return 'Három különböző hőfokú gyógymedence és szabadtéri élménymedence Budán.';
+    const summary = bath.profile?.summary || '';
+    if (!sentenceFormatter) return summary;
+    return sentenceFormatter.segment(summary)[Symbol.iterator]().next().value?.segment.trim() || '';
+}
+
+function accessNotice(bath) {
+    const hours = bath.operations?.hours;
+    if (!bathInfo.current(hours)) {
+        if (!bath.closedNote) return '';
+        if (bath.id === 'kalocsa-csajda-uszoda-es-gyogyfurdo') return 'Indulás előtt egyeztess – a legutóbbi tájékoztatás felújítást jelzett.';
+        return 'Indulás előtt egyeztess. Korábbi közlés: ' + bath.closedNote;
+    }
+    // Preserve the operator’s wording for a full or partial closure.
+    const notice = hours.value || '';
+    if (/^(?:A (?:Rác fürdő|fürdő|gyógyfürdő|Brigetio Gyógyfürdő medencéi|strand)|A felszámoló).{0,140}(?:zárva|nem üzemel|nem fogad|nem látogatható)/iu.test(notice)) return notice;
+    return '';
+}
+
+function photoMarkup(photo, first) {
+    if (!photo) return '';
+    return `<figure class="card-photo">
+        <img src="${escapeHtml(photo.src)}" alt="${escapeHtml(photo.alt)}" loading="${first ? 'eager' : 'lazy'}" decoding="async">
+        <figcaption><a href="${escapeHtml(photo.sourceUrl)}" target="_blank" rel="noopener noreferrer">Fotó: ${escapeHtml(photo.author)}</a> · <a href="${escapeHtml(photo.licenseUrl)}" target="_blank" rel="noopener noreferrer">${escapeHtml(photo.license)}</a></figcaption>
+    </figure>`;
+}
+
 function renderList(baths) {
-    const listContainer = document.getElementById('bath-list');
-    listContainer.innerHTML = '';
+    const list = document.getElementById('bath-list');
+    list.replaceChildren();
     if (baths.length === 0) {
-        listContainer.innerHTML = `
-            <div class="empty-state">
-                <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
-                <h3>Nincs találat</h3>
-                <p>Próbálj másik keresést, javallatot vagy megyeszűrőt.</p>
-            </div>
-        `;
+        list.innerHTML = '<div class="empty-state"><h3>Nincs találat</h3><p>Próbálj másik keresést, vagy módosítsd a szűrőket.</p></div>';
         return;
     }
-    baths.forEach(bath => {
-        const status = getOpenStatus(bath.operations?.hours);
-        const statusBadge = renderStatusBadge(status);
-        const price = formatPrice(bath);
-        const rating = formatRating(bath);
-        const priceTag = price
-            ? `<div class="bath-tag price-tag"><i class="fa-solid fa-tag" aria-hidden="true"></i> ${escapeHtml(price)}</div>`
-            : '';
-        const ratingTag = rating
-            ? `<div class="bath-tag rating-tag"><i class="fa-solid fa-star" aria-hidden="true"></i> ${escapeHtml(rating)}</div>`
-            : '';
-        const verifiedLocationTag = hasVerifiedLocation(bath)
-            ? `<div class="bath-tag verified-tag"><i class="fa-solid fa-circle-check" aria-hidden="true"></i> Ellenőrzött helyszín</div>`
-            : '';
-        const indicationsText = bath.indications && bath.indications.length > 0
-            ? bath.indications.slice(0, 3).map(escapeHtml).join(', ') + (bath.indications.length > 3 ? '...' : '')
-            : '';
-        const closedText = !bathInfo.current(bath.operations?.hours) && bath.closedNote
-            ? `<p class="closed-note"><i class="fa-solid fa-triangle-exclamation" style="color:var(--accent);margin-right:0.35rem;" aria-hidden="true"></i>Korábbi közlés · ${escapeHtml(bath.closedNote)}</p>`
-            : '';
-        const descriptionText = bath.profile?.summary
-            ? `<p class="description">${escapeHtml(bath.profile.summary)}</p>`
-            : '';
-        const card = document.createElement('div');
-        card.className = `bath-card ${state.activeId === bath.id ? 'active' : ''}`;
+    for (const [index, bath] of baths.entries()) {
+        const card = document.createElement('article');
+        card.className = 'bath-card' + (state.activeId === bath.id ? ' active' : '');
         card.dataset.id = bath.id;
-        card.innerHTML = `
-            <div style="display:flex; justify-content:space-between; align-items:start;">
+        const summary = cardSummary(bath);
+        const notice = accessNotice(bath);
+        const price = bath.operations?.price;
+        const minimum = bathInfo.dayTicketPrice(bath);
+        const hasPrice = bathInfo.current(price);
+        const visit = diary.latestVisitDate(bath.id);
+        const hours = bath.operations?.hours;
+        const hoursSummary = bathInfo.current(hours) && !notice && hours.value?.length <= 98 ? hours.value : '';
+        const status = renderStatusBadge(getOpenStatus(bath.operations?.hours));
+        const place = [bath.settlement, bath.county !== bath.settlement ? bath.county : '', bath.distance != null ? bath.distance.toFixed(1) + ' km' : ''].filter(Boolean).join(' · ');
+        card.innerHTML = `${photoMarkup(window.bathPhotos?.[bath.id], index === 0)}
+            <div class="card-body">
+                <div class="card-place"><span>${escapeHtml(place)}</span>${status}</div>
                 <h3>${escapeHtml(bath.name)}</h3>
-                ${statusBadge}
-            </div>
-            <div class="meta">
-                <div class="bath-tag"><i class="fa-solid fa-location-dot" aria-hidden="true"></i> ${escapeHtml(bath.county)}</div>
-                ${priceTag}
-                ${ratingTag}
-                ${verifiedLocationTag}
-                ${bath.distance ? `<div class="bath-tag"><i class="fa-solid fa-route" aria-hidden="true"></i> ${bath.distance.toFixed(1)} km</div>` : ''}
-            </div>
-            ${indicationsText ? `<p class="indications"><i class="fa-solid fa-heart-pulse" style="color:var(--secondary);margin-right:0.3rem;" aria-hidden="true"></i>${indicationsText}</p>` : ''}
-            ${closedText}
-            ${descriptionText}
-            ${bathActions(bath)}
-            <div class="action-buttons" onclick="event.stopPropagation()">
-                <a href="${escapeHtml(bathInfo.externalReviews(bath))}" target="_blank" rel="noopener noreferrer" class="btn-action">
-                    <i class="fa-regular fa-comment" aria-hidden="true"></i> ${bath.feedbackLink ? 'Vélemények' : 'Keresés a térképen'}
-                </a>
-                <a href="https://www.google.com/maps/dir/?api=1&destination=${bath.lat},${bath.lon}" target="_blank" rel="noopener noreferrer" class="btn-action">
-                     <i class="fa-solid fa-diamond-turn-right" aria-hidden="true"></i> Odavezet
-                </a>
-            </div>
-        `;
+                ${notice ? `<p class="closed-note"><i class="fa-solid fa-circle-info" aria-hidden="true"></i> ${escapeHtml(notice)}${bathInfo.current(hours) ? ` <small> · ${escapeHtml(bathInfo.date(hours.verifiedAt))}</small>` : ''}</p>` : ''}
+                ${summary ? `<p class="description">${escapeHtml(summary)}</p>` : ''}
+                ${visit ? `<p class="visit-stamp"><i class="fa-solid fa-check" aria-hidden="true"></i> Itt jártam · <time datetime="${escapeHtml(visit)}">${escapeHtml(bathInfo.date(visit))}</time></p>` : ''}
+                <div class="card-bottom">
+                    ${minimum != null || hoursSummary ? `<div class="card-facts">
+                        ${minimum != null ? `<div class="card-price"><small>Felnőtt napijegy</small><strong>${minimum.toLocaleString('hu-HU', {useGrouping:'always'})} Ft-tól</strong><small>${escapeHtml(bathInfo.date(price.verifiedAt))}</small></div>` : ''}
+                        ${hoursSummary ? `<div class="card-hours"><small>Nyitvatartás</small><span>${escapeHtml(hoursSummary)}</span><small>${escapeHtml(bathInfo.date(hours.verifiedAt))}</small></div>` : ''}
+                    </div>` : ''}
+                    ${minimum == null && hasPrice && !notice ? `<p class="card-fee">${escapeHtml(price.value)}<small>${escapeHtml(bathInfo.date(price.verifiedAt))}</small></p>` : ''}
+                    ${bathActions(bath)}
+                </div>
+            </div>`;
         card.addEventListener('click', event => {
-            if (!event.target.closest('a,button')) zoomToBath(bath.id);
+            if (event.target.closest('a,button')) return;
+            if (window.matchMedia(MOBILE_QUERY).matches) window.openBathDetails(bath, card.querySelector('[data-details]'));
+            else zoomToBath(bath.id);
         });
-        listContainer.appendChild(card);
-    });
+        list.append(card);
+    }
 }
 
 function setActiveBath(id) {
@@ -295,7 +319,7 @@ function setActiveBath(id) {
         el.classList.toggle('active', el.dataset.id === id);
     });
     const card = document.querySelector(`.bath-card[data-id="${id}"]`);
-    if (card) card.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    if (card && card.offsetParent) card.scrollIntoView({ behavior: 'smooth', block: 'center' });
 }
 
 function zoomToBath(id) {
@@ -400,20 +424,21 @@ function setupEventListeners() {
             state.activeCounties.add(county);
             target.classList.add('active');
         }
+        target.setAttribute('aria-pressed', String(state.activeCounties.has(county)));
         applyFiltersAndRender();
         updateCountyPanel();
     });
 
     selectAllCounties.addEventListener('click', () => {
         state.activeCounties = new Set(state.allCounties);
-        document.querySelectorAll('.chip[data-county]').forEach(chip => chip.classList.add('active'));
+        document.querySelectorAll('.chip[data-county]').forEach(chip => { chip.classList.add('active'); chip.setAttribute('aria-pressed', 'true'); });
         applyFiltersAndRender();
         updateCountyPanel();
     });
 
     clearCounties.addEventListener('click', () => {
         state.activeCounties.clear();
-        document.querySelectorAll('.chip[data-county]').forEach(chip => chip.classList.remove('active'));
+        document.querySelectorAll('.chip[data-county]').forEach(chip => { chip.classList.remove('active'); chip.setAttribute('aria-pressed', 'false'); });
         applyFiltersAndRender();
         updateCountyPanel();
     });
@@ -423,28 +448,14 @@ function setupEventListeners() {
         updateCountyPanel();
     });
 
-    window.matchMedia(MOBILE_QUERY).addEventListener('change', (event) => {
-        state.countiesExpanded = !event.matches;
-        updateCountyPanel();
-    });
-
-    // NEW: Scroll Indicator Logic
-    const listContainer = document.getElementById('bath-list');
-    const scrollIndicator = document.getElementById('scroll-indicator');
-
-    const checkScroll = () => {
-        // Buffer of 20px
-        if (listContainer.scrollTop + listContainer.clientHeight >= listContainer.scrollHeight - 20) {
-            scrollIndicator.classList.add('hidden');
-        } else {
-            scrollIndicator.classList.remove('hidden');
-        }
-    };
-
-    listContainer.addEventListener('scroll', checkScroll);
-
-    // Initial check after rendering
-    setTimeout(checkScroll, 100);
+    document.getElementById('view-list').addEventListener('click', () => showView('list'));
+    document.getElementById('view-map').addEventListener('click', () => showView('map'));
+    const filters = document.getElementById('filter-dialog');
+    document.getElementById('open-filters').addEventListener('click', () => filters.showModal());
+    for (const id of ['show-results', 'close-filters']) {
+        document.getElementById(id).addEventListener('click', () => filters.close());
+    }
+    window.matchMedia(MOBILE_QUERY).addEventListener('change', () => showView('list'));
 }
 
 function updateCountyPanel() {
@@ -520,7 +531,10 @@ function matchesIndication(bath) {
 
 function applySort(baths, criteria) {
     const sorted = [...baths];
-    if (criteria === 'price-asc' || criteria === 'price-desc') {
+    if (criteria === 'default') {
+        // Lead the guide with the photographic sample; retain catalogue order for the other places.
+        sorted.sort((a, b) => Number(b.id === 'szt-lukacs-gyogyfurdo') - Number(a.id === 'szt-lukacs-gyogyfurdo'));
+    } else if (criteria === 'price-asc' || criteria === 'price-desc') {
         const prices = new Map(baths.map(bath => [bath, bathInfo.dayTicketPrice(bath)]));
         sorted.sort((a, b) => {
             const first = prices.get(a);
@@ -530,7 +544,7 @@ function applySort(baths, criteria) {
         });
     } else if (criteria === 'rating-desc') sorted.sort((a, b) => (bathInfo.reviewScore(b) ?? -Infinity) - (bathInfo.reviewScore(a) ?? -Infinity));
     else if (criteria === 'distance-asc' && state.userLocation) {
-        sorted.sort((a, b) => (a.distance || Infinity) - (b.distance || Infinity));
+        sorted.sort((a, b) => (a.distance ?? Infinity) - (b.distance ?? Infinity));
     }
     return sorted;
 }
@@ -550,13 +564,13 @@ function formatRating(bath) {
 function updateListSummary(visibleCount, totalCount) {
     const el = document.getElementById('list-summary');
     if (!el) return;
-    const countyCount = state.activeCounties.size;
-    const countiesText = countyCount === 0 ? 'nincs kiválasztva' : `${countyCount} megye`;
-    const indication = INDICATION_CATEGORIES.find(item => item.value === state.indicationFilter)?.label;
-    const filters = [countiesText];
-    if (state.searchQuery) filters.push(`keresés: "${state.searchQuery}"`);
-    if (indication) filters.push(indication);
-    el.textContent = `${visibleCount} / ${totalCount} fürdő · ${filters.join(' · ')}`;
+    const count = Number(state.activeCounties.size !== state.allCounties.length)
+        + Number(state.indicationFilter !== 'all') + Number(state.sortCriteria !== 'default')
+        + Number(document.getElementById('visit-filter').value !== 'all');
+    el.textContent = visibleCount === totalCount ? visibleCount + ' fürdő' : visibleCount + ' / ' + totalCount + ' fürdő';
+    document.getElementById('filter-count').textContent = count ? ' (' + count + ')' : '';
+    document.getElementById('clear-search-btn').hidden = !document.getElementById('search-input').value;
+    document.getElementById('show-results').textContent = 'Találatok megtekintése (' + visibleCount + ')';
 }
 
 async function calculateDistancesAndSort() {
@@ -587,25 +601,10 @@ async function calculateDistancesAndSort() {
             state.sortCriteria = 'distance-asc';
             applyFiltersAndRender();
 
-            if (state.userMarker) state.userMarker.setLatLng([lat, lon]);
-            else {
-                state.userMarker = L.marker([lat, lon], {
-                    icon: L.divIcon({
-                        className: 'user-marker',
-                        html: '<i class="fa-solid fa-house-user" style="color: #ef4444; font-size: 24px;" aria-hidden="true"></i>',
-                        iconSize: [24, 24],
-                        iconAnchor: [12, 12]
-                    })
-                }).addTo(state.map).bindPopup("Az Ön Címe").openPopup();
+            if (state.map) {
+                showStartingPoint();
+                fitMapToMarkers();
             }
-
-            // Fit bounds
-            const markers = Object.values(state.markers);
-            if (markers.length > 0) {
-                const group = new L.featureGroup([...markers, state.userMarker]);
-                state.map.fitBounds(group.getBounds().pad(0.1));
-            }
-
             statusEl.textContent = "Siker!";
             statusEl.style.color = "var(--secondary)";
         } else {
@@ -616,6 +615,21 @@ async function calculateDistancesAndSort() {
         console.error(err);
         statusEl.textContent = "Hiba.";
         statusEl.style.color = "red";
+    }
+}
+
+function showStartingPoint() {
+    const {lat, lon} = state.userLocation;
+    if (state.userMarker) {
+        state.userMarker.setLatLng([lat, lon]);
+    } else {
+        state.userMarker = L.marker([lat, lon], {
+            icon: L.divIcon({
+                className: 'user-marker',
+                html: '<i class="fa-solid fa-house" aria-hidden="true"></i>',
+                iconSize: [24, 24], iconAnchor: [12, 12]
+            })
+        }).addTo(state.map).bindPopup('Kiindulási cím');
     }
 }
 

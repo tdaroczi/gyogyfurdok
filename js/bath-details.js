@@ -64,14 +64,20 @@
         if (bath.id !== bukId) {
             section.append(element('p', bath.waterComposition || 'A víz típusa még nincs megadva.'));
             section.append(element('p', 'Ehhez a fürdőhöz még nincs ellenőrzött, forrásonkénti ásványianyag-táblázat.', 'bd-source'));
-            return section;
+        } else {
+            section.append(element('p', bukWater.type));
+            const details = element('details', '', 'bd-composition');
+            details.append(element('summary', bukWater.spring + ' · ásványi anyagok (mg/l)'));
+            details.append(element('p', 'A fürdőt négy kút táplálja. A kiválasztott összetevők mennyisége egy liter forrásvízre vonatkozik.'));
+            details.append(valueList(bukWater.composition.map(([name, value]) => [name, numberFormat.format(value) + ' mg/l'])));
+            section.append(details, sourceNote(bukWater, 'A fürdő teljes vízösszetétel-táblázata'));
         }
-        section.append(element('p', bukWater.type));
-        const details = element('details', '', 'bd-composition');
-        details.append(element('summary', bukWater.spring + ' · ásványi anyagok (mg/l)'));
-        details.append(element('p', 'A fürdőt négy kút táplálja. A kiválasztott összetevők mennyisége egy liter forrásvízre vonatkozik.'));
-        details.append(valueList(bukWater.composition.map(([name, value]) => [name, numberFormat.format(value) + ' mg/l'])));
-        section.append(details, sourceNote(bukWater, 'A fürdő teljes vízösszetétel-táblázata'));
+        if (bath.indications?.length) {
+            section.append(element('h4', 'Javallatok a fürdőkatalógusban', 'bd-indications-title'));
+            const tags = element('ul', '', 'bd-indications');
+            for (const indication of bath.indications) tags.append(element('li', indication));
+            section.append(tags);
+        }
         return section;
     }
 
@@ -98,6 +104,40 @@
         return section;
     }
 
+    function photoFigure(bath) {
+        const photo = window.bathPhotos?.[bath.id];
+        if (!photo?.src) return null;
+        const figure = element('figure', '', 'bd-photo');
+        const image = element('img');
+        image.alt = photo.alt || bath.name;
+        image.src = photo.src;
+        image.addEventListener('error', () => figure.remove(), {once: true});
+        const credit = element('figcaption', '', 'bd-photo-credit');
+        if (photo.sourceUrl) appendLink(credit, photo.sourceUrl, photo.author ? 'Fotó · ' + photo.author : 'A fénykép forrása');
+        else if (photo.author) credit.append('Fotó · ' + photo.author);
+        if (photo.license) {
+            if (credit.childNodes.length) credit.append(' · ');
+            if (photo.licenseUrl) appendLink(credit, photo.licenseUrl, photo.license);
+            else credit.append(photo.license);
+        }
+        figure.append(image);
+        if (credit.childNodes.length) figure.append(credit);
+        return figure;
+    }
+
+    function currentPriceRows(bath, field) {
+        // Only this reviewed pair has exactly these ticket conditions. Keep the
+        // operator's full prose for other tickets, additional tiers or exceptions.
+        if (bath.id !== 'szt-lukacs-gyogyfurdo') return null;
+        const match = /^Felnőtt belépő hétfőtől csütörtökig (\d[\d \u00a0\u202f]* Ft), péntektől vasárnapig (\d[\d \u00a0\u202f]* Ft)\.$/.exec(field.value);
+        if (!match) return null;
+        const box = element('div', '', 'bd-tariffs');
+        box.append(element('p', 'Felnőtt belépő', 'bd-ticket-type'), valueList([
+            ['Hétfőtől csütörtökig', match[1]], ['Péntektől vasárnapig', match[2]]
+        ]));
+        return box;
+    }
+
     function operationSection(bath, key, title) {
         const section = element('section');
         section.append(element('h3', title));
@@ -105,7 +145,8 @@
         const fresh = bathInfo.current(field);
         if (field?.value) {
             const text = fresh ? field.value : 'Korábban ellenőrzött adat · ' + field.value;
-            section.append(element('p', text, 'bd-current-value'));
+            const rows = fresh && key === 'price' && currentPriceRows(bath, field);
+            section.append(rows || element('p', text, 'bd-current-value'));
         }
         if (!fresh) {
             const statusText = {
@@ -120,6 +161,9 @@
         appendLink(source, field?.sourceUrl || bath.website, field?.sourceUrl ? 'Hivatalos forrás megnyitása' : 'A fürdő adatforrása');
         if (source.childNodes.length) section.append(source);
         if (field?.verifiedAt) section.append(element('p', 'Adat megerősítve · ' + bathInfo.date(field.verifiedAt), 'bd-source'));
+        if (field?.validThrough && field.value) {
+            section.append(element('p', 'Az ellenőrzött időszak vége · ' + bathInfo.date(field.validThrough), 'bd-source'));
+        }
         if (!fresh) {
             if (field?.value && field.verifiedSourceUrl && field.verifiedSourceUrl !== field.sourceUrl) {
                 const earlier = element('p', '', 'bd-source');
@@ -198,19 +242,21 @@
     let dialog;
     let opener;
 
-    function closeDetails() {
+    function closeDetails(restoreFocus = true) {
         if (!dialog?.open) return;
         dialog.close();
-        if (opener?.isConnected) opener.focus({ preventScroll: true });
+        if (restoreFocus) {
+            const currentCard = [...document.querySelectorAll('button[data-details]')]
+                .find(button => button.dataset.details === dialog.dataset.bathId && button.getClientRects().length);
+            const target = opener?.isConnected && opener !== document.body ? opener : currentCard || document.getElementById('open-diary');
+            target?.focus({ preventScroll: true });
+        }
     }
 
-    function requestClose(afterClose) {
+    function requestClose() {
         closeDetails();
         if (history.state?.bathDetailsId) {
-            if (afterClose) window.addEventListener('popstate', () => setTimeout(afterClose, 0), { once: true });
             history.back();
-        } else if (afterClose) {
-            afterClose();
         }
     }
 
@@ -224,7 +270,8 @@
             });
             document.body.append(dialog);
         }
-        if (!dialog.open) opener = trigger || document.activeElement;
+        if (!dialog.open && (trigger || !opener?.isConnected)) opener = trigger || document.activeElement;
+        dialog.dataset.bathId = bath.id;
         const header = element('header', '', 'bd-header');
         const heading = element('div');
         const county = bath.county && bath.county !== 'Budapest' ? bath.county + ' vármegye' : '';
@@ -237,12 +284,25 @@
         close.addEventListener('click', () => requestClose());
         header.append(heading, close);
         const body = element('div', '', 'bd-body');
-        body.append(profileSection(bath), operationSection(bath, 'price', 'Belépőárak és díjak'),
-            operationSection(bath, 'hours', 'Nyitvatartás'), reviewSection(bath), waterSection(bath));
+        const photo = photoFigure(bath);
+        if (photo) body.append(photo);
+        const content = element('div', '', 'bd-content');
+        const practical = element('div', '', 'bd-practical');
+        practical.append(operationSection(bath, 'price', 'Belépőárak és díjak'), operationSection(bath, 'hours', 'Nyitvatartás'));
+        content.append(profileSection(bath), practical, reviewSection(bath), waterSection(bath));
+        body.append(content);
         const footer = element('footer', '', 'bd-footer');
+        if (Number.isFinite(bath.lat) && Number.isFinite(bath.lon)) {
+            const route = sourceLink('https://www.google.com/maps/dir/?api=1&destination=' + bath.lat + ',' + bath.lon, 'Útvonaltervezés');
+            route.className = 'bd-route';
+            footer.append(route);
+        }
         const visit = element('button', 'Itt jártam', 'bd-visit');
         visit.type = 'button';
-        visit.addEventListener('click', () => requestClose(() => diary.open(bath)));
+        visit.addEventListener('click', () => {
+            closeDetails(false);
+            diary.open(bath);
+        });
         footer.append(visit);
         dialog.replaceChildren(header, body, footer);
         if (!dialog.open) dialog.showModal();
@@ -261,6 +321,10 @@
     };
 
     window.addEventListener('popstate', event => {
+        if (event.state?.diaryOpen || diary.blocksNavigation()) {
+            closeDetails(false);
+            return;
+        }
         const bath = openedBaths.get(event.state?.bathDetailsId);
         if (bath) showDetails(bath);
         else closeDetails();

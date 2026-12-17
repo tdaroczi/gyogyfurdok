@@ -10,9 +10,21 @@ const bathInfo = (() => {
         return Number.isFinite(age) && age >= -86400000 && age <= maxDays * 86400000;
     }
     const localDay = new Intl.DateTimeFormat('sv-SE', { timeZone: 'Europe/Budapest' });
-    function current(field) {
+    function today() {
+        return localDay.format(new Date());
+    }
+    function operation(bath, key, day = today()) {
+        const field = bath.operations?.[key];
+        if (!field?.periods) return field;
+        const active = field.periods.find(period => period.validFrom <= day && (!period.validThrough || day <= period.validThrough));
+        if (active || !field.validThrough || day <= field.validThrough) return active || field;
+        return field.periods.reduce((last, period) => {
+            return period.value && period.validThrough < day && period.validThrough > last.validThrough ? period : last;
+        }, field);
+    }
+    function current(field, day = today()) {
         return field && ['verified', 'changed'].includes(field.status) && recent(field.verifiedAt, 14)
-            && (!field.validThrough || field.validThrough >= localDay.format(new Date()));
+            && (!field.validFrom || field.validFrom <= day) && (!field.validThrough || day <= field.validThrough);
     }
     async function read(name) {
         try {
@@ -41,9 +53,9 @@ const bathInfo = (() => {
         }
     }
     function dayTicketPrice(bath) {
-        const price = bath.operations?.price;
+        const price = operation(bath, 'price');
         const basis = bath.dayTicketBasis;
-        const template = basis?.template;
+        const template = price?.dayTicketTemplate || basis?.template;
         if (!current(price) || typeof price.value !== 'string' || typeof template !== 'string') return null;
 
         // The placeholder selects the reviewed adult tariff. All other wording and prices must still match.
@@ -53,7 +65,7 @@ const bathInfo = (() => {
         if (!/^(?:[1-9]\d*|[1-9]\d{0,2}(?:[ \u00a0\u202f]\d{3})+)$/.test(raw)) return null;
         const amount = Number(raw.replace(/\s/g, ''));
         // Multi-tier sources without a machine-confirmed amount need the exact reviewed minimum.
-        const confirmedAmount = price.amountHuf ?? basis.reviewedHuf;
+        const confirmedAmount = price.amountHuf ?? basis?.reviewedHuf;
         if (!Number.isSafeInteger(amount) || amount !== confirmedAmount) return null;
         return amount;
     }
@@ -67,5 +79,5 @@ const bathInfo = (() => {
         return bath.feedbackLink?.url || 'https://www.google.com/maps/search/?api=1&query='
             + encodeURIComponent([bath.name, bath.settlement, bath.address].join(', '));
     }
-    return { date, recent, current, load, dayTicketPrice, reviewScore, externalReviews };
+    return { date, recent, today, operation, current, load, dayTicketPrice, reviewScore, externalReviews };
 })();

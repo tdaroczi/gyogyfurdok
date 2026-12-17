@@ -35,7 +35,7 @@
       "template": "Felnőtt fürdőbelépő beutaló nélkül {ár} Ft, békési lakcímkártyával 2 300 Ft."
     },
     "zsory-gyogy-es-strandfurdo": {
-      "template": "A teljes árú felnőtt belépőjegy {ár} Ft."
+      "template": "A teljes árú felnőtt alapjegy {ár} Ft. Az élményfürdő és az uszoda használatáért hétvégén, munkaszüneti napokon és december 21–31. között 2 000 Ft kiegészítő jegyet kell váltani."
     },
     "barlang-es-gyogyfurdo-ellipsum": {
       "template": "Egész napos felnőtt fürdőbelépő {ár} Ft."

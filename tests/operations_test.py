@@ -1,6 +1,7 @@
 import importlib.util
 import unittest
 from pathlib import Path
+from unittest.mock import patch
 
 path = Path(__file__).resolve().parents[1] / 'scripts/check-operations.py'
 spec = importlib.util.spec_from_file_location('operations', path)
@@ -55,6 +56,57 @@ class OperatorChecks(unittest.TestCase):
         page = app.SourceHTML()
         page.feed('<script>Felnőtt 4 000 Ft</script><table><tr><td>Felnőtt</td><td>5 200 Ft</td></tr></table>')
         self.assertEqual(page.lines(), ['Felnőtt | 5 200 Ft'])
+
+    def test_tooltip_dates_stay_separate_from_tariff_cells(self):
+        page = app.SourceHTML()
+        page.feed('<table><tr><th>Hétköznap</th><th>Kiemelt időszak'
+                  '<sup data-bs-toggle="tooltip" data-bs-title="december 18. – január 6."></sup>'
+                  '</th></tr><tr><td>5 000 Ft</td><td>6 000 Ft</td></tr></table>')
+        self.assertEqual(page.lines(), ['Hétköznap | Kiemelt időszak', '5 000 Ft | 6 000 Ft',
+                                        'december 18. – január 6.'])
+
+    def test_future_period_keeps_its_own_date_amount_and_failed_readback(self):
+        tariff = self.url + '-unnepi'
+        hours = 'https://furdo.example/nyitva'
+        seasonal = {**self.rule, 'url': tariff, 'validFrom': '2026-12-18', 'validThrough': '2027-01-06',
+                    'supportUrl': hours, 'supportChecks': ['A teljes időszakban hétvégi ár.'],
+                    'dayTicketTemplate': 'Felnőtt egész napos {ár} Ft.'}
+        config = {'price': {**self.rule, 'periods': [seasonal]}}
+        def page(url, lines):
+            return {'url': url, 'lines': lines, 'links': [], 'error': None}
+        pages = {self.url: page(self.url, self.rule['checks']),
+                 tariff: page(tariff, ['Felnőtt egész napos | 6 400 Ft']),
+                 hours: page(hours, seasonal['supportChecks'])}
+        with patch.object(app, 'fetch', side_effect=lambda url, _: pages[url]) as fetch:
+            sources = app.collect({'website': self.url}, config, self.today)
+        self.assertEqual(set(sources), set(pages))
+        self.assertEqual(fetch.call_count, 3)
+        first = app.result('price', {}, config, sources, {}, self.now, self.today)
+        self.assertEqual(first['amountHuf'], 5200)
+        [future] = first['periods']
+        self.assertEqual((future['status'], future['amountHuf'], future['verifiedAt'],
+                          future['validFrom'], future['dayTicketTemplate'], future['supportUrl']),
+                         ('verified', 6400, self.now, '2026-12-18', seasonal['dayTicketTemplate'], hours))
+        pages[hours]['error'] = 'HTTP 503'
+        checked = '2026-12-22T08:00:00Z'
+        failed = app.result('price', {}, config, pages, first, checked, '2026-12-22')
+        [historical] = failed['periods']
+        self.assertEqual((historical['status'], historical['verifiedAt'], historical['amountHuf'],
+                          historical['attemptedAt']), ('uncertain', self.now, 6400, checked))
+        self.assertEqual(failed['verifiedAt'], checked)
+        failed_without_history = app.result('price', {}, config, pages, {}, checked, '2026-12-22')
+        self.assertIsNone(failed_without_history['periods'][0]['value'])
+
+    def test_holiday_hours_end_without_overwriting_ordinary_hours(self):
+        special = {'url': self.url, 'checks':['Ünnepi 10–16'], 'value':'10–16',
+                   'validFrom':'2026-12-18', 'validThrough':'2027-01-06'}
+        rule = {'url':self.url, 'checks':['Uszoda 7–19'], 'value':'7–19', 'periods':[special]}
+        pages = {self.url:{'url':self.url, 'lines':['Uszoda 7–19','Ünnepi 10–16'], 'error':None}}
+        first = app.result('hours', {}, {'hours':rule}, pages, {}, self.now, self.today)
+        self.assertEqual((first['value'], first['periods'][0]['value']), ('7–19', '10–16'))
+        jan7 = app.result('hours', {}, {'hours':rule}, pages, first, '2027-01-07T08:00:00Z', '2027-01-07')
+        self.assertNotIn('periods', jan7)
+        self.assertEqual((jan7['status'], jan7['value']), ('verified', '7–19'))
 
     def test_asset_must_still_be_linked_and_have_the_reviewed_content(self):
         image = 'https://furdo.example/tarifa.jpg'

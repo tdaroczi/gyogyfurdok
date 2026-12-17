@@ -28,7 +28,7 @@ PRICE_SUBJECT = re.compile(r'felnott|napijegy|napi jegy|napi belepo|egesz napos|
 HOURS_SUBJECT = re.compile(r'hetfo|kedd|szerda|csutortok|pentek|szombat|vasarnap|naponta|mindennap|minden nap|hetkoznap|hetvege|nyitva|furd[oő]')
 BAD_LINK = re.compile(r'facebook|instagram|ajandek|voucher|szauna|etterem|ettermi|masszazs|kemping|hammam|hammám|gyogyaszati-arak|kozlemeny|parkol|allas|booking|jegyvasarlas|szallas|gyogykezel|orvosi|uszasoktatas')
 MAX_HTML = 3_000_000
-MAX_ASSET = 12_000_000
+MAX_ASSET = 18_000_000
 
 
 def fold(text):
@@ -57,6 +57,7 @@ class SourceHTML(HTMLParser):
         super().__init__(convert_charrefs=True)
         self.skip = 0
         self.raw = []
+        self.tooltips = []
         self.links = []
         self.references = set()
         self.anchor = None
@@ -67,6 +68,8 @@ class SourceHTML(HTMLParser):
         if self.skip:
             return
         attrs = dict(attrs)
+        if attrs.get('data-bs-toggle') == 'tooltip' and attrs.get('data-bs-title'):
+            self.tooltips.append(clean(attrs['data-bs-title']))
         if tag in ('a', 'img', 'source', 'iframe', 'embed', 'object'):
             for name in ('href', 'src', 'data', 'data-src', 'data-lazy-src', 'data-original'):
                 if href := attrs.get(name):
@@ -102,7 +105,8 @@ class SourceHTML(HTMLParser):
                 self.anchor[1].append(data)
 
     def lines(self):
-        return [s for row in ''.join(self.raw).splitlines() if (s := clean(row).strip(' |'))]
+        # Keep date footnotes readable without interrupting the tariff table's rows.
+        return [s for row in ''.join(self.raw).splitlines() if (s := clean(row).strip(' |'))] + self.tooltips
 
 
 class OperatorRedirect(HTTPRedirectHandler):
@@ -204,7 +208,7 @@ def link_score(url, label, kind):
     return 3 * bool(re.search(rx, path)) + 2 * bool(re.search(rx, text))
 
 
-def collect(bath, cfg):
+def collect(bath, cfg, today):
     primary = cfg.get('site', bath['website'])
     if not primary:
         return {}
@@ -216,18 +220,23 @@ def collect(bath, cfg):
     anchors += [(u, '') for u in bath.get('sourceUrls', []) if host(u) in domains]
     for kind in FIELDS:
         urls = []
-        if config := cfg.get(kind):
-            urls += [config['url']]
+        if url := cfg.get(kind, {}).get('url'):
+            urls.append(url)
         candidates = sorted(((link_score(u, label, kind), u) for u, label in anchors), key=lambda x: -x[0])
         urls.extend(dict.fromkeys(u for score, u in candidates if score))
         for url in dict.fromkeys(urls[:2]):
             if canonical(url) and host(url) in domains and url not in selected:
                 selected[url] = fetch(url, domains)
+    rules = []
     for kind in FIELDS:
         rule = cfg.get(kind, {})
-        linked_from = rule.get('linkedFrom')
-        if linked_from and canonical(linked_from) and host(linked_from) in domains and linked_from not in selected:
-            selected[linked_from] = fetch(linked_from, domains)
+        rules.append(rule)
+        rules.extend(p for p in rule.get('periods', []) if p.get('validThrough', '9999-12-31') >= today)
+    for rule in rules:
+        for key in ('url', 'linkedFrom', 'supportUrl'):
+            url = rule.get(key)
+            if url and canonical(url) and host(url) in domains and url not in selected:
+                selected[url] = fetch(url, domains)
         page = selected.get(rule.get('url'))
         asset = canonical(rule.get('assetUrl', ''))
         if page and asset and asset in page.get('references', []):
@@ -313,17 +322,18 @@ def topic_excerpt(page, kind):
     return excerpts[:45]
 
 
-def result(kind, bath, cfg, pages, old, now, today):
-    rule = cfg.get(kind, {})
+def verify_rule(kind, rule, pages, old, now, today):
     # A curated source cannot silently fall back to a general homepage.
     chosen = rule.get('url')
     if not chosen and pages:
         chosen = max(pages, key=lambda u: link_score(u, '', kind))
     page = pages.get(chosen)
-    base = {k: old.get(k) for k in ('verifiedAt', 'value', 'verifiedSourceUrl', 'amountHuf', 'validThrough', 'verificationMethod')}
+    base = {k: old.get(k) for k in ('verifiedAt', 'value', 'verifiedSourceUrl', 'amountHuf', 'validFrom', 'validThrough', 'verificationMethod')}
     base = {k: v for k,v in base.items() if v is not None or k in ('verifiedAt','value')}
     old_request = old.get('requestedUrl') or old.get('sourceUrl')
     base.update(sourceUrl=chosen, attemptedAt=now, fetchedAt=old.get('fetchedAt') if old_request == chosen else None)
+    if rule.get('supportUrl'):
+        base['supportUrl'] = rule['supportUrl']
     if old.get('sourceFingerprint'):
         base['sourceFingerprint'] = old['sourceFingerprint']
     if not chosen:
@@ -343,18 +353,29 @@ def result(kind, bath, cfg, pages, old, now, today):
         base['sourceFingerprint'] = fingerprint
     parent = pages.get(rule.get('linkedFrom')) or {}
     linked = not rule.get('linkedFrom') or (not parent.get('error') and canonical(chosen) in parent.get('references', []))
-    proof = confirmed(rule, page, today) if linked else None
+    supported = True
+    if rule.get('supportUrl') or rule.get('supportChecks'):
+        support = pages.get(rule.get('supportUrl')) or {}
+        extra = fold(clean(' '.join(support.get('lines', []))))
+        supported = bool(not support.get('error') and rule.get('supportChecks') and
+                         all(fold(clean(check)) in extra for check in rule['supportChecks']))
+    proof = confirmed(rule, page, today) if linked and supported else None
     if proof:
         value, amount = proof
         changed = old.get('value') is not None and old['value'] != value
         base.update(value=value, verifiedAt=now, verifiedSourceUrl=page['url'])
         base.pop('amountHuf', None)
+        base.pop('validFrom', None)
         base.pop('validThrough', None)
         base.pop('verificationMethod', None)
         if amount:
             base['amountHuf'] = amount
+        if rule.get('validFrom'):
+            base['validFrom'] = rule['validFrom']
         if rule.get('validThrough'):
             base['validThrough'] = rule['validThrough']
+        if rule.get('dayTicketTemplate') and amount:
+            base['dayTicketTemplate'] = rule['dayTicketTemplate']
         return {**base, 'status': 'changed' if changed else 'verified',
                 'note': 'Az üzemeltető forrása megerősíti a feltüntetett díjat vagy jegyváltási feltételeket.' if kind == 'price'
                         else 'Az üzemeltető forrásában az érintett fürdőrész és a nyitvatartás azonosítható.'}
@@ -362,6 +383,8 @@ def result(kind, bath, cfg, pages, old, now, today):
         reason = 'A korábban ellenőrzött időszak lejárt.'
     elif not linked:
         reason = 'Az üzemeltető adatlapján a korábbi dokumentum hivatkozása nem igazolható.'
+    elif not supported:
+        reason = 'A kiegészítő üzemeltetői forrásból az időszak feltételei nem igazolhatók.'
     elif rule.get('assetUrl') and page.get('assetDigests', {}).get(canonical(rule['assetUrl'])) != rule.get('assetSha256'):
         reason = 'A korábban ellenőrzött fájl tartalma vagy hivatkozása megváltozott, vagy a fájl nem olvasható.'
         if page.get('assetDigests', {}).get(canonical(rule['assetUrl'])):
@@ -375,6 +398,33 @@ def result(kind, bath, cfg, pages, old, now, today):
         reason += ' A kapcsolódó forrásszöveg változott.'
         base['changeDetected'] = True
     return {**base, 'status': 'uncertain', 'note': reason + ' Kézi ellenőrzés szükséges.'}
+
+
+def result(kind, bath, cfg, pages, old, now, today):
+    rule = cfg.get(kind, {})
+    base = verify_rule(kind, rule, pages, old, now, today)
+    previous = {(p['validFrom'], p.get('validThrough')): p for p in old.get('periods', [])}
+    periods = []
+    # Keep the last dated evidence if the ordinary tariff has also expired.
+    # Otherwise a gap after a holiday could show an even older historical price.
+    expired = [p for p in previous.values() if p.get('value') and p.get('validThrough')
+               and base.get('validThrough', '9999-12-31') < p['validThrough'] < today]
+    if expired:
+        periods.append(max(expired, key=lambda p: p['validThrough']))
+    for period in rule.get('periods', []):
+        start, end = period['validFrom'], period.get('validThrough')
+        if end and end < today:
+            continue
+        # Verify the published terms today for the date when they actually apply.
+        # Keep each period's last verified value separate from the ordinary terms.
+        entry = verify_rule(kind, period, pages, previous.get((start, end), {}), now, max(today, start))
+        entry['validFrom'] = start
+        if end:
+            entry['validThrough'] = end
+        periods.append(entry)
+    if periods:
+        base['periods'] = periods
+    return base
 
 
 def source_configs():
@@ -406,7 +456,7 @@ def main():
     def task(bath):
         bid = bath['id']
         cfg = configs.get(bid, {})
-        pages = collect(bath, cfg)
+        pages = collect(bath, cfg, today)
         if args.inspect_dir:
             args.inspect_dir.mkdir(parents=True, exist_ok=True)
             out = args.inspect_dir/(bid + '.json')
@@ -424,7 +474,9 @@ def main():
     for k in FIELDS:
         counts = {}
         for record in records.values():
-            status = record[k]['status']
+            field = record[k]
+            active = next((p for p in field.get('periods', []) if p['validFrom'] <= today <= p.get('validThrough', '9999-12-31')), field)
+            status = active['status']
             counts[status] = counts.get(status, 0) + 1
         print(k, counts)
 

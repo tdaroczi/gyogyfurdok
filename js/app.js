@@ -175,7 +175,7 @@ function bathActions(bath) {
 }
 
 function createPopupContent(bath) {
-    const status = getOpenStatus(bath.operations?.hours);
+    const status = getOpenStatus(bathInfo.operation(bath, 'hours'));
     const statusBadge = renderStatusBadge(status);
     const addressHtml = hasKnownValue(bath.address)
         ? `<div class="popup-row"><i class="fa-solid fa-map-pin" aria-hidden="true"></i> ${escapeHtml(bath.address)}</div>`
@@ -183,7 +183,7 @@ function createPopupContent(bath) {
     const countyHtml = hasKnownValue(bath.county)
         ? `<div class="popup-row"><i class="fa-solid fa-location-dot" aria-hidden="true"></i> ${escapeHtml(bath.county)}</div>`
         : '';
-    const hours = bath.operations?.hours;
+    const hours = bathInfo.operation(bath, 'hours');
     const hoursHtml = hours?.value
         ? `<div class="popup-row"><i class="fa-solid fa-clock" aria-hidden="true"></i> ${bathInfo.current(hours) ? '' : 'Korábbi adat · '}${escapeHtml(hours.value)}${hours.verifiedAt ? ' · ' + escapeHtml(bathInfo.date(hours.verifiedAt)) : ''}</div>`
         : '';
@@ -247,7 +247,7 @@ function cardSummary(bath) {
 }
 
 function accessNotice(bath) {
-    const hours = bath.operations?.hours;
+    const hours = bathInfo.operation(bath, 'hours');
     if (!bathInfo.current(hours)) {
         if (!bath.closedNote) return '';
         if (bath.id === 'kalocsa-csajda-uszoda-es-gyogyfurdo') return 'Indulás előtt egyeztess – a legutóbbi tájékoztatás felújítást jelzett.';
@@ -272,13 +272,13 @@ function renderList(baths) {
         card.dataset.id = bath.id;
         const summary = cardSummary(bath);
         const notice = accessNotice(bath);
-        const price = bath.operations?.price;
+        const price = bathInfo.operation(bath, 'price');
         const minimum = bathInfo.dayTicketPrice(bath);
         const hasPrice = bathInfo.current(price);
         const visit = diary.latestVisitDate(bath.id);
-        const hours = bath.operations?.hours;
+        const hours = bathInfo.operation(bath, 'hours');
         const hoursSummary = bathInfo.current(hours) && !notice && hours.value?.length <= 98 ? hours.value : '';
-        const status = renderStatusBadge(getOpenStatus(bath.operations?.hours));
+        const status = renderStatusBadge(getOpenStatus(bathInfo.operation(bath, 'hours')));
         const place = [bath.settlement, bath.county !== bath.settlement ? bath.county : '', bath.distance != null ? bath.distance.toFixed(1) + ' km' : ''].filter(Boolean).join(' · ');
         card.innerHTML = `
             <div class="card-body">
@@ -544,7 +544,7 @@ function applySort(baths, criteria) {
 }
 
 function formatPrice(bath) {
-    const field = bath.operations?.price;
+    const field = bathInfo.operation(bath, 'price');
     if (!bathInfo.current(field)) return null;
     return field.value ? field.value + ' · ' + bathInfo.date(field.verifiedAt) : null;
 }

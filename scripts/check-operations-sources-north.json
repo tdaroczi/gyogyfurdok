@@ -43,11 +43,12 @@
         "Sportmedence zárva: 2026. 12. 18. (péntek) 21:30-tól 2027. 01. 04. (hétfő) 06:00-ig.",
         "2026. december 24–26. TELJES LÉTESÍTMÉNY ZÁRVA",
         "2026. dec. 31. – 2027. jan. 1. TELJES LÉTESÍTMÉNY ZÁRVA",
-        "2026.12.12-én 8:00-11:15-ig a tanmedence zárva tart",
-        "2026.12.12-én 11:15-12:15-ig az 50m sportmedence zárva tart",
-        "2026.12.12-én 14:00-20:00-ig az 50m sportmedence zárva tart"
+        "2026. december 19–20. Zárva Zárva 06:00-21:00",
+        "2026. december 21–23. Zárva 08:00-19:00",
+        "2026. december 27–30. Zárva 08:00-19:00",
+        "2027. január 2–3. Zárva 08:00-19:00"
       ],
-      "value": "Az uszoda általában 6:00–21:30 között látogatható. December 12-én versenyek miatt részleges korlátozások lesznek. Az 50 méteres medence december 18-án 21:30-tól január 4-én 6:00-ig zárva. December 24–26-án, december 31-én és január 1-jén az egész létesítmény zárva tart.",
+      "value": "Az uszoda általában 6:00–21:30 között látogatható. Az 50 méteres medence december 18-án 21:30-tól január 4-én 6:00-ig zárva. December 19–20-án a tanmedence is zárva, december 21–23-án, 27–30-án és január 2–3-án 8:00–19:00 között nyit ki. December 24–26-án, december 31-én és január 1-jén az egész létesítmény zárva tart.",
       "validFrom": "2026-12-01",
       "validThrough": "2027-01-03"
     },
@@ -96,12 +97,16 @@
     "price": {
       "url": "https://zsory-furdo.hu/evcms_medias/upload/images/arjegyzek-2026.pdf",
       "checks": [
-        "2026. SZEPTEMBER 14-TŐL VISSZAVONÁSIG FELNŐTT belépőjegy 5 200 Ft NYUGDÍJAS belépőjegy"
+        "2026. SZEPTEMBER 14-TŐL VISSZAVONÁSIG FELNŐTT belépőjegy 5 200 Ft NYUGDÍJAS belépőjegy",
+        "ÉLMÉNYFÜRDŐ- és USZODA 10 órától történő nyitással 2 000 Ft",
+        "SZOMBAT és Vasárnap, valamint MUNKASZÜNETI NAPOKON és a kiemelt időszakban az Élmény-és Uszoda részleg medencéi kiegészítő jeggyel vehetők igénybe.",
+        "Kiemelt időszak: 2026.12.21 - 2026-12.31"
       ],
-      "value": "A teljes árú felnőtt belépőjegy 5 200 Ft.",
+      "value": "A teljes árú felnőtt alapjegy 5 200 Ft. Az élményfürdő és az uszoda használatáért hétvégén, munkaszüneti napokon és december 21–31. között 2 000 Ft kiegészítő jegyet kell váltani.",
       "validFrom": "2026-09-14",
       "amountHuf": 5200,
-      "linkedFrom": "https://zsory-furdo.hu/arak/"
+      "linkedFrom": "https://zsory-furdo.hu/arak/",
+      "validThrough": "2026-12-31"
     },
     "hours": {
       "url": "https://zsory-furdo.hu/nyitvatartas/",
@@ -111,8 +116,8 @@
       ],
       "value": "A fedett gyógyfürdő és a nyitva tartó szabadtéri medencék szombaton 8:30–19:00, a többi napon 8:30–18:00 között látogathatók. A fedett élményfürdő és az uszoda 10:00-kor nyit, és ugyanakkor zár.",
       "validFrom": "2026-12-01",
-      "assetUrl": "https://zsory-furdo.hu/evcms_medias/upload/images/2.png",
-      "assetSha256": "69d6880053aebcedc4c1ea5759487506b332fdb209d782d21d67bd74789eeb65"
+      "assetUrl": "https://zsory-furdo.hu/evcms_medias/upload/images/543e3c73-a209-42cb-8b1c-ddc4f2d56f14.jpg",
+      "assetSha256": "f9a206e84ff3ea27c00a2c413a2239d6f820b789aeb82843a1d657901bf55170"
     }
   },
   "rudas-gyogyfurdo-es-uszoda": {
@@ -123,7 +128,7 @@
         "Hétfő Kedd Szerda Csütörtök Péntek Szombat Vasárnap",
         "Wellness 6:00 - 22:00 6:00 - 20:00 6:00 - 20:00 6:00 - 20:00 6:00 - 20:00 6:00 - 20:00 6:00 - 20:00 Szaunavilág"
       ],
-      "value": "A wellnessrészleg hétfőn 6:00–22:00, keddtől vasárnapig 6:00–20:00 között látogatható. December 24-én 6:00–13:00, december 25–26-án és január 1-jén 10:00–20:00, december 31-én 6:00–18:00 és 21:00–3:00 a fürdő nyitvatartása. December 14-től január 6-ig a törökfürdő mindennap koedukált.",
+      "value": "Az alapnyitvatartás szerint a wellnessrészleg hétfőn 6:00–22:00, keddtől vasárnapig 6:00–20:00 között látogatható. December 24-én 6:00–13:00, december 25–26-án és január 1-jén 10:00–20:00, december 31-én 6:00–18:00 és 21:00–3:00 a fürdő nyitvatartása. December 14-től január 6-ig a törökfürdő mindennap koedukált.",
       "validThrough": "2027-01-06"
     }
   },

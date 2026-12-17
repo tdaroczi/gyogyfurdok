@@ -9,7 +9,23 @@
       "value": "Felnőtt napijegy 2 700 Ft.",
       "assetUrl": "https://csongradfurdo.hu/wp-content/uploads/2025/04/Arjegyzek-2025.05.01.pdf",
       "assetSha256": "8b4503e70d52cc861af139b8f286b08d877f6894971e42cca68660a464c39c14",
-      "amountHuf": 2700
+      "amountHuf": 2700,
+      "validThrough": "2026-12-31",
+      "periods": [
+        {
+          "url": "https://csongradfurdo.hu/2027-januar-1-jetol-ervenyes-jegy-es-berletaraink/",
+          "linkedFrom": "https://csongradfurdo.hu/arak-akciok/",
+          "checks": [
+            "Kedves Vendégeink, alábbi táblázatunkban megtalálják a Csongrádi Gyógyfürdő és Uszoda 2027. január 1-jétől érvényes belépőjegy-, bérlet- és szolgáltatásárait!"
+          ],
+          "assetUrl": "https://csongradfurdo.hu/wp-content/uploads/2026/12/939674130_1792934019500201_5453929865433344751_n.jpg",
+          "assetSha256": "057bd8a1770fc56b4b72a9dd3eb94fb5bc77b73a56db0ba1c9755e2611135404",
+          "value": "A felnőtt napijegy 2027. január 1-jétől 3 200 Ft.",
+          "validFrom": "2027-01-01",
+          "amountHuf": 3200,
+          "dayTicketTemplate": "A felnőtt napijegy 2027. január 1-jétől {ár} Ft."
+        }
+      ]
     },
     "hours": {
       "url": "https://csongradfurdo.hu/uj-nyitvatartas/",
@@ -37,7 +53,15 @@
   "balfi-gyogyfurdokorhaz": {
     "site": "https://sopronigyogykozpont.hu/Szakteruleteink/MozgasszerviRehabilitacioBalf",
     "price": {
-      "url": "https://sopronigyogykozpont.hu/Szakteruleteink/MozgasszerviRehabilitacioBalf"
+      "url": "https://www.sopronigyogykozpont.hu/TeritesiSzabalyzat",
+      "checks": [
+        "A térítési szabályzat letöltése"
+      ],
+      "value": "A balfi uszoda egész napos felnőttjegye 1 100 Ft az intézmény közzétett 2026-os díjszabásának 16. oldala szerint.",
+      "assetUrl": "https://www.sopronigyogykozpont.hu/Download/tevekenysegadatok/Teritesi_szabalyzat_20260324.pdf",
+      "assetSha256": "22264e555a65dfc16f0559b3fe6a65a87d719bc5c2f925519439ed100edeb103",
+      "amountHuf": 1100,
+      "dayTicketTemplate": "A balfi uszoda egész napos felnőttjegye {ár} Ft az intézmény közzétett 2026-os díjszabásának 16. oldala szerint."
     },
     "hours": {
       "url": "https://sopronigyogykozpont.hu/Szakteruleteink/MozgasszerviRehabilitacioBalf",
@@ -71,9 +95,11 @@
       "checks": [
         "NYITVATARTÁS NEM SZÁLLÓVENDÉGEK RÉSZÉRE:",
         "Minden nap: 10:00-20:00 (a medencék zárása 19:30)",
-        "Ünnepnapokon: normál nyitvatartási rend szerint | kivéve december 24-január 1 között"
+        "Ünnepnapokon: normál nyitvatartási rend szerint | kivéve december 24-január 1 között",
+        "Béke Thermal & Spa medencéinek karbantartása:",
+        "Belső élménymedence: december 13. 10.00 – december 20. 14.00"
       ],
-      "value": "Külső vendégeknek naponta 10:00–20:00, a medencéket 19:30-kor zárják. December 24. és január 1. között eltérő rend érvényes.",
+      "value": "Külső vendégeknek naponta 10:00–20:00, a medencék 19:30-kor zárnak. A belső élménymedence december 13. 10:00 és december 20. 14:00 között karbantartás miatt zárva tart. December 24. és január 1. között az általánostól eltérő rend érvényes.",
       "validThrough": "2026-12-23"
     }
   },
@@ -112,6 +138,67 @@
       ],
       "value": "Szén-dioxid-gyógygázkezelés alkalmanként 3 000 Ft, TB-támogatással 2 000 Ft, közgyógyellátással 1 800 Ft.",
       "validFrom": "2026-06-01"
+    }
+  },
+  "termal-rehabilitacios-centrum": {
+    "site": "https://kk.pte.hu/hu/klinikai-kozpont-betegellato-egysegek/korhazi-betegellato-egysegek/harkanyi-termal-rehabilitacios",
+    "price": {
+      "url": "https://kk.pte.hu/hu/dokumentumtar/klinikai-kozpont-elnoki-utasitasai/22025-sz-klinikai-kozpont-utasitas",
+      "checks": [
+        "A Pécsi Tudományegyetem Klinikai Központban térítési díj ellenében igénybe vehető egészségügyi szolgáltatásokról.",
+        "Hatályos: 2026. december 01. napjától."
+      ],
+      "value": "A harkányi kórházban a gyógymedence-kezelés kiegészítő díja 1 000 Ft, a gyógyvizes kádfürdőé 790 Ft alkalmanként. A két összeg a 2026. december 1-jétől hatályos díjszabás 24. oldalán szerepel.",
+      "validFrom": "2026-12-01",
+      "assetUrl": "https://kk.pte.hu/sites/kk.pte.hu/files/dokumentumtar/TD%20Utas%C3%ADt%C3%A1s%2020261201.pdf",
+      "assetSha256": "baed67eeac1d2c13680837c944b41a985ebfc695a67be0bbc6d00ff79b4c4974"
+    }
+  },
+  "jonathermal-gyogy-es-elmenyfurdo": {
+    "hours": {
+      "url": "https://jonathermal.hu/nyitva-tartas/",
+      "checks": [
+        "Fürdő Gyógyfürdő Egész évben nyitva 9:00-19:00"
+      ],
+      "value": "A gyógyfürdő egész évben 9:00–19:00.",
+      "periods": [
+        {
+          "url": "https://jonathermal.hu/unnepi-nyitvatartas-4/",
+          "linkedFrom": "https://jonathermal.hu/",
+          "checks": [
+            "Ünnepi nyitvatartás"
+          ],
+          "validFrom": "2026-12-24",
+          "validThrough": "2027-01-03",
+          "value": "December 24-én zárva. December 25–30. és január 1–3. között 9:00–19:00, december 31-én 9:00–17:00. December 25-én és 26-án, valamint január 1-jén és 2-án éjszakai fürdő is van 19:30–24:00 között.",
+          "assetUrl": "https://jonathermal.hu/wp-content/uploads/2026/12/UNNEPI-NYITVATARTAS-2026.png",
+          "assetSha256": "61ccee12d6a10d6f38d5e02fbde8abad12e195e6420338db704156a1be3fff90"
+        }
+      ]
+    }
+  },
+  "hagymatikum-gyogyfurdo": {
+    "hours": {
+      "url": "https://hagymatikum.hu/kapcsolat/",
+      "checks": [
+        "Általános nyitvatartás: H-CS: 09:00 – 20:00 P-SZ: 09:00 – 22:00 V: 09:00 – 20:00"
+      ],
+      "value": "Általános nyitvatartás hétfőtől csütörtökig és vasárnap 9:00–20:00, pénteken és szombaton 9:00–22:00.",
+      "periods": [
+        {
+          "url": "https://hagymatikum.hu/kapcsolat/",
+          "checks": [
+            "Ünnepi nyitvatartás:",
+            "December 24.: Zárva",
+            "December 25–30.: 09:00 – 20:00 (pénteken és szombaton nincs éjszakai fürdő)",
+            "December 31.: 09:00 – 16:00",
+            "Január 1.: 12:00 – 20:00 (nincs éjszakai fürdő)"
+          ],
+          "validFrom": "2026-12-24",
+          "validThrough": "2027-01-01",
+          "value": "December 24-én zárva, december 25–30. között 9:00–20:00, december 31-én 9:00–16:00, január 1-jén 12:00–20:00. December 25-én, 26-án és január 1-jén elmarad az éjszakai fürdő."
+        }
+      ]
     }
   }
 }

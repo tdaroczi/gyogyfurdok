@@ -40,3 +40,26 @@ test('Every catalogue entry has one profile, two operation checks and one review
         assert.ok(reviews.baths[id].checkedAt, id);
     }
 });
+
+test('Ünnepi adat a meghirdetett napokon érvényes, sikertelen ellenőrzéskor a rendes ár nem lép a helyére', () => {
+    const base = { value: 'Rendes nyitvatartás', status: 'verified', verifiedAt: today };
+    const holiday = { value: 'Ünnepi nyitvatartás', validFrom: '2026-12-18', validThrough: '2027-01-06', status: 'verified', verifiedAt: today };
+    const bath = { operations: { hours: { ...base, periods: [holiday] } } };
+    const active = day => info.operation(bath, 'hours', day);
+    assert.equal(active('2026-12-17').value, base.value);
+    assert.equal(active('2026-12-18'), holiday);
+    assert.equal(active('2027-01-06'), holiday);
+    assert.equal(active('2027-01-07').value, base.value);
+    assert.equal(info.current(holiday, '2026-12-17'), false);
+    holiday.status = 'unavailable';
+    assert.equal(info.current(active('2026-12-25'), '2026-12-25'), false);
+});
+
+test('Az igazolt időszaki felnőtt napijegy saját ársablonnal rendezhető', () => {
+    const period = { validFrom: today, value: 'Felnőtt jegy 8 000 Ft.', amountHuf: 8000,
+        dayTicketTemplate: 'Felnőtt jegy {ár} Ft.', status: 'verified', verifiedAt: today };
+    const bath = { operations: { price: { periods: [period] } } };
+    assert.equal(info.dayTicketPrice(bath), 8000);
+    period.value = 'Diákjegy 8 000 Ft.';
+    assert.equal(info.dayTicketPrice(bath), null);
+});

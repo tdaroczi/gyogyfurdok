@@ -16,5 +16,273 @@
       ],
       "value": "A zárva tartó Gellért fürdőbe napijegy nem váltható. Az üzemeltető 2028-ra várja az újranyitást."
     }
+  },
+  "szt-lukacs-gyogyfurdo": {
+    "price": {
+      "url": "https://www.lukacsfurdo.hu/arak-2026",
+      "checks": [
+        "Hétköznap (hétfőtől-csütörtökig) Hétvégén (péntektől-vasárnapig) Felnőtt belépő 7 000 Ft 8 000 Ft"
+      ],
+      "value": "Felnőtt belépő hétfőtől csütörtökig 7 000 Ft, péntektől vasárnapig 8 000 Ft.",
+      "validThrough": "2026-12-17",
+      "periods": [
+        {
+          "url": "https://www.lukacsfurdo.hu/arak-2026",
+          "validFrom": "2026-12-18",
+          "validThrough": "2027-01-06",
+          "checks": [
+            "Hétköznap (hétfőtől-csütörtökig) Hétvégén (péntektől-vasárnapig) Felnőtt belépő 7 000 Ft 8 000 Ft"
+          ],
+          "value": "December 18-tól január 6-ig a felnőtt napijegy 8 000 Ft.",
+          "amountHuf": 8000,
+          "dayTicketTemplate": "December 18-tól január 6-ig a felnőtt napijegy {ár} Ft.",
+          "supportUrl": "https://www.lukacsfurdo.hu/nyitvatartas",
+          "supportChecks": [
+            "2026. december 18. (péntek) és 2027. január 6. (szerda) közötti időszakban a fürdő hétvégi nyitvatartással és árakkal üzemel."
+          ]
+        },
+        {
+          "url": "https://www.lukacsfurdo.hu/arak-2027",
+          "validFrom": "2027-01-07",
+          "checks": [
+            "Árak 2027. január 7-től Hétköznap (hétfőtől-csütörtökig) Hétvégén (péntektől-vasárnapig) Felnőtt belépő 7 400 Ft 8 400 Ft"
+          ],
+          "value": "A felnőtt belépő hétfőtől csütörtökig 7 400 Ft, péntektől vasárnapig 8 400 Ft.",
+          "amountHuf": 7400,
+          "dayTicketTemplate": "A felnőtt belépő hétfőtől csütörtökig {ár} Ft, péntektől vasárnapig 8 400 Ft."
+        }
+      ]
+    },
+    "hours": {
+      "url": "https://www.lukacsfurdo.hu/nyitvatartas",
+      "checks": [
+        "Hétfő 07:00 - 19:00 Kedd 07:00 - 22:00 Szerda 07:00 - 19:00 Csütörtök 07:00 - 19:00 Péntek 07:00 - 19:00 Szombat 07:00 - 19:00 Vasárnap 07:00 - 19:00"
+      ],
+      "value": "Alapnyitvatartás kedden 7:00–22:00, a többi napon 7:00–19:00. Ünnepi kivételek a forrásban.",
+      "periods": [
+        {
+          "url": "https://www.lukacsfurdo.hu/nyitvatartas",
+          "validFrom": "2026-12-17",
+          "validThrough": "2027-01-06",
+          "checks": [
+            "ÜNNEPI NYITVATARTÁS December 24.: 7:00-13:00 December 25-26.: 10:00–19:00 December 31.: 7:00–18:00 Január 1.: 8:00–20:00 2026. december 18. (péntek) és 2027. január 6. (szerda) közötti időszakban a fürdő hétvégi nyitvatartással és árakkal üzemel.",
+            "Hétfő 07:00 - 19:00 Kedd 07:00 - 22:00 Szerda 07:00 - 19:00 Csütörtök 07:00 - 19:00 Péntek 07:00 - 19:00 Szombat 07:00 - 19:00 Vasárnap 07:00 - 19:00"
+          ],
+          "value": "December 17-én 7–19 óráig tart nyitva. December 18-tól január 6-ig az általános rend 7:00–19:00. December 24-én 7:00–13:00, december 25–26-án 10:00–19:00, december 31-én 7:00–18:00, január 1-jén 8:00–20:00 között lehet fürdőzni."
+        }
+      ]
+    }
+  },
+  "dandar-gyogyfurdo": {
+    "price": {
+      "url": "https://www.dandarfurdo.hu/arak-2026",
+      "checks": [
+        "Hétköznap Hétvégén és ünnepnapokon Felnőtt termál belépőjegy 3 500 Ft 4 000 Ft"
+      ],
+      "value": "Felnőtt termálbelépő hétköznap 3 500 Ft, hétvégén és ünnepnapokon 4 000 Ft.",
+      "validThrough": "2026-12-17",
+      "periods": [
+        {
+          "url": "https://www.dandarfurdo.hu/arak-2026",
+          "validFrom": "2026-12-18",
+          "validThrough": "2027-01-06",
+          "checks": [
+            "Hétköznap Hétvégén és ünnepnapokon Felnőtt termál belépőjegy 3 500 Ft 4 000 Ft"
+          ],
+          "value": "December 18-tól január 6-ig a nyitvatartási napokon a felnőtt termáljegy 4 000 Ft.",
+          "amountHuf": 4000,
+          "dayTicketTemplate": "December 18-tól január 6-ig a nyitvatartási napokon a felnőtt termáljegy {ár} Ft.",
+          "supportUrl": "https://www.dandarfurdo.hu/nyitvatartas",
+          "supportChecks": [
+            "2026. december 18. (péntek) és 2027. január 6. (szerda) közötti időszakban a fürdő hétvégi nyitvatartással és árakkal üzemel."
+          ]
+        },
+        {
+          "url": "https://www.dandarfurdo.hu/arak-2027",
+          "validFrom": "2027-01-07",
+          "checks": [
+            "Árak 2027. január 7-től: Hétköznap Hétvégén és ünnepnapokon Felnőtt belépőjegy (termál belépő, szaunavilág és kültéri medencék) 4 700 Ft 5 500 Ft"
+          ],
+          "value": "A felnőtt belépő a termálrészlegbe, a szaunavilágba és a kültéri medencékhez hétköznap 4 700 Ft, hétvégén és ünnepnapokon 5 500 Ft.",
+          "amountHuf": 4700,
+          "dayTicketTemplate": "A felnőtt belépő a termálrészlegbe, a szaunavilágba és a kültéri medencékhez hétköznap {ár} Ft, hétvégén és ünnepnapokon 5 500 Ft."
+        }
+      ]
+    },
+    "hours": {
+      "url": "https://www.dandarfurdo.hu/nyitvatartas",
+      "checks": [
+        "Hétfő 09:00 - 19:00 Kedd 09:00 - 19:00 Szerda 09:00 - 19:00 Csütörtök 09:00 - 22:00 Péntek 09:00 - 19:00 Szombat 09:00 - 19:00 Vasárnap 09:00 - 19:00"
+      ],
+      "value": "Alapnyitvatartás csütörtökön 9:00–22:00, a többi napon 9:00–19:00. Ünnepi kivételek a forrásban.",
+      "periods": [
+        {
+          "url": "https://www.dandarfurdo.hu/nyitvatartas",
+          "validFrom": "2026-12-17",
+          "validThrough": "2027-01-06",
+          "checks": [
+            "ÜNNEPI NYITVATARTÁS December 24–25.: ZÁRVA December 26.: 10:00–19:00 December 31.: 9:00–18:00 Január 1.: 10:00–19:00 2026. december 18. (péntek) és 2027. január 6. (szerda) közötti időszakban a fürdő hétvégi nyitvatartással és árakkal üzemel.",
+            "Hétfő 09:00 - 19:00 Kedd 09:00 - 19:00 Szerda 09:00 - 19:00 Csütörtök 09:00 - 22:00 Péntek 09:00 - 19:00 Szombat 09:00 - 19:00 Vasárnap 09:00 - 19:00"
+          ],
+          "value": "December 17-én 9:00–22:00 között látogatható. December 18-tól január 6-ig az általános rend 9:00–19:00. December 24–25-én zárva, december 26-án és január 1-jén 10:00–19:00, december 31-én 9:00–18:00 között van nyitva."
+        }
+      ]
+    }
+  },
+  "paskal-gyogy-es-strandfurdo": {
+    "price": {
+      "url": "https://www.paskalfurdo.hu/arak-2026",
+      "checks": [
+        "Hétköznap Hétvégén és ünnepnapokon Felnőtt belépő 4 700 Ft 5 700 Ft"
+      ],
+      "value": "Felnőtt belépő hétköznap 4 700 Ft, hétvégén és ünnepnapon 5 700 Ft.",
+      "validThrough": "2026-12-17",
+      "periods": [
+        {
+          "url": "https://www.paskalfurdo.hu/arak-2026",
+          "validFrom": "2026-12-18",
+          "validThrough": "2027-01-06",
+          "checks": [
+            "Hétköznap Hétvégén és ünnepnapokon Felnőtt belépő 4 700 Ft 5 700 Ft"
+          ],
+          "value": "December 18-tól január 6-ig a nyitvatartási napokon a felnőtt napijegy 5 700 Ft.",
+          "amountHuf": 5700,
+          "dayTicketTemplate": "December 18-tól január 6-ig a nyitvatartási napokon a felnőtt napijegy {ár} Ft.",
+          "supportUrl": "https://www.paskalfurdo.hu/nyitvatartas",
+          "supportChecks": [
+            "2026. december 18. (péntek) és 2027. január 6. (szerda) közötti időszakban a fürdő 8 és 20 óra között tart nyitva és hétvégi árakkal üzemel."
+          ]
+        },
+        {
+          "url": "https://www.paskalfurdo.hu/arak-2027",
+          "validFrom": "2027-01-07",
+          "checks": [
+            "Árak 2027. január 7-től: Hétköznap Hétvégén és ünnepnapokon Felnőtt belépő 4 900 Ft 6 000 Ft"
+          ],
+          "value": "A felnőtt belépő hétköznap 4 900 Ft, hétvégén és ünnepnapokon 6 000 Ft.",
+          "amountHuf": 4900,
+          "dayTicketTemplate": "A felnőtt belépő hétköznap {ár} Ft, hétvégén és ünnepnapokon 6 000 Ft."
+        }
+      ]
+    },
+    "hours": {
+      "url": "https://www.paskalfurdo.hu/nyitvatartas",
+      "checks": [
+        "Hétfő 09:00 - 20:00 Kedd 09:00 - 20:00 Szerda 09:00 - 20:00 Csütörtök 09:00 - 20:00 Péntek 09:00 - 20:00 Szombat 08:00 - 20:00 Vasárnap 08:00 - 22:00"
+      ],
+      "value": "Alapnyitvatartás hétköznap 9:00–20:00, szombaton 8:00–20:00, vasárnap 8:00–22:00. Ünnepi kivételek a forrásban.",
+      "periods": [
+        {
+          "url": "https://www.paskalfurdo.hu/nyitvatartas",
+          "validFrom": "2026-12-17",
+          "validThrough": "2027-01-06",
+          "checks": [
+            "ÜNNEPI NYITVATARTÁS: december 24-25.: ZÁRVA december 26.: 10:00-20:00 december 31.: 8:00-18:00 január 1.: 10:00-20:00 2026. december 18. (péntek) és 2027. január 6. (szerda) közötti időszakban a fürdő 8 és 20 óra között tart nyitva és hétvégi árakkal üzemel.",
+            "Hétfő 09:00 - 20:00 Kedd 09:00 - 20:00 Szerda 09:00 - 20:00 Csütörtök 09:00 - 20:00 Péntek 09:00 - 20:00 Szombat 08:00 - 20:00 Vasárnap 08:00 - 22:00"
+          ],
+          "value": "December 17-én 9:00–20:00 között látogatható. December 18-tól január 6-ig az általános rend 8:00–20:00. December 24–25-én zárva, december 26-án és január 1-jén 10:00–20:00, december 31-én 8:00–18:00 között van nyitva."
+        }
+      ]
+    }
+  },
+  "rudas-gyogyfurdo-es-uszoda": {
+    "price": {
+      "url": "https://www.rudasfurdo.hu/arak-2026",
+      "checks": [
+        "Hétfő- csütörtök Péntek - Vasárnap Kiemelt időszak Felnőtt belépő minden zónába 12 000 Ft 15 000 Ft 16 000 Ft"
+      ],
+      "value": "Felnőtt belépő minden zónába hétfőtől csütörtökig 12 000 Ft, péntektől vasárnapig 15 000 Ft, kiemelt időszakban 16 000 Ft.",
+      "validThrough": "2026-12-17",
+      "periods": [
+        {
+          "url": "https://www.rudasfurdo.hu/arak-2026",
+          "validFrom": "2026-12-18",
+          "validThrough": "2027-01-06",
+          "checks": [
+            "Hétfő- csütörtök Péntek - Vasárnap Kiemelt időszak Felnőtt belépő minden zónába 12 000 Ft 15 000 Ft 16 000 Ft",
+            "december 18. - 2027. január 6."
+          ],
+          "value": "December 18-tól január 6-ig a felnőtt nappali belépő minden zónába 16 000 Ft.",
+          "amountHuf": 16000,
+          "dayTicketTemplate": "December 18-tól január 6-ig a felnőtt nappali belépő minden zónába {ár} Ft."
+        },
+        {
+          "url": "https://www.rudasfurdo.hu/arak-2027",
+          "validFrom": "2027-01-07",
+          "checks": [
+            "Árak 2027. január 7-től Hétfő- csütörtök Péntek - Vasárnap Felnőtt belépő minden zónába 12 600 Ft 16000 Ft"
+          ],
+          "value": "A felnőtt nappali belépő minden zónába hétfőtől csütörtökig 12 600 Ft, péntektől vasárnapig 16 000 Ft.",
+          "amountHuf": 12600,
+          "dayTicketTemplate": "A felnőtt nappali belépő minden zónába hétfőtől csütörtökig {ár} Ft, péntektől vasárnapig 16 000 Ft."
+        }
+      ]
+    }
+  },
+  "szechenyi-gyogyfurdo": {
+    "price": {
+      "url": "https://www.szechenyifurdo.hu/arak-2026",
+      "checks": [
+        "Hétköznap (hétfő-csütörtök) Pénteken és hétvégén Kiemelt időszakban",
+        "Belépőjegy szekrényes öltözővel 13 200 Ft 14 800 Ft 15 800 Ft"
+      ],
+      "value": "Szekrényes belépő hétfőtől csütörtökig 13 200 Ft, pénteken és hétvégén 14 800 Ft, kiemelt időszakban 15 800 Ft.",
+      "validThrough": "2026-12-17",
+      "periods": [
+        {
+          "url": "https://www.szechenyifurdo.hu/arak-2026",
+          "validFrom": "2026-12-18",
+          "validThrough": "2027-01-06",
+          "checks": [
+            "Hétköznap (hétfő-csütörtök) Pénteken és hétvégén Kiemelt időszakban",
+            "Belépőjegy szekrényes öltözővel 13 200 Ft 14 800 Ft 15 800 Ft",
+            "december 18. - 2027. január 6."
+          ],
+          "value": "December 18-tól január 6-ig a szekrényes napijegy 15 800 Ft.",
+          "amountHuf": 15800,
+          "dayTicketTemplate": "December 18-tól január 6-ig a szekrényes napijegy {ár} Ft."
+        },
+        {
+          "url": "https://www.szechenyifurdo.hu/arak-2027",
+          "validFrom": "2027-01-07",
+          "checks": [
+            "Hétfő-csütörtök Pénteken Hétvégén",
+            "Belépőjegy szekrényes öltözővel 13 600 Ft 15 000 Ft Felnőtt belépőjegy Zsigmondy kártyával (4 óra)"
+          ],
+          "value": "A szekrényes napijegy hétfőtől csütörtökig 13 600 Ft, péntektől vasárnapig 15 000 Ft.",
+          "amountHuf": 13600,
+          "dayTicketTemplate": "A szekrényes napijegy hétfőtől csütörtökig {ár} Ft, péntektől vasárnapig 15 000 Ft.",
+          "linkedFrom": "https://www.szechenyifurdo.hu/arak-2026",
+          "supportUrl": "https://www.szechenyifurdo.hu/arak-2026",
+          "supportChecks": [
+            "Árak 2027. január 7-től"
+          ]
+        }
+      ]
+    },
+    "hours": {
+      "url": "https://www.szechenyifurdo.hu/nyitvatartas",
+      "checks": [
+        "Kedd Szerda Csütörtök Péntek Szombat Vasárnap A fürdő nyitvatartási ideje 7:00 - 20:00 7:00 - 20:00 7:00 - 20:00 7:00 - 20:00 7:00 - 22:00 8:00 - 20:00 8:00 - 20:00"
+      ],
+      "value": "A fürdő alapnyitvatartása hétfőtől csütörtökig 7:00–20:00, pénteken 7:00–22:00, szombaton és vasárnap 8:00–20:00.",
+      "periods": [
+        {
+          "url": "https://www.szechenyifurdo.hu/unnepi-nyitvatartas",
+          "validFrom": "2026-12-17",
+          "validThrough": "2027-01-03",
+          "checks": [
+            "december 18. december 19-23. december 24. december 25-26. december 27-30. december 31. január 1. január 2-3. Fürdő 07:00-22:00 08:00-20:00 08:00 - 13:00 10:00 - 20:00 08:00 - 20:00 08:00 - 18:00 10:00 - 20:00 08:00 - 20:00"
+          ],
+          "value": "December 17-én 7:00–20:00, december 18-án 7:00–22:00 között látogatható. December 19-től január 3-ig az általános rend 8:00–20:00. December 24-én 8:00–13:00, december 25–26-án és január 1-jén 10:00–20:00, december 31-én 8:00–18:00 között van nyitva.",
+          "linkedFrom": "https://www.szechenyifurdo.hu/nyitvatartas",
+          "supportUrl": "https://www.szechenyifurdo.hu/nyitvatartas",
+          "supportChecks": [
+            "A fürdő kiemelt napokon (2026. december 21. - 2027. január 3. között) 8 órától tart nyitva, kivéve december 25-én, 26-án és január 1-jén, amikor a fürdő 10 órától tart nyitva.",
+            "Hétfő Kedd Szerda Csütörtök Péntek Szombat Vasárnap A fürdő nyitvatartási ideje 7:00 - 20:00 7:00 - 20:00 7:00 - 20:00 7:00 - 20:00 7:00 - 22:00 8:00 - 20:00 8:00 - 20:00"
+          ]
+        }
+      ]
+    }
   }
 }

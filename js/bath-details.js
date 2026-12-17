@@ -122,7 +122,7 @@
     function operationSection(bath, key, title) {
         const section = element('section');
         section.append(element('h3', title));
-        const field = bath.operations?.[key];
+        const field = bathInfo.operation(bath, key);
         const fresh = bathInfo.current(field);
         if (field?.value) {
             const text = fresh ? field.value : 'Korábban ellenőrzött adat · ' + field.value;
@@ -137,6 +137,7 @@
             };
             section.append(element('p', field ? (statusText[field.status] || 'Megerősítésre vár.') : 'Az ellenőrzés eredménye nem elérhető.', 'bd-check-status'));
         }
+        if (field?.automaticCheck) section.append(element('p', field.automaticCheck.note, 'bd-source'));
         if (!fresh && field?.note && field.note !== field.value) section.append(element('p', field.note, 'bd-source'));
         const source = element('p', '', 'bd-source');
         appendLink(source, field?.sourceUrl || bath.website, field?.sourceUrl ? 'Hivatalos forrás megnyitása' : 'A fürdő adatforrása');
@@ -153,6 +154,32 @@
             }
             const attemptedAt = field?.attemptedAt || bath.operationsChecked;
             if (attemptedAt) section.append(element('p', 'Legutóbbi ellenőrzési kísérlet · ' + bathInfo.date(attemptedAt), 'bd-source'));
+        }
+        if (field?.supportUrl) {
+            const support = element('p', '', 'bd-source');
+            appendLink(support, field.supportUrl, 'Az időszak üzemeltetői tájékoztatója');
+            section.append(support);
+        }
+        const upcoming = bath.operations?.[key]?.periods?.filter(period => period.validFrom > bathInfo.today()) || [];
+        if (upcoming.length) {
+            const dates = element('details', '', 'bd-composition');
+            dates.append(element('summary', key === 'price' ? 'Meghirdetett díjváltozások' : 'Közelgő nyitvatartás'));
+            for (const period of upcoming) {
+                const label = bathInfo.date(period.validFrom) + (period.validThrough ? ' – ' + bathInfo.date(period.validThrough) : ' napjától');
+                dates.append(element('p', label, 'bd-ticket-type'));
+                if (period.value) {
+                    const prefix = bathInfo.current(period, period.validFrom) ? '' : 'Korábban ellenőrzött adat · ';
+                    dates.append(element('p', prefix + period.value));
+                }
+                if (!bathInfo.current(period, period.validFrom)) {
+                    dates.append(element('p', period.note || 'Új megerősítésre vár.', 'bd-source'));
+                }
+                if (period.automaticCheck) dates.append(element('p', period.automaticCheck.note, 'bd-source'));
+                if (period.verifiedAt) dates.append(element('p', 'Adat megerősítve · ' + bathInfo.date(period.verifiedAt), 'bd-source'));
+                appendLink(dates, period.sourceUrl, 'Hivatalos forrás megnyitása');
+                if (period.supportUrl) appendLink(dates, period.supportUrl, 'Az időszak üzemeltetői tájékoztatója');
+            }
+            section.append(dates);
         }
         // Keep the dated sample available even if a later scan cannot verify the full tariff.
         if (key === 'price' && bath.id === bukId) {

@@ -176,6 +176,17 @@ def fetch(url, domains):
     return entry
 
 
+def referenced_asset(rule, page):
+    asset = canonical(rule.get('assetUrl', ''))
+    # Aquarius appends a per-request timestamp to its poster URLs. Fetch the
+    # actual linked file and still require the full, previously reviewed hash.
+    if asset and host(asset) == 'aquariusspa.hu' and urlsplit(asset).path.startswith('/image/posts/'):
+        matches = [ref for ref in page.get('references', [])
+                   if re.sub(r'\?v[0-9]{10}$', '', ref) == asset]
+        return matches[0] if len(matches) == 1 else None
+    return asset
+
+
 def asset_digest(url, domains):
     url = canonical(url)
     if not url or host(url) not in domains:
@@ -238,7 +249,7 @@ def collect(bath, cfg, today):
             if url and canonical(url) and host(url) in domains and url not in selected:
                 selected[url] = fetch(url, domains)
         page = selected.get(rule.get('url'))
-        asset = canonical(rule.get('assetUrl', ''))
+        asset = referenced_asset(rule, page or {})
         if page and asset and asset in page.get('references', []):
             digests = page.setdefault('assetDigests', {})
             if asset not in digests:
@@ -269,7 +280,7 @@ def confirmed(rule, page, today):
     display = rule['value']
     old_amount = rule.get('amountHuf')
     if rule.get('assetUrl') or rule.get('assetSha256'):
-        asset = canonical(rule.get('assetUrl', ''))
+        asset = referenced_asset(rule, page)
         digest = rule.get('assetSha256') or ''
         if (asset not in page.get('references', []) or not re.fullmatch('[a-f0-9]{64}', digest)
                 or page.get('assetDigests', {}).get(asset) != digest):
@@ -385,9 +396,9 @@ def verify_rule(kind, rule, pages, old, now, today):
         reason = 'Az üzemeltető adatlapján a korábbi dokumentum hivatkozása nem igazolható.'
     elif not supported:
         reason = 'A kiegészítő üzemeltetői forrásból az időszak feltételei nem igazolhatók.'
-    elif rule.get('assetUrl') and page.get('assetDigests', {}).get(canonical(rule['assetUrl'])) != rule.get('assetSha256'):
+    elif rule.get('assetUrl') and page.get('assetDigests', {}).get(referenced_asset(rule, page)) != rule.get('assetSha256'):
         reason = 'A korábban ellenőrzött fájl tartalma vagy hivatkozása megváltozott, vagy a fájl nem olvasható.'
-        if page.get('assetDigests', {}).get(canonical(rule['assetUrl'])):
+        if page.get('assetDigests', {}).get(referenced_asset(rule, page)):
             base['changeDetected'] = True
     elif rule.get('checks'):
         reason = 'A korábbi adatot az üzemeltető oldalán nem lehetett ugyanabban az összefüggésben megerősíteni.'

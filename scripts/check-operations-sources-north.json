@@ -32,7 +32,15 @@
       "value": "Hétfőtől csütörtökig és vasárnap 6:00–21:00. Pénteken és szombaton 6:00–20:00, az éjszakai fürdőzés 20:30–23:00.",
       "validFrom": "2025-02-01",
       "assetUrl": "https://halasthermal.hu/wp-content/uploads/Halasthermal-Strand-arjegyzek-2025-februar-01-tol-768x1012.jpg",
-      "assetSha256": "ecac05b4c511c6bed4d81ad1f3c95081225f9d341e4da498258b34f5ec2a136a"
+      "assetSha256": "ecac05b4c511c6bed4d81ad1f3c95081225f9d341e4da498258b34f5ec2a136a",
+      "periods": [
+        {
+          "url": "https://halasthermal.hu/arak/",
+          "validFrom": "2026-12-24",
+          "validThrough": "2026-12-26",
+          "reviewNote": "Az ünnepi nyitvatartás eltérhet a megszokottól. A pontos időpontokat az üzemeltető oldalán nem sikerült megerősíteni. Indulás előtt érdeklődj a fürdőnél."
+        }
+      ]
     }
   },
   "hullam-uszoda-strand-es-gyogyfurdo": {
@@ -73,7 +81,24 @@
       "checks": [
         "Nyitvatartás Hétfő 06:00 - 20:00 Kedd 06:00 - 20:00 Szerda 06:00 - 20:00 Csütörtök 06:00 - 20:00 Péntek 06:00 - 20:00 Szombat 06:00 - 20:00 Vasárnap 06:00 - 20:00"
       ],
-      "value": "A fürdő hétfőtől vasárnapig 6:00–20:00 között tart nyitva."
+      "value": "A fürdő hétfőtől vasárnapig 6:00–20:00 között tart nyitva.",
+      "periods": [
+        {
+          "url": "https://arpadfurdo.hu/hirek/unnepi-nyitvatartas-az-arpad-furdoben",
+          "validFrom": "2026-12-24",
+          "validThrough": "2027-01-02",
+          "checks": [
+            "Ünnepi nyitvatartás az Árpád Fürdőben!",
+            "December 24.: 6:00–12:00",
+            "December 25–26.: ZÁRVA",
+            "December 27–30.: 6:00–20:00",
+            "December 31.: 6:00–12:00",
+            "Január 1.: ZÁRVA",
+            "Január 2.: 6:00–20:00"
+          ],
+          "value": "Az Árpád Gyógy- és Strandfürdő december 24-én és 31-én 6:00–12:00, december 27–30. között és január 2-án 6:00–20:00 között látogatható. December 25–26-án és január 1-jén zárva."
+        }
+      ]
     }
   },
   "szent-klara-gyogyfurdo": {
@@ -90,7 +115,27 @@
         "Vasárnap: 10:00 – 20:00",
         "Ünnepnapokon: (kivéve: dec 25; jan 1) 10:00 – 20:00"
       ],
-      "value": "Hétfő 14:00–20:00, kedd és csütörtök 6:30–20:00, szerda 8:00–21:00, péntek 8:00–22:00, szombat 10:00–21:00, vasárnap 10:00–20:00. Ünnepnapokon 10:00–20:00, december 25. és január 1. kivételével."
+      "value": "Hétfő 14:00–20:00, kedd és csütörtök 6:30–20:00, szerda 8:00–21:00, péntek 8:00–22:00, szombat 10:00–21:00, vasárnap 10:00–20:00. Ünnepnapokon 10:00–20:00, december 25. és január 1. kivételével.",
+      "periods": [
+        {
+          "url": "https://szarvasigyogyfurdo.hu/2026/12/16/unnepi-nyitvatartas-2026-2027/",
+          "checks": [
+            "Ünnepi nyitvatartás 2026–2027",
+            "December 24. (csütörtök) | 10:00–16:00",
+            "December 25. (péntek) | ZÁRVA",
+            "December 26. (szombat) | 10:00–21:00",
+            "December 27. (vasárnap) | 10:00–20:00",
+            "December 28. (hétfő) | 10:00–20:00",
+            "December 29. (kedd) | 10:00–20:00",
+            "December 30. (szerda) | 10:00–21:00",
+            "December 31. (csütörtök) | 10:00–16:00",
+            "2027. január 1. (péntek) | 14:00–22:00"
+          ],
+          "value": "December 24-én és 31-én 10:00–16:00, december 26-án és 30-án 10:00–21:00, december 27–29. között 10:00–20:00, január 1-jén 14:00–22:00 között tart nyitva a fürdő. December 25-én zárva.",
+          "validFrom": "2026-12-24",
+          "validThrough": "2027-01-01"
+        }
+      ]
     }
   },
   "zsory-gyogy-es-strandfurdo": {
@@ -117,7 +162,30 @@
       "value": "A fedett gyógyfürdő és a nyitva tartó szabadtéri medencék szombaton 8:30–19:00, a többi napon 8:30–18:00 között látogathatók. A fedett élményfürdő és az uszoda 10:00-kor nyit, és ugyanakkor zár.",
       "validFrom": "2026-12-01",
       "assetUrl": "https://zsory-furdo.hu/evcms_medias/upload/images/543e3c73-a209-42cb-8b1c-ddc4f2d56f14.jpg",
-      "assetSha256": "f9a206e84ff3ea27c00a2c413a2239d6f820b789aeb82843a1d657901bf55170"
+      "assetSha256": "f9a206e84ff3ea27c00a2c413a2239d6f820b789aeb82843a1d657901bf55170",
+      "periods": [
+        {
+          "url": "https://zsory-furdo.hu/nyitvatartas/",
+          "validFrom": "2026-12-24",
+          "validThrough": "2026-12-25",
+          "reviewNote": "Az ünnepi nyitvatartás eltérhet a megszokottól. A pontos időpontokat az üzemeltető oldalán nem sikerült megerősíteni. Indulás előtt érdeklődj a fürdőnél."
+        },
+        {
+          "url": "https://zsory-furdo.hu/nyitvatartas/",
+          "checks": [
+            "Üzemelő medencéink",
+            "A fedett részben: Gyógyvizes medencék",
+            "Az uszoda nyitvatartása az alábbiak szerint alakul az év végi időszakban:",
+            "A december 28-ai héten (3-ig): 8:30 órától zárásig",
+            "Mivel a tanuszoda zárva tart"
+          ],
+          "value": "December 28. és január 3. között az uszoda, a fedett gyógyfürdő és az üzemelő szabadtéri medencék 8:30-kor, a fedett élményfürdő 10:00-kor nyit. Zárás szombaton 19:00-kor, más napokon 18:00-kor. A tanuszoda zárva tart.",
+          "validFrom": "2026-12-28",
+          "validThrough": "2027-01-03",
+          "assetUrl": "https://zsory-furdo.hu/evcms_medias/upload/images/543e3c73-a209-42cb-8b1c-ddc4f2d56f14.jpg",
+          "assetSha256": "f9a206e84ff3ea27c00a2c413a2239d6f820b789aeb82843a1d657901bf55170"
+        }
+      ]
     }
   },
   "rudas-gyogyfurdo-es-uszoda": {

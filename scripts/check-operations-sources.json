@@ -26,7 +26,19 @@
       "checks": [
         "Fürdő részlegeinek nyitvatartása Fürdőrészleg Nyitvatartás 09:00-19:00h"
       ],
-      "value": "A fürdő nyitvatartása 9:00–19:00; a medencékre külön rend vonatkozik."
+      "value": "A fürdő nyitvatartása 9:00–19:00; a medencékre külön rend vonatkozik.",
+      "periods": [
+        {
+          "url": "https://therme.balanceresort.hu/unnepi-nyitvatartas",
+          "checks": [
+            "Ünnepi nyitvatartás 2026. 12. 02.",
+            "December 24.: 09:00 - 16:00 December 25-30.: megszokott nyitvatartás (09:00 - 19:00) December 31.: 09:00 - 17:00 Január 1.: 10:00 - 19:00"
+          ],
+          "value": "A gyógyfürdő december 24-én 9:00–16:00, 25–30-án 9:00–19:00, 31-én 9:00–17:00, január 1-jén 10:00–19:00 között tart nyitva.",
+          "validFrom": "2026-12-24",
+          "validThrough": "2027-01-01"
+        }
+      ]
     }
   },
   "demjeni-thermal-spa": {
@@ -94,9 +106,29 @@
     "hours": {
       "url": "https://barackresort.hu/nyitvatartas",
       "checks": [
-        "Aktuális nyitvatartás 2026. október 15-től Gyógy- és Élményfürdő: vasárnaptól csütörtökig 9:00–20:00, pénteken és szombaton 9:00–22:00"
+        "Általános nyitvatartás 2026. október 15-től Gyógy- és Élményfürdő: vasárnaptól csütörtökig 9:00–20:00, pénteken és szombaton 9:00–22:00"
       ],
-      "value": "Gyógy- és élményfürdő vasárnaptól csütörtökig 9:00–20:00, pénteken és szombaton 9:00–22:00."
+      "value": "Gyógy- és élményfürdő vasárnaptól csütörtökig 9:00–20:00, pénteken és szombaton 9:00–22:00.",
+      "periods": [
+        {
+          "url": "https://barackresort.hu/nyitvatartas",
+          "checks": [
+            "Ünnepi nyitvatartás Dátum | Barack Gyógy- és Élményfürdő | Gyógy- és Wellness részleg",
+            "2026. december 24. (csütörtök) 9:00–16:00",
+            "2026. december 25. (péntek) 9:00–22:00",
+            "2026. december 26. (szombat) 9:00–22:00",
+            "2026. december 30. (szerda) 9:00–00:00",
+            "2026. december 31. (csütörtök) 9:00–18:00",
+            "2027. január 1. (péntek) 10:00–22:00",
+            "Előszilveszteri éjszakai fürdőzés",
+            "Általános nyitvatartás 2026. október 15-től Gyógy- és Élményfürdő: vasárnaptól csütörtökig 9:00–20:00, pénteken és szombaton 9:00–22:00"
+          ],
+          "value": "A gyógy- és élményfürdő december 24-én 9:00–16:00, 25–26-án 9:00–22:00, 30-án 9:00–24:00, 31-én 9:00–18:00, január 1-jén 10:00–22:00 között tart nyitva. December 27–29. között a szokásos rend érvényes.",
+          "validFrom": "2026-12-24",
+          "validThrough": "2027-01-01"
+        }
+      ],
+      "validFrom": "2026-10-15"
     }
   },
   "harkanyi-gyogy-es-strandfurdo": {
@@ -191,27 +223,14 @@
   },
   "gyulai-varfurdo": {
     "price": {
+      "validFrom": "2026-12-19",
       "url": "https://varfurdo.hu/gyulai-varfurdo-arak-m218",
       "checks": [
-        "Érvényes: 2026. június 20-tól visszavonásig.",
-        "NAPIJEGYEK - Gyógy- és strandfürdő, uszodák Felnőtt napijegy 5 300 Ft"
+        "Érvényes: 2026. december 19-től visszavonásig.",
+        "NAPIJEGYEK - Gyógy- és strandfürdő, uszodák Felnőtt napijegy 5 500 Ft"
       ],
-      "value": "Felnőtt napijegy a gyógy- és strandfürdőbe, valamint az uszodákba 5 300 Ft.",
-      "validThrough": "2026-12-18",
-      "amountHuf": 5300,
-      "periods": [
-        {
-          "validFrom": "2026-12-19",
-          "url": "https://varfurdo.hu/gyulai_varfurdo_arak_2026_december_19-tol-m288",
-          "linkedFrom": "https://varfurdo.hu/gyulai-varfurdo-arak-m218",
-          "checks": [
-            "Érvényes: 2026. december 19-től visszavonásig.",
-            "NAPIJEGYEK - Gyógy- és strandfürdő, uszodák Felnőtt napijegy 5 500 Ft"
-          ],
-          "value": "Felnőtt napijegy a gyógy- és strandfürdőbe, valamint az uszodákba 5 500 Ft.",
-          "amountHuf": 5500
-        }
-      ]
+      "value": "Felnőtt napijegy a gyógy- és strandfürdőbe, valamint az uszodákba 5 500 Ft.",
+      "amountHuf": 5500
     },
     "hours": {
       "url": "https://varfurdo.hu/gyulai-varfurdo-nyitvatartas-m230",
@@ -247,7 +266,29 @@
       "checks": [
         "Nyitvatartás Fürdő: 9:30 - 20:00"
       ],
-      "value": "Fürdő 9:30–20:00."
+      "value": "Fürdő 9:30–20:00.",
+      "periods": [
+        {
+          "url": "https://ligetfurdo.hu/unnepi-nyitvatartas-a-gyomaendrodi-liget-furdoben-2026-2027/",
+          "checks": [
+            "Ünnepi nyitvatartás a Gyomaendrődi Liget Fürdőben (2026/2027)",
+            "December 24. (csütörtök): ZÁRVA",
+            "December 25. (péntek): 09:30 – 20:00",
+            "December 26. (szombat): 09:30 – 20:00",
+            "December 27. (vasárnap): 09:30 – 20:00",
+            "December 28. (hétfő): 09:30 – 20:00",
+            "December 29. (kedd): 09:30 – 20:00",
+            "December 30. (szerda): 09:30 – 20:00",
+            "December 31. (csütörtök): 09:30 – 16:00",
+            "Január 1. (péntek): 13:00 – 20:00",
+            "Január 2. (szombat): 09:30 – 20:00",
+            "Január 3. (vasárnap): 09:30 – 20:00"
+          ],
+          "value": "A fürdő december 24-én zárva tart. December 25–30. között és január 2–3-án 9:30–20:00, december 31-én 9:30–16:00, január 1-jén 13:00–20:00 között látogatható.",
+          "validFrom": "2026-12-24",
+          "validThrough": "2027-01-03"
+        }
+      ]
     }
   },
   "gyoparosfurdo-gyogy-es-elmenyfurdo": {
@@ -257,14 +298,50 @@
         "Az árak 2026. szeptember 21-től érvényesek. Az Élményfürdő belépőjegy tartalmazza a fedett és kültéri termálmedence használatát is. Élményfürdő Felnőtt napijegy | 5.000 Ft/fő"
       ],
       "value": "Felnőtt élményfürdő-napijegy a termálmedencékkel együtt 5 000 Ft.",
-      "amountHuf": 5000
+      "amountHuf": 5000,
+      "periods": [
+        {
+          "url": "https://gyoparosfurdo-oroshaza.hu/gyoparosfurdo/arak",
+          "checks": [
+            "Az árak 2026. szeptember 21-től érvényesek.",
+            "Élményfürdő kistérségi kedvezménnyel Felnőtt napijegy | 3.500 Ft/fő"
+          ],
+          "value": "December 31-én a kistérségi ár érvényes. A felnőtt élményfürdő-napijegy 3 500 Ft.",
+          "amountHuf": 3500,
+          "validFrom": "2026-12-31",
+          "validThrough": "2026-12-31",
+          "supportUrl": "https://gyoparosfurdo-oroshaza.hu/hirek/kikapcsolodas-az-unnepi-idoszakban",
+          "supportChecks": [
+            "December 31. 9:00-16:00 Ezen a napon a kistérségi jegyárak érvényesek."
+          ],
+          "dayTicketTemplate": "December 31-én a kistérségi ár érvényes. A felnőtt élményfürdő-napijegy {ár} Ft."
+        }
+      ]
     },
     "hours": {
       "url": "https://gyoparosfurdo-oroshaza.hu/gyoparosfurdo/nyitvatartas",
       "checks": [
         "Élményfürdő Hétfő-Vasárnap: 09.00-20.00"
       ],
-      "value": "Élményfürdő hétfőtől vasárnapig 9:00–20:00."
+      "value": "Élményfürdő hétfőtől vasárnapig 9:00–20:00.",
+      "periods": [
+        {
+          "url": "https://gyoparosfurdo-oroshaza.hu/hirek/kikapcsolodas-az-unnepi-idoszakban",
+          "checks": [
+            "Fedett és kültéri termálmedencéink az élményfürdő nyitvatartásával megegyezően biztosítják a pihenést, relaxációt. Kivételt képez december 27. (vasárnap), zárás 20 órakor.",
+            "Élményfürdőnk nyitvatartása az alábbiak szerint alakul:",
+            "December 24-25. Zárva",
+            "December 26. 9:00-20:00",
+            "December 27. 9:00-24:00",
+            "December 28-30. 9:00-20:00",
+            "December 31. 9:00-16:00",
+            "Január 1-3. 9:00-20:00"
+          ],
+          "value": "Az élményfürdő és a termálmedencék december 24–25-én zárva tartanak. December 26–30. és január 1–3. között 9:00–20:00, december 31-én 9:00–16:00 között látogathatók. December 27-én az élményfürdő éjfélig nyitva tart.",
+          "validFrom": "2026-12-24",
+          "validThrough": "2027-01-03"
+        }
+      ]
     }
   },
   "szent-klara-gyogyfurdo": {
@@ -552,7 +629,33 @@
       "checks": [
         "Jegy | Hétfőtől csütörtökig | Péntek,Szombat, Vasárnap, Ünnepnapokon és kiemelt időszakban Felnőtt jegy 4 900 Ft 6 900 Ft"
       ],
-      "value": "Felnőtt belépő hétfőtől csütörtökig 4 900 Ft, péntektől vasárnapig és kiemelt napokon 6 900 Ft."
+      "value": "Felnőtt belépő hétfőtől csütörtökig 4 900 Ft, péntektől vasárnapig és kiemelt napokon 6 900 Ft.",
+      "periods": [
+        {
+          "url": "https://rabaquelle.hu/arak",
+          "checks": [
+            "Jegy | Hétfőtől csütörtökig | Péntek,Szombat, Vasárnap, Ünnepnapokon és kiemelt időszakban Felnőtt jegy 4 900 Ft 6 900 Ft",
+            "Téli szünet: 2026. 12. 27.-2027.01.03."
+          ],
+          "supportUrl": "https://rabaquelle.hu/nyitvatartas",
+          "supportChecks": [
+            "2026 december 26: 10:00-19:00 (szombati jegyárak)",
+            "2026 december 27: 10:00-19:00 (szombati jegyárak)",
+            "2026 december 28: 10:00-19:00 (szombati jegyárak)",
+            "2026 december 29: 10:00-19:00 (szombati jegyárak)",
+            "2026 december 30: 10:00-19:00 (szombati jegyárak)",
+            "2026 december 31: 10:00-17:00 (szombati jegyárak)",
+            "2027 január 1: 11:00-19:00 (szombati jegyárak)",
+            "2027 január 2: 10:00-19:00 (szombati jegyárak)",
+            "2027 január 3: 10:00-19:00 (szombati jegyárak)"
+          ],
+          "validFrom": "2026-12-26",
+          "validThrough": "2027-01-03",
+          "amountHuf": 6900,
+          "dayTicketTemplate": "A felnőtt belépő a téli szünetben szombati áron {ár} Ft.",
+          "value": "A felnőtt belépő a téli szünetben szombati áron 6 900 Ft."
+        }
+      ]
     },
     "hours": {
       "url": "https://rabaquelle.hu/nyitvatartas",
@@ -564,10 +667,30 @@
         "Csütörtök 14:00-19:00",
         "Péntek 10:00-21:00",
         "Szombat 10:00-19:00",
-        "Vasárnap 10:00-19:00",
-        "Téli szünet és Karácsony nyitvatartás"
+        "Vasárnap 10:00-19:00"
       ],
-      "value": "Termál- és élményrészleg hétfőn, kedden és csütörtökön 14:00–19:00, szerdán 14:00–21:00, pénteken 10:00–21:00, hétvégén 10:00–19:00. A téli szünetben külön rend érvényes."
+      "value": "Termál- és élményrészleg hétfőn, kedden és csütörtökön 14:00–19:00, szerdán 14:00–21:00, pénteken 10:00–21:00, hétvégén 10:00–19:00.",
+      "periods": [
+        {
+          "url": "https://rabaquelle.hu/nyitvatartas",
+          "validFrom": "2026-12-24",
+          "validThrough": "2027-01-03",
+          "checks": [
+            "2026 december 24: zárva",
+            "2026 december 25: zárva",
+            "2026 december 26: 10:00-19:00 (szombati jegyárak)",
+            "2026 december 27: 10:00-19:00 (szombati jegyárak)",
+            "2026 december 28: 10:00-19:00 (szombati jegyárak)",
+            "2026 december 29: 10:00-19:00 (szombati jegyárak)",
+            "2026 december 30: 10:00-19:00 (szombati jegyárak)",
+            "2026 december 31: 10:00-17:00 (szombati jegyárak)",
+            "2027 január 1: 11:00-19:00 (szombati jegyárak)",
+            "2027 január 2: 10:00-19:00 (szombati jegyárak)",
+            "2027 január 3: 10:00-19:00 (szombati jegyárak)"
+          ],
+          "value": "December 24–25-én zárva. December 26–30-án és január 2–3-án 10:00–19:00, december 31-én 10:00–17:00, január 1-jén 11:00–19:00."
+        }
+      ]
     }
   },
   "kamilla-gyogy-termal-es-strandfurdo": {
@@ -587,10 +710,14 @@
     "price": {
       "url": "https://www.salirisfurdo.hu/arak",
       "checks": [
-        "Egész napos belépőjegyek Felnőtt 10 700 Ft Hétfő- kedd- szerda-csütörtök"
+        "2026. január 1-től (az év minden napján, ünnepnapokon is) visszavonásig érvényes árak:",
+        "Egész napos belépőjegyek Felnőtt 10 700 Ft Hétfő- kedd- szerda-csütörtök",
+        "Felnőtt 11 900 Ft Péntek- szombat-vasárnap"
       ],
-      "value": "Egész napos felnőtt fürdőbelépő hétfőtől csütörtökig 10 700 Ft.",
-      "amountHuf": 10700
+      "value": "Egész napos felnőtt fürdőbelépő hétfőtől csütörtökig 10 700 Ft, péntektől vasárnapig 11 900 Ft. Az árak ünnepnapokon is érvényesek.",
+      "amountHuf": 10700,
+      "validFrom": "2026-01-01",
+      "dayTicketTemplate": "Egész napos felnőtt fürdőbelépő hétfőtől csütörtökig {ár} Ft, péntektől vasárnapig 11 900 Ft. Az árak ünnepnapokon is érvényesek."
     },
     "hours": {
       "url": "https://www.salirisfurdo.hu/nyitvatartas",
@@ -689,7 +816,18 @@
       "checks": [
         "Nyitva tartás Kezdőlap » Nyitva tartás Minden nap 09:00-20:00-ig! Munkaszüneti és ünnepnapokon is nyitva!"
       ],
-      "value": "Mindennap 9:00–20:00, munkaszüneti és ünnepnapokon is."
+      "value": "Mindennap 9:00–20:00, munkaszüneti és ünnepnapokon is.",
+      "periods": [
+        {
+          "url": "https://aquasziget.hu",
+          "checks": [
+            "ÜNNEPI NYITVATARTÁS Élményfürdő ➧ December 24. – 09:00–16:00 ➧ December 25–30. – 09:00–20:00 ➧ December 31. – 09:00–18:00 ➧ Január 1-jétől – 09:00–20:00"
+          ],
+          "value": "Az élményfürdő december 24-én 9:00–16:00, december 25–30-án 9:00–20:00, december 31-én 9:00–18:00 és január 1-jétől 9:00–20:00 között tart nyitva. A fedett úszómedencének külön nyitvatartása van.",
+          "validFrom": "2026-12-24",
+          "validThrough": "2027-01-01"
+        }
+      ]
     }
   },
   "barcsi-gyogyfurdo": {
@@ -706,7 +844,20 @@
       "checks": [
         "Nyitvatartási idő Több napos ünnepek esetén kérjük érdeklődjön a fürdő elérhetőségein! Hétköznap: 10:00 - 19:00 Hétvégén: 9:00 - 19:00 Ünnepnapokon: 9:00 - 19:00"
       ],
-      "value": "Hétköznap 10:00–19:00, hétvégén és ünnepnapon 9:00–19:00. Többnapos ünnepen a fürdő egyeztetést kér."
+      "value": "Hétköznap 10:00–19:00, hétvégén és ünnepnapon 9:00–19:00. Többnapos ünnepen a fürdő egyeztetést kér.",
+      "periods": [
+        {
+          "url": "https://www.gyogyfurdo-barcs.hu",
+          "checks": [
+            "Több napos ünnepek esetén kérjük érdeklődjön a fürdő elérhetőségein!"
+          ],
+          "value": "December 24–25-én és 31-én zárva tart a fürdő. December 26–30-án és január 2–3-án 9:00–19:00, január 1-jén 13:00–19:00 között látogatható.",
+          "validFrom": "2026-12-24",
+          "validThrough": "2027-01-03",
+          "assetUrl": "https://www.gyogyfurdo-barcs.hu/assets/uploads/files/0e543-uennepi-nyitvatartas-harom-nyelven.png",
+          "assetSha256": "add8ba5d7bf819cb0c7b42b79fdcde5f454b91fb1c95bdecb9efc7f4ace62283"
+        }
+      ]
     }
   },
   "igali-gyogyfurdo": {
@@ -750,7 +901,21 @@
       "checks": [
         "Aquarius Élményfürdő Egész évben: Hétfő-Vasárnap: 09:00-20:00 Egyes ünnepnapokon, vagy karbantartások alkalmával a nyitvatartás változhat. Eltérő nyitvatartás esetén további információt az Infó / Akciók, programok, hírek menüpontban teszünk közzé."
       ],
-      "value": "Az Aquarius Élményfürdő alapnyitvatartása mindennap 9:00–20:00."
+      "value": "Az Aquarius Élményfürdő alapnyitvatartása mindennap 9:00–20:00.",
+      "periods": [
+        {
+          "url": "https://www.aquariusspa.hu/hu/post/aquarius-unnepi-nyitvatartas-245",
+          "checks": [
+            "Aquarius ünnepi nyitvatartás 2026",
+            "2026. 12. 14."
+          ],
+          "value": "Az Aquarius Élményfürdő december 24-én és 31-én 9:00–16:00, december 25–30-án és január 1-jén 9:00–20:00 között tart nyitva. A fürdőgyógyászat külön rend szerint működik.",
+          "validFrom": "2026-12-24",
+          "validThrough": "2027-01-01",
+          "assetUrl": "https://www.aquariusspa.hu/image/posts/aquarius-unnepi-nyitvatartas-245-1797246590.jpg?w=1280&v08",
+          "assetSha256": "ae4a186f2638ae417f0ad0d308548bc7fb252a7816bb6a7be133cb73d5da41cc"
+        }
+      ]
     }
   },
   "vulkan-gyogy-es-elmenyfurdo": {
@@ -782,7 +947,21 @@
       "checks": [
         "Vasárnap - Csütörtök Péntek, Szombat - Ünnepnapok Uszoda 09:00 - 19:00 09:00 - 20:00 Élményfürdő 09:00 - 19:00 09:00 - 20:00"
       ],
-      "value": "Élményfürdő vasárnap–csütörtök 9:00–19:00, péntek–szombat és ünnepnapok 9:00–20:00; rendkívüli ünnepi rend lehetséges."
+      "value": "Élményfürdő vasárnap–csütörtök 9:00–19:00, péntek–szombat és ünnepnapok 9:00–20:00; rendkívüli ünnepi rend lehetséges.",
+      "periods": [
+        {
+          "url": "https://gotthardfurdo.hu/unnepi-nyitvatartas",
+          "checks": [
+            "2026. december 24. Élményfürdő: 9.00 - 14.00",
+            "2026. december 25-26. Élményfürdő: 10.00 - 18.00",
+            "2026. december 31. Élményfürdő: 9.00 - 17.00",
+            "2027. január 1. Élményfürdő: 10.00 - 20.00"
+          ],
+          "value": "Az élményfürdő december 24-én 9:00–14:00, december 25–26-án 10:00–18:00, december 31-én 9:00–17:00, január 1-jén 10:00–20:00 között tart nyitva. A többi napon az alapnyitvatartás érvényes.",
+          "validFrom": "2026-12-24",
+          "validThrough": "2027-01-01"
+        }
+      ]
     }
   },
   "kehida-termal-gyogyfurdo": {
@@ -799,7 +978,19 @@
       "checks": [
         "Gyógy- és Élményfürdő minden nap Gyógy- és Élményfürdő (medencékről részletes tájékoztatást lent talál) 9:00 - 20:00"
       ],
-      "value": "A gyógy- és élményfürdő mindennap 9:00–20:00."
+      "value": "A gyógy- és élményfürdő mindennap 9:00–20:00.",
+      "periods": [
+        {
+          "url": "https://kehidatermal.hu/nyitva-tartas",
+          "checks": [
+            "December 24-én fürdőnk 16 óráig tart nyitva!",
+            "Gyógy- és Élményfürdő minden nap Gyógy- és Élményfürdő (medencékről részletes tájékoztatást lent talál) 9:00 - 20:00"
+          ],
+          "value": "A gyógy- és élményfürdő december 24-én 9:00–16:00 között tart nyitva.",
+          "validFrom": "2026-12-24",
+          "validThrough": "2026-12-24"
+        }
+      ]
     }
   },
   "kecskemeti-furdo": {
@@ -808,7 +999,20 @@
       "checks": [
         "A Kecskeméti Fürdő nyitvatartása Versenyuszoda, gyógymedencék, élményfürdő: Hétfő | 6:00-20:30 Kedd | 6:00-20:30 Szerda | 6:00-20:30 Csütörtök | 6:00-20:30 Péntek | 6:00-20:30 Szombat | 6:00-20:30 Vasárnap | 6:00-20:30"
       ],
-      "value": "Versenyuszoda, gyógymedencék és élményfürdő mindennap 6:00–20:30."
+      "value": "Versenyuszoda, gyógymedencék és élményfürdő mindennap 6:00–20:30.",
+      "periods": [
+        {
+          "url": "https://kecskemetifurdo.hu/2026/12/20/unnepi-nyitvatartas-a-kecskemeti-furdoben/",
+          "checks": [
+            "Ünnepi nyitvatartás a Kecskeméti Fürdőben"
+          ],
+          "value": "A termálfürdő, a versenyuszoda és az élményfürdő december 24-én és 31-én 6:00–12:30, december 26–30. között 6:00–20:30, január 1-jén 14:00–20:30 között tart nyitva. December 25-én zárva.",
+          "validFrom": "2026-12-24",
+          "validThrough": "2027-01-01",
+          "assetUrl": "https://kecskemetifurdo.hu/wp-content/uploads/2026/12/Unnepi-nyitvatartas-furdo-1024x724.jpg",
+          "assetSha256": "c19481f86a89f7261634126f23be3c1e6dce79d22826ce2abd5744752b9b8f30"
+        }
+      ]
     }
   },
   "barlang-es-gyogyfurdo-ellipsum": {
@@ -843,6 +1047,7 @@
     "price": {
       "url": "https://barlangfurdo.hu/jegyek",
       "checks": [
+        "Érvényes: 2026. augusztus 20. napjától 2026. december 31. napjáig",
         "Egész napos jegytípusok Felnőtt egész napos fürdőbelépő | 8 500 Ft"
       ],
       "value": "Egész napos felnőtt fürdőbelépő 8 500 Ft.",
@@ -858,7 +1063,9 @@
           ],
           "value": "A Barlangfürdő január 11–27. között karbantartás miatt zárva tart."
         }
-      ]
+      ],
+      "validFrom": "2026-08-20",
+      "validThrough": "2026-12-31"
     }
   },
   "flexum-thermal-spa": {
@@ -867,15 +1074,40 @@
       "checks": [
         "Fürdő A hét minden napján: 08:00-20:00"
       ],
-      "value": "A fürdő mindennap 8:00–20:00."
+      "value": "A fürdő mindennap 8:00–20:00.",
+      "periods": [
+        {
+          "url": "https://flexumthermal.hu/nyitvatartas/",
+          "validFrom": "2026-12-24",
+          "validThrough": "2026-12-26",
+          "reviewNote": "Az ünnepi nyitvatartás eltérhet a megszokottól. A pontos időpontokat az üzemeltető oldalán nem sikerült megerősíteni. Indulás előtt érdeklődj a fürdőnél."
+        }
+      ]
     },
     "price": {
-      "url": "https://flexumthermal.hu/arak/",
+      "url": "https://arak.flexumthermal.hu/arak",
       "checks": [
         "Egyéni jegyek kiemelt időszakon kívül | kiemelt időszakban Felnőtt jegy (szekrénnyel együtt) | 6300 HUF | 7000 HUF"
       ],
-      "value": "Szekrényes felnőtt belépő kiemelt időszakon kívül 6 300 Ft, kiemelt időszakban 7 000 Ft."
-    }
+      "value": "Szekrényes felnőtt belépő kiemelt időszakon kívül 6 300 Ft, kiemelt időszakban 7 000 Ft.",
+      "periods": [
+        {
+          "url": "https://arak.flexumthermal.hu/arak",
+          "checks": [
+            "Egyéni jegyek kiemelt időszakon kívül | kiemelt időszakban Felnőtt jegy (szekrénnyel együtt) | 6300 HUF | 7000 HUF",
+            "2026. december 21. – 2027. január 3. (Téli szünet)"
+          ],
+          "validFrom": "2026-12-21",
+          "validThrough": "2027-01-03",
+          "amountHuf": 7000,
+          "dayTicketTemplate": "A téli szünetben a felnőtt jegy szekrénnyel {ár} Ft.",
+          "value": "A téli szünetben a felnőtt jegy szekrénnyel 7 000 Ft."
+        }
+      ]
+    },
+    "domains": [
+      "arak.flexumthermal.hu"
+    ]
   },
   "hungarospa-gyogyfurdo": {
     "hours": {
@@ -936,7 +1168,20 @@
       "checks": [
         "Gyógyfürdő Nyitva Megnevezés | Nyitva Minden nap | 09:00 -20:00"
       ],
-      "value": "Gyógyfürdő mindennap 9:00–20:00."
+      "value": "Gyógyfürdő mindennap 9:00–20:00.",
+      "periods": [
+        {
+          "url": "https://bocskaitermal.hu",
+          "checks": [
+            "Bocskai Strand és Gyógyfürdő"
+          ],
+          "assetUrl": "https://bocskaitermal.hu/wp-content/uploads/2026/12/Unep-1024x855.jpg",
+          "assetSha256": "ac9676b77d7d964d5099da09a955e30d2ca12a269ada387e2cc839acd585dd4a",
+          "validFrom": "2026-12-24",
+          "validThrough": "2027-01-01",
+          "value": "A gyógyfürdő december 24-én zárva tart. December 25–30-án és január 1-jén 9:00–20:00, december 31-én 9:00–17:00 között látogatható. A sportúszásra külön rend érvényes."
+        }
+      ]
     },
     "price": {
       "url": "https://bocskaitermal.hu/furdo/arak-bocskai-strand-es-gyogyfurdo/",
@@ -946,7 +1191,27 @@
         "Fedett uszoda kiegészítő jegy: | 600 Ft Kedvezményes napijegy áraink Megnevezés | Ára Hétköznapi Felnőtt jegy (09:00-20:00 óra között) | 4.300 Ft Hajdúböszörményi hétköznapi felnőtt:"
       ],
       "value": "Felnőtt gyógyfürdőjegy hétköznap 4 300 Ft, hétvégén, ünnepnapon és munkaszüneti napon 5 700 Ft.",
-      "amountHuf": 4300
+      "amountHuf": 4300,
+      "periods": [
+        {
+          "url": "https://bocskaitermal.hu",
+          "checks": [
+            "Bocskai Strand és Gyógyfürdő"
+          ],
+          "assetUrl": "https://bocskaitermal.hu/wp-content/uploads/2026/12/Unep-1024x855.jpg",
+          "assetSha256": "ac9676b77d7d964d5099da09a955e30d2ca12a269ada387e2cc839acd585dd4a",
+          "validFrom": "2026-12-25",
+          "validThrough": "2027-01-03",
+          "supportUrl": "https://bocskaitermal.hu/furdo/arak-bocskai-strand-es-gyogyfurdo/",
+          "supportChecks": [
+            "Gyógyfürdő Árlista 2026.12.01-től érvényes jegyáraink.",
+            "Hétvégén, ünnepnapokon, munkaszüneti napokon érvényes napijegy áraink Megnevezés | Ára Felnőtt ünnep és hétvégi jegy (09:00-20:00 óra között): | 5.700 Ft"
+          ],
+          "value": "December 25. és január 3. között kiemelt díjszabás érvényes. Az ünnepi felnőtt gyógyfürdőjegy 5 700 Ft.",
+          "amountHuf": 5700,
+          "dayTicketTemplate": "December 25. és január 3. között kiemelt díjszabás érvényes. Az ünnepi felnőtt gyógyfürdőjegy {ár} Ft."
+        }
+      ]
     }
   },
   "berekfurdoi-gyogyfurdo": {
@@ -971,7 +1236,7 @@
           "validThrough": "2027-01-03",
           "url": "https://cegledfurdo.hu/unnepi-nyitvatartas-4/",
           "checks": [
-            "2026.12.03."
+            "2026.12.07."
           ],
           "value": "December 23–24-én zárva, 25–30. között 9:00–19:00, 31-én 9:00–15:00 a nappali nyitvatartás. Január 1-jén 10:00–19:00, 2–3-án 9:00–19:00. A szilveszteri éjszakai fürdőzésre külön elővételes jegy szükséges.",
           "assetUrl": "https://cegledfurdo.hu/wp-content/uploads/2025/12/unnep.jpg",
@@ -993,10 +1258,9 @@
       "url": "https://www.csokonyathermal.hu/kapcsolat",
       "checks": [
         "2026. November 2 - 2027. április 14. Hétfő, kedd,Szerda - zárva Csütörtök-Vasárnap: 10:00-17:00",
-        "2027. január 10 - 2027. január 31. között karbantartás miatt zárva!",
         "2026. december 24-25: ZÁRVA"
       ],
-      "value": "Téli rend: hétfő–szerda zárva, csütörtök–vasárnap 10:00–17:00. December 24–25. és 2027. január 10–31. zárva.",
+      "value": "A téli rend szerint hétfőtől szerdáig zárva, csütörtöktől vasárnapig 10:00–17:00 között tart nyitva a fürdő. December 24–25-én zárva. A január 10–31-re korábban jelzett karbantartás már nem szerepel a tájékoztatóban, erre az időszakra indulás előtt érdemes érdeklődni.",
       "validThrough": "2027-04-13"
     }
   },
@@ -1015,7 +1279,20 @@
       "checks": [
         "Nyitvatartás (egész évben) Beltéri medencék: minden nap 8:00-18:00"
       ],
-      "value": "A beltéri medencék egész évben mindennap 8:00–18:00."
+      "value": "A beltéri medencék egész évben mindennap 8:00–18:00.",
+      "periods": [
+        {
+          "url": "https://nagyatadifurdok.hu/2026/12/17/unnepi-nyitvatartas-a-gyogyfurdon/",
+          "checks": [
+            "A Gyógyfürdő ünnepi nyitvatartása 2026. december 24. és 2027. január 1. között Dátum | Nyitvatartás december 24., csütörtök | Zárva december 25., péntek | 13:00–18:00 december 26., szombat | 13:00–18:00 december 27., vasárnap | 9:00–18:00 december 28., hétfő | 9:00–18:00 december 29., kedd | 9:00–14:00 december 30., szerda | 9:00–19:00 december 31., csütörtök | 9:00–13:00 január 1., péntek | 13:00–18:00",
+            "december 28., hétfő | Zárva vízcsere miatt",
+            "január 2., szombat | Zárva vízcsere miatt"
+          ],
+          "value": "A gyógyfürdő december 24-én zárva tart. December 25–26-án és január 1-jén 13:00–18:00, december 27–28-án 9:00–18:00, 29-én 9:00–14:00, 30-án 9:00–19:00, 31-én 9:00–13:00 között látogatható. A kültéri medencék december 28-án és január 2-án vízcsere miatt zárva lesznek.",
+          "validFrom": "2026-12-24",
+          "validThrough": "2027-01-01"
+        }
+      ]
     }
   },
   "sarvari-gyogy-es-wellnessfurdo": {
@@ -1024,7 +1301,24 @@
       "checks": [
         "Az év 364 napján várjuk vendégeinket (december 24-én a fürdő zárva tart)! Nyitvatartás Gyógyfürdő (pénztárzárás: 20:30) 9:00 - 21:00 Gyógyfürdő (nyugdíjas keddeken) 8:30 - 21:00"
       ],
-      "value": "Gyógyfürdő 9:00–21:00, nyugdíjas keddeken 8:30–21:00. December 24-én zárva."
+      "value": "Gyógyfürdő 9:00–21:00, nyugdíjas keddeken 8:30–21:00. December 24-én zárva.",
+      "periods": [
+        {
+          "url": "https://sarvarfurdo.hu/unnepi-nyitvatartas",
+          "checks": [
+            "2026. december 24. Gyógyfürdő ZÁRVA Családi élményfürdő ZÁRVA",
+            "2026. december 25. Gyógyfürdő 14:00 - 21:00 Családi élményfürdő 14:00 - 21:00",
+            "2026. december 26. – 30. Gyógyfürdő 9:00 - 21:00 Családi élményfürdő 9:00 - 21:00",
+            "2026. december 31. Gyógyfürdő 9:00 - 19:00 Családi élményfürdő 9:00 - 19:00",
+            "2027. január 1. Gyógyfürdő 9:00 - 21:00 Családi élményfürdő 9:00 - 21:00",
+            "2027. január 2. Gyógyfürdő 9:00 - 21:00 Családi fürdő 9:00 - 21:00",
+            "2027. január 3. Gyógyfürdő 9:00 - 21:00 Családi fürdő 9:00 - 18:00"
+          ],
+          "value": "A gyógyfürdő és a családi fürdő december 24-én zárva, 25-én 14:00–21:00, 26–30-án 9:00–21:00, 31-én 9:00–19:00 között tart nyitva. Január 1–3-án 9:00–21:00 között látogathatók, kivéve a családi fürdőt, amely január 3-án 18:00-kor zár.",
+          "validFrom": "2026-12-24",
+          "validThrough": "2027-01-03"
+        }
+      ]
     }
   },
   "varkertfurdo": {
@@ -1033,7 +1327,20 @@
       "checks": [
         "Termálfürdő Hétfő – Vasárnap: 09:00 – 20:00 h"
       ],
-      "value": "Termálfürdő mindennap 9:00–20:00."
+      "value": "Termálfürdő mindennap 9:00–20:00.",
+      "periods": [
+        {
+          "url": "https://varkertfurdo.hu/unnepi-nyitva-tartas/",
+          "checks": [
+            "2026-tól érvényes Ünnepi Nyitvatartás"
+          ],
+          "value": "A fürdő december 24-én és 25-én zárva tart. December 26-tól az új évben is a megszokott rend érvényes, a termálfürdő 9:00–20:00, az uszoda 8:00–20:00 között látogatható.",
+          "validFrom": "2026-12-24",
+          "validThrough": "2027-01-01",
+          "assetUrl": "https://varkertfurdo.hu/wp-content/uploads/2026/11/Varkertfurdo-unnepi-nyitvatartasa-2026-v2d-1024.webp",
+          "assetSha256": "f982936d8ecd6d3ed12f4af2565113177ea6fbec29df73475ab348d046e4449f"
+        }
+      ]
     }
   },
   "bekesi-gyogyaszati-kozpont": {
@@ -1051,7 +1358,15 @@
       "checks": [
         "A Gyógyfürdő látogatható: Hétfő 07:00 – 15:00 Kedd 07:00 – 15:00 Szerda 07:00 – 20:00 Csütörtök 07:00 – 15:00 Péntek 07:00 – 20:00 Szombat 10:00 – 20:00 Vasárnap 10:00 – 20:00"
       ],
-      "value": "Hétfőn, kedden és csütörtökön 7:00–15:00, szerdán és pénteken 7:00–20:00, hétvégén 10:00–20:00."
+      "value": "Hétfőn, kedden és csütörtökön 7:00–15:00, szerdán és pénteken 7:00–20:00, hétvégén 10:00–20:00.",
+      "periods": [
+        {
+          "url": "https://bekesirendelo.hu/nyitvatartas/",
+          "validFrom": "2026-12-24",
+          "validThrough": "2026-12-26",
+          "reviewNote": "Az ünnepi nyitvatartás eltérhet a megszokottól. A pontos időpontokat az üzemeltető oldalán nem sikerült megerősíteni. Indulás előtt érdeklődj a fürdőnél."
+        }
+      ]
     }
   },
   "gyogyfurdo-tiszaujvaros": {
@@ -1077,12 +1392,13 @@
     "price": {
       "url": "https://bogacsigyogyfurdo.hu/araink/furdobelepok.html",
       "checks": [
-        "Érvényes: 2026. 10. 01-től 12. 31-ig",
+        "Érvényes: 2026. 10. 01-től 2027. 04. 30-ig",
         "hétköznap hétvége / kiemelt napok Kültéri napijegyek és babaúszás felnőtt 4000 4000"
       ],
       "value": "Felnőtt kültéri napijegy 4 000 Ft hétköznap és hétvégén.",
-      "validThrough": "2026-12-31",
-      "amountHuf": 4000
+      "validThrough": "2027-04-30",
+      "amountHuf": 4000,
+      "validFrom": "2026-10-01"
     },
     "hours": {
       "url": "https://bogacsigyogyfurdo.hu/nyitvatartas-terkep.html",
@@ -1090,7 +1406,15 @@
         "2026. 10. 01–2027. 04. 30. H–Cs P Szo V fürdő 9–17* 9–19* 9–19* 9–17*"
       ],
       "value": "A fürdő hétfőtől csütörtökig és vasárnap 9:00–17:00, pénteken és szombaton 9:00–19:00. A pénztárak és a részlegek rendje eltér.",
-      "validThrough": "2027-04-30"
+      "validThrough": "2027-04-30",
+      "periods": [
+        {
+          "url": "https://bogacsigyogyfurdo.hu/nyitvatartas-terkep.html",
+          "validFrom": "2026-12-24",
+          "validThrough": "2026-12-25",
+          "reviewNote": "Az ünnepi nyitvatartás eltérhet a megszokottól. A pontos időpontokat az üzemeltető oldalán nem sikerült megerősíteni. Indulás előtt érdeklődj a fürdőnél."
+        }
+      ]
     }
   },
   "kiraly-gyogyfurdo": {
@@ -1268,21 +1592,74 @@
       "checks": [
         "Fedett fürdő nyitvatartás: Hétfő - Csütörtök 09:00 - 18:45 Péntek-Vasárnap 09:00 -19:45"
       ],
-      "value": "A fedett fürdő hétfőtől csütörtökig 9:00–18:45, péntektől vasárnapig 9:00–19:45."
+      "value": "A fedett fürdő hétfőtől csütörtökig 9:00–18:45, péntektől vasárnapig 9:00–19:45.",
+      "periods": [
+        {
+          "url": "https://nanasfurdo.hu/gyogyfurdo/nyitvatartas",
+          "validFrom": "2026-12-24",
+          "validThrough": "2026-12-26",
+          "reviewNote": "Az ünnepi nyitvatartás eltérhet a megszokottól. A pontos időpontokat az üzemeltető oldalán nem sikerült megerősíteni. Indulás előtt érdeklődj a fürdőnél."
+        }
+      ]
     }
   },
   "aquaticum-spa-debreceni-gyogyfurdo": {
     "price": {
-      "url": "https://www.aquaticum.hu/hu/spa/arak-nyitvatartas"
+      "url": "https://gephaz.aquaticum.hu/storage/dokumentumok/Termalfurdo_2026.pdf",
+      "checks": [
+        "AQUATICUM TERMÁLFÜRDŐ AQUATICUM THERMAL BATH",
+        "TERMÁLFÜRDŐ BELÉPŐK THERMAL BATH TICKETS",
+        "Egész napos felnőtt belépő 4 900 Ft All day ticket - Adult 4 900 HUF",
+        "Érvényes: 2026. január 1-től."
+      ],
+      "validFrom": "2026-01-01",
+      "validThrough": "2026-12-31",
+      "amountHuf": 4900,
+      "dayTicketTemplate": "A Termálfürdő egész napos felnőttjegyének 2026-os listaára {ár} Ft. A többi fürdőrész külön díjas.",
+      "value": "A Termálfürdő egész napos felnőttjegyének 2026-os listaára 4 900 Ft. A többi fürdőrész külön díjas."
     },
     "hours": {
-      "url": "https://www.aquaticum.hu/hu/spa/arak-nyitvatartas"
-    }
+      "url": "https://www.aquaticum.hu/hu/spa/arak-nyitvatartas",
+      "checks": [
+        "Termálfürdő",
+        "Mindennap",
+        "Nyitás: 07:00",
+        "Medencezárás: 20:30",
+        "Zárás: 21:00"
+      ],
+      "value": "A Termálfürdő mindennap 7:00–21:00 között látogatható, a medencék 20:30-kor zárnak.",
+      "periods": [
+        {
+          "url": "https://www.aquaticum.hu/hu/spa/arak-nyitvatartas",
+          "checks": [
+            "Termálfürdő",
+            "Ünnepi nyitvatartás",
+            "December 24. (Szenteste): 07:00–16:00 (medencezárás: 15:30)",
+            "December 25–30.: 07:00–21:00 (medencezárás: 20:30)",
+            "December 31. (Szilveszter): 07:00–19:00 (medencezárás: 18:30)",
+            "Január 1. (Újév): 10:00–21:00 (medencezárás: 20:30)",
+            "Január 2–10.: 07:00–21:00 (medencezárás: 20:30)"
+          ],
+          "validFrom": "2026-12-24",
+          "validThrough": "2027-01-10",
+          "value": "A Termálfürdő december 24-én 7:00–16:00, december 25–30-án és január 2–10-én 7:00–21:00, december 31-én 7:00–19:00, január 1-jén 10:00–21:00 között látogatható. A medencék fél órával korábban zárnak."
+        }
+      ]
+    },
+    "domains": [
+      "gephaz.aquaticum.hu"
+    ]
   },
   "arpad-gyogy-es-strandfurdo": {
     "price": {
       "url": "https://arpadfurdo.hu/arak",
-      "reviewNote": "Az üzemeltető aktuális árlistája böngészőben olvasható. A díjszabást kézzel kell ellenőrizni."
+      "checks": [
+        "Belépő- és szolgáltatás árjegyzék",
+        "Belépők Árpád Gyógy- és Strandfürdő Típus Megjegyzés Ár (bruttó) Ft Csaba Kártyával Felnőtt napijegy — 3 000 —"
+      ],
+      "amountHuf": 3000,
+      "value": "Teljes árú felnőtt napijegy 3 000 Ft.",
+      "dayTicketTemplate": "Teljes árú felnőtt napijegy {ár} Ft."
     }
   }
 }

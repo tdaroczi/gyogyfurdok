@@ -127,6 +127,18 @@ class OperatorChecks(unittest.TestCase):
         parser.feed('<img src="p1.jpg" srcset="p2.jpg 2x, p3.jpg 3x"><iframe src="/viewer.php?file=https%3A%2F%2Ffurdo.example%2Flap.pdf"></iframe>')
         self.assertTrue({'p1.jpg', 'p2.jpg', 'p3.jpg', 'https://furdo.example/lap.pdf'} <= parser.references)
 
+    def test_aquarius_poster_requires_unique_link_and_exact_file_despite_timestamp(self):
+        url = 'https://www.aquariusspa.hu/image/posts/unnep.jpg?w=1280&v08'
+        linked = url + '?v1798097817'
+        rule = dict(self.rule, assetUrl=url, assetSha256='a' * 64)
+        page = dict(lines=self.rule['checks'], references=[linked], assetDigests={linked: 'a' * 64})
+        self.assertEqual(app.referenced_asset(rule, page), linked)
+        self.assertIsNotNone(app.confirmed(rule, page, self.today))
+        for other in ([linked.replace('1280', '640')], [linked, url + '?v1798097818'], []):
+            self.assertIsNone(app.referenced_asset(rule, dict(page, references=other)))
+        page['assetDigests'][linked] = 'b' * 64
+        self.assertIsNone(app.confirmed(rule, page, self.today))
+
     def test_an_old_pdf_requires_a_current_publisher_reference(self):
         index = 'https://furdo.example/tarifak'
         doc = {**self.rule, 'linkedFrom': index}

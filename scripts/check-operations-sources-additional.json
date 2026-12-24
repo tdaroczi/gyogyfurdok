@@ -34,7 +34,15 @@
       ],
       "value": "Hétfő–csütörtök 6:00–20:00, péntek 6:00–21:00, szombat és vasárnap 8:00–21:00. A gyógyászatnak és a szaunának külön nyitvatartása van.",
       "assetUrl": "https://csongradfurdo.hu/wp-content/uploads/2026/03/0-69c2bf41c42e4.jpg",
-      "assetSha256": "1f14560735314e950646025c4699a0b772b761fbc502be0034b732edb6d6be8d"
+      "assetSha256": "1f14560735314e950646025c4699a0b772b761fbc502be0034b732edb6d6be8d",
+      "periods": [
+        {
+          "url": "https://csongradfurdo.hu/uj-nyitvatartas/",
+          "validFrom": "2026-12-24",
+          "validThrough": "2026-12-26",
+          "reviewNote": "Az ünnepi nyitvatartás eltérhet a megszokottól. A pontos időpontokat az üzemeltető oldalán nem sikerült megerősíteni. Indulás előtt érdeklődj a fürdőnél."
+        }
+      ]
     }
   },
   "szentesi-gyogyfurdo": {
@@ -69,14 +77,21 @@
         "Felhívjuk figyelmüket, hogy a pénztár szombaton és vasárnap nem üzemel,",
         "így a hétvégére tervezett fürdőzéshez szükséges jegyeiket, kérjük,",
         "szíveskedjenek elővételben megváltani!",
+        "Tájékoztatjuk fürdővendégeinket, hogy gyógyfürdőkórházunk pénztára",
+        "2026. december 24. és 2027. január 3. között zárva tart.",
         "Uszoda működési rendje:",
         "Fürdővendégeinket keddtől péntekig, 07:00 órától 15:00 óráig,",
         "szombaton 08:00 órától 12:00 óráig várjuk.",
         "Tájékoztatjuk betegeinket és fürdővendégeinket, hogy uszodánk műszaki karbantartási munkálatok miatt",
         "2026. december 24-től 2027. január 4-ig zárva tart.",
-        "Tájékoztatjuk fürdővendégeinket és betegeinket, hogy a gyógymedence 2026.11.24-től karbantartási munkálatok miatt zárva tart."
+        "A létesítmény 2027. január 5-től, a megszokott rend szerint várja ismét a fürdővendégeket.",
+        "Gyógymedence igénybevétele:",
+        "A gyógyvizes medence hétfőtől péntekig, 07:00 órától 15:00 óráig,",
+        "hétvégén (szombaton és vasárnap) pedig 08:00 órától 16:00 óráig vehető igénybe.",
+        "A gyógymedence ünnepi nyitvatartása:",
+        "2026.december 24 - 27. között: 08.00 - 16.00."
       ],
-      "value": "Az uszoda keddtől péntekig 7:00–15:00, szombaton 8:00–12:00 látogatható. Szombatra előre kell jegyet váltani. Az uszoda 2026. december 24-től 2027. január 4-ig zárva tart. A gyógymedence külön karbantartás miatt november 24-től zárva van.",
+      "value": "Az uszoda december 24-től január 4-ig zárva. Január 5-től kedd–péntek 7:00–15:00, szombat 8:00–12:00. A gyógymedence december 24–27-én 8:00–16:00, egyébként hétköznap 7:00–15:00, hétvégén 8:00–16:00. A pénztár december 24-től január 3-ig és hétvégén zárva, jegyet előre kell váltani.",
       "validThrough": "2027-01-04"
     }
   },
@@ -100,7 +115,19 @@
         "Belső élménymedence: december 13. 10.00 – december 20. 14.00"
       ],
       "value": "Külső vendégeknek naponta 10:00–20:00, a medencék 19:30-kor zárnak. A belső élménymedence december 13. 10:00 és december 20. 14:00 között karbantartás miatt zárva tart. December 24. és január 1. között az általánostól eltérő rend érvényes.",
-      "validThrough": "2026-12-23"
+      "validThrough": "2026-12-23",
+      "periods": [
+        {
+          "url": "https://www.hunguest.eu/hu/hotel/hajduszoboszlo/hunguest_hotel_beke/beke_thermal_spa/informacio_nem_szallovendegek_reszere/",
+          "validFrom": "2027-01-02",
+          "checks": [
+            "NYITVATARTÁS NEM SZÁLLÓVENDÉGEK RÉSZÉRE:",
+            "Minden nap: 10:00-20:00 (a medencék zárása 19:30)",
+            "Ünnepnapokon: normál nyitvatartási rend szerint | kivéve december 24-január 1 között"
+          ],
+          "value": "Külső vendégeknek naponta 10:00–20:00, a medencék 19:30-kor zárnak."
+        }
+      ]
     }
   },
   "allami-gyogyfurdo-korhaz": {
@@ -122,10 +149,51 @@
   "borbala-gyogyfurdo": {
     "site": "https://borbalafurdo.hu/",
     "price": {
-      "url": "https://borbalafurdo.hu/borbala-gyogyfurdo/arjegyzek/"
+      "url": "https://borbalafurdo.hu/borbala-gyogyfurdo/arjegyzek/",
+      "checks": [
+        "Árjegyzék, információk"
+      ],
+      "validFrom": "2026-06-15",
+      "assetUrl": "http://borbalafurdo.hu/wp-content/uploads/2026/06/Furdo_202606_1.jpeg",
+      "assetSha256": "2a5a5f18d494fcc21561bbb13a7b94636804ff730a94199b12a8ca88d4b8bc0d",
+      "amountHuf": 3700,
+      "dayTicketTemplate": "Felnőtt napijegy {ár} Ft, algyői lakosoknak 2 100 Ft.",
+      "value": "Felnőtt napijegy 3 700 Ft, algyői lakosoknak 2 100 Ft."
     },
     "hours": {
-      "url": "https://borbalafurdo.hu/"
+      "url": "https://borbalafurdo.hu/borbala-gyogyfurdo/arjegyzek/",
+      "checks": [
+        "Fürdő nyitva tartás",
+        "Hétfő 8:00 – 20:00",
+        "Kedd 8:00 – 20:00",
+        "Szerda 8:00 – 20:00",
+        "Csütörtök 8:00 – 20:00",
+        "Péntek 8:00 – 20:00",
+        "Szombat 8:00 – 20:00",
+        "Vasárnap 8:00 – 20:00"
+      ],
+      "value": "A fürdő mindennap 8:00–20:00 között látogatható. A pénztár 19:00-kor zár.",
+      "periods": [
+        {
+          "url": "https://borbalafurdo.hu/unnepi-nyitvatartas-3/",
+          "checks": [
+            "Ünnepi nyitvatartás",
+            "Fürdő nyitva tartás",
+            "Hétfő 8:00 – 20:00",
+            "Kedd 8:00 – 20:00",
+            "Szerda 8:00 – 20:00",
+            "Csütörtök 8:00 – 20:00",
+            "Péntek 8:00 – 20:00",
+            "Szombat 8:00 – 20:00",
+            "Vasárnap 8:00 – 20:00"
+          ],
+          "assetUrl": "http://borbalafurdo.hu/wp-content/uploads/2026/12/Unnepi-nyitvatartas-2026.jpg",
+          "assetSha256": "b7b78f8bf156794a88203fdee3b74f8787f13a82236bce2355c24c3c2d49e910",
+          "validFrom": "2026-12-24",
+          "validThrough": "2027-01-01",
+          "value": "December 24–26-án, december 31-én és január 1-jén zárva. December 27–30-án 8:00–20:00, a pénztár 19:00-kor zár."
+        }
+      ]
     }
   },
   "szendioxid-gyogygazfurdo-mofetta": {

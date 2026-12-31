@@ -41,6 +41,12 @@
           "validFrom": "2026-12-24",
           "validThrough": "2026-12-26",
           "reviewNote": "Az ünnepi nyitvatartás eltérhet a megszokottól. A pontos időpontokat az üzemeltető oldalán nem sikerült megerősíteni. Indulás előtt érdeklődj a fürdőnél."
+        },
+        {
+          "url": "https://csongradfurdo.hu/uj-nyitvatartas/",
+          "validFrom": "2026-12-31",
+          "validThrough": "2027-01-01",
+          "reviewNote": "Az ünnepi nyitvatartást a fürdő üzemeltetőjénél nem sikerült megerősíteni. Indulás előtt érdemes érdeklődni."
         }
       ]
     }
@@ -158,7 +164,22 @@
       "assetSha256": "2a5a5f18d494fcc21561bbb13a7b94636804ff730a94199b12a8ca88d4b8bc0d",
       "amountHuf": 3700,
       "dayTicketTemplate": "Felnőtt napijegy {ár} Ft, algyői lakosoknak 2 100 Ft.",
-      "value": "Felnőtt napijegy 3 700 Ft, algyői lakosoknak 2 100 Ft."
+      "value": "Felnőtt napijegy 3 700 Ft, algyői lakosoknak 2 100 Ft.",
+      "validThrough": "2026-12-31",
+      "periods": [
+        {
+          "validFrom": "2027-01-01",
+          "url": "https://borbalafurdo.hu/borbala-gyogyfurdo/arjegyzek/",
+          "checks": [
+            "Árjegyzék, információk"
+          ],
+          "value": "Felnőtt napijegy 3 700 Ft, algyői lakosoknak 2 100 Ft.",
+          "assetUrl": "http://borbalafurdo.hu/wp-content/uploads/2026/12/Belepojegyek-27.01.01.jpg",
+          "assetSha256": "1f241fb86a4dc1558a5a349121d6e894262213a5c843395c82482b8063bc7e36",
+          "amountHuf": 3700,
+          "dayTicketTemplate": "Felnőtt napijegy {ár} Ft, algyői lakosoknak 2 100 Ft."
+        }
+      ]
     },
     "hours": {
       "url": "https://borbalafurdo.hu/borbala-gyogyfurdo/arjegyzek/",

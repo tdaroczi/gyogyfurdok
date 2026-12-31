@@ -52,6 +52,24 @@ class OperatorChecks(unittest.TestCase):
         self.assertEqual(missing['status'], 'unavailable')
         self.assertEqual(app.link_score('https://furdo.example/kemping/arak','Árak','price'), 0)
 
+    def test_pdf_uses_asset_limit_only_for_pdf_responses(self):
+        with patch.object(app, 'build_opener') as opener, patch.object(app.subprocess, 'run') as parse:
+            response = opener.return_value.open.return_value.__enter__.return_value
+            response.geturl.return_value = self.url
+            response.headers.get_content_type.return_value = 'application/pdf'
+            response.read.return_value = b'x' * (app.MAX_HTML + 1)
+            parse.return_value.returncode = 0
+            parse.return_value.stdout = b'Annual ticket prices'
+            self.assertEqual(app.fetch(self.url, {'furdo.example'})['lines'], ['Annual ticket prices'])
+            response.read.assert_called_with(app.MAX_ASSET + 1)
+            response.headers.get_content_type.return_value = 'text/html'
+            self.assertIn('méretkorlát', app.fetch(self.url, {'furdo.example'})['error'])
+            response.read.assert_called_with(app.MAX_HTML + 1)
+            response.headers.get_content_type.return_value = 'application/pdf'
+            response.read.return_value = b'x' * (app.MAX_ASSET + 1)
+            self.assertIn('méretkorlát', app.fetch(self.url, {'furdo.example'})['error'])
+            parse.assert_called_once()
+
     def test_markup_preserves_tariff_rows_and_ignores_scripts(self):
         page = app.SourceHTML()
         page.feed('<script>Felnőtt 4 000 Ft</script><table><tr><td>Felnőtt</td><td>5 200 Ft</td></tr></table>')

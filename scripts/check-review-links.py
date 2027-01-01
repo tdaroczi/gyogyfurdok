@@ -21,6 +21,9 @@ def venue_key(url):
     if address.scheme not in ('http', 'https') or domain not in HOSTS:
         return None
     if domain == 'szallas.hu':
+        # This lodging page also covers the Baráthegyi Gyógyház on site.
+        if path == '/barathegyi-panzio-pecsvarad':
+            return (domain, path)
         venue = re.fullmatch(r'/programok/[^/]+-p(\d+)', path)
         return (domain, venue[1]) if venue else None
     return (domain, path) if len(path.strip('/').split('/')) == 3 else None

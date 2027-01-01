@@ -8,6 +8,19 @@ const script = await load('js/bath-info.js');
 const info = runInNewContext(script + '\nbathInfo;', { Intl, URL, Date });
 const today = new Date().toISOString().slice(0, 10);
 
+test('A szálláshelyi link külön címkét kap, a fürdő térképes keresése megmarad', () => {
+    const bath = { name: 'Gyógyfürdő', settlement: 'Minta', address: 'Fő út 1.' };
+    const map = info.externalReviews(bath);
+    assert.equal(new URL(map).searchParams.get('query'), 'Gyógyfürdő, Minta, Fő út 1.');
+    assert.match(info.reviewLinkLabel(bath), /Google Térképen/);
+    bath.feedbackLink = { url: 'https://www.ittjartam.hu/minta/szallasok/hotel/', provider: 'IttJártam.hu',
+        label: 'A szálloda vendégvéleményei', status: 'restricted' };
+    assert.equal(info.reviewLinkLabel(bath), 'A szálloda vendégvéleményei · IttJártam.hu');
+    assert.equal(info.externalReviews(bath), bath.feedbackLink.url);
+    assert.equal(info.mapSearch(bath), map);
+    assert.equal(info.reviewScore(bath), null);
+});
+
 test('An expired tariff or a failed check cannot be presented as current', () => {
     const field = { value: 'Felnőtt 3 000 Ft', status: 'verified', verifiedAt: today };
     assert.ok(info.current(field));

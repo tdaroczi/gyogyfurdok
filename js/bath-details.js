@@ -235,13 +235,18 @@
             appendLink(credit, bath.feedbackLicense, 'CC BY 4.0');
             section.append(credit);
         }
-        appendLink(section, bathInfo.externalReviews(bath), bath.feedbackLink
-            ? 'Vendégvélemények a ' + bath.feedbackLink.provider + ' oldalán'
-            : 'A fürdő keresése a Google Térképen');
+        appendLink(section, bathInfo.externalReviews(bath), bathInfo.reviewLinkLabel(bath));
+        if (bath.feedbackLink?.checkedAt) {
+            section.append(element('p', 'Külső link ellenőrzése · ' + bathInfo.date(bath.feedbackLink.checkedAt), 'bd-source'));
+        }
         if (bath.feedbackLink?.status === 'restricted') {
-            section.append(element('p', 'A vendégoldal korlátozza az automatikus ellenőrzést. A beszámolókat a fenti linken olvashatod.', 'bd-source'));
+            section.append(element('p', 'A vendégoldal korlátozza az automatikus ellenőrzést.', 'bd-source'));
         } else if (bath.feedbackLink?.status === 'unavailable') {
             section.append(element('p', 'A vendégoldal elérhetőségét legutóbb nem sikerült megerősíteni.', 'bd-source'));
+        }
+        if (bath.feedbackLink?.scopeNote) {
+            section.append(element('p', bath.feedbackLink.scopeNote, 'bd-source'));
+            appendLink(section, bathInfo.mapSearch(bath), 'A fürdő keresése a Google Térképen');
         }
         return section;
     }

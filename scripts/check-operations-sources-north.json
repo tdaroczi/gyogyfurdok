@@ -58,7 +58,18 @@
       ],
       "value": "Az uszoda általában 6:00–21:30 között látogatható. Az 50 méteres medence december 18-án 21:30-tól január 4-én 6:00-ig zárva. December 19–20-án a tanmedence is zárva, december 21–23-án, 27–30-án és január 2–3-án 8:00–19:00 között nyit ki. December 24–26-án, december 31-én és január 1-jén az egész létesítmény zárva tart.",
       "validFrom": "2026-12-01",
-      "validThrough": "2027-01-03"
+      "validThrough": "2027-01-03",
+      "periods": [
+        {
+          "validFrom": "2027-01-04",
+          "url": "https://www.psnzrt.hu/abay-nemes-oszkar-sportuszoda/",
+          "checks": [
+            "Uszoda nyitvatartás: 06:00–21:30",
+            "Sportmedence zárva: 2026. 12. 18. (péntek) 21:30-tól 2027. 01. 04. (hétfő) 06:00-ig."
+          ],
+          "value": "Az uszoda alapnyitvatartása 6:00–21:30. Az 50 méteres medence karbantartása a közlemény szerint január 4-én 6:00-kor ér véget."
+        }
+      ]
     },
     "price": {
       "url": "https://www.psnzrt.hu/wp-content/uploads/2026/08/Hullamfurdo-arlista_2026_08.pdf",
@@ -151,7 +162,22 @@
       "validFrom": "2026-09-14",
       "amountHuf": 5200,
       "linkedFrom": "https://zsory-furdo.hu/arak/",
-      "validThrough": "2026-12-31"
+      "validThrough": "2026-12-31",
+      "periods": [
+        {
+          "validFrom": "2027-01-01",
+          "url": "https://zsory-furdo.hu/evcms_medias/upload/images/arjegyzek-2026.pdf",
+          "checks": [
+            "2026. SZEPTEMBER 14-TŐL VISSZAVONÁSIG FELNŐTT belépőjegy 5 200 Ft NYUGDÍJAS belépőjegy",
+            "ÉLMÉNYFÜRDŐ- és USZODA 10 órától történő nyitással 2 000 Ft",
+            "SZOMBAT és Vasárnap, valamint MUNKASZÜNETI NAPOKON és a kiemelt időszakban az Élmény-és Uszoda részleg medencéi kiegészítő jeggyel vehetők igénybe."
+          ],
+          "value": "A 2026. szeptember 14-től visszavonásig érvényes felnőtt alapjegy 5 200 Ft. Hétvégén és munkaszüneti napokon az élményfürdő és az uszoda használatához 2 000 Ft-os kiegészítő jegy szükséges.",
+          "linkedFrom": "https://zsory-furdo.hu/arak/",
+          "amountHuf": 5200,
+          "dayTicketTemplate": "A 2026. szeptember 14-től visszavonásig érvényes felnőtt alapjegy {ár} Ft. Hétvégén és munkaszüneti napokon az élményfürdő és az uszoda használatához 2 000 Ft-os kiegészítő jegy szükséges."
+        }
+      ]
     },
     "hours": {
       "url": "https://zsory-furdo.hu/nyitvatartas/",
@@ -179,8 +205,29 @@
             "A december 28-ai héten (3-ig): 8:30 órától zárásig",
             "Mivel a tanuszoda zárva tart"
           ],
-          "value": "December 28. és január 3. között az uszoda, a fedett gyógyfürdő és az üzemelő szabadtéri medencék 8:30-kor, a fedett élményfürdő 10:00-kor nyit. Zárás szombaton 19:00-kor, más napokon 18:00-kor. A tanuszoda zárva tart.",
+          "value": "December 28–31. között az uszoda, a fedett gyógyfürdő és az üzemelő szabadtéri medencék 8:30–18:00, a fedett élményfürdő 10:00–18:00 között látogatható. A tanuszoda zárva tart.",
           "validFrom": "2026-12-28",
+          "validThrough": "2026-12-31",
+          "assetUrl": "https://zsory-furdo.hu/evcms_medias/upload/images/543e3c73-a209-42cb-8b1c-ddc4f2d56f14.jpg",
+          "assetSha256": "f9a206e84ff3ea27c00a2c413a2239d6f820b789aeb82843a1d657901bf55170"
+        },
+        {
+          "url": "https://zsory-furdo.hu/nyitvatartas/",
+          "validFrom": "2027-01-01",
+          "validThrough": "2027-01-01",
+          "reviewNote": "Az ünnepi nyitvatartást a fürdő üzemeltetőjénél nem sikerült megerősíteni. Indulás előtt érdemes érdeklődni."
+        },
+        {
+          "url": "https://zsory-furdo.hu/nyitvatartas/",
+          "checks": [
+            "Üzemelő medencéink",
+            "A fedett részben: Gyógyvizes medencék",
+            "Az uszoda nyitvatartása az alábbiak szerint alakul az év végi időszakban:",
+            "A december 28-ai héten (3-ig): 8:30 órától zárásig",
+            "Mivel a tanuszoda zárva tart"
+          ],
+          "value": "Január 2–3-án az uszoda, a fedett gyógyfürdő és az üzemelő szabadtéri medencék 8:30-kor, a fedett élményfürdő 10:00-kor nyit. Zárás szombaton 19:00-kor, vasárnap 18:00-kor. A tanuszoda zárva tart.",
+          "validFrom": "2027-01-02",
           "validThrough": "2027-01-03",
           "assetUrl": "https://zsory-furdo.hu/evcms_medias/upload/images/543e3c73-a209-42cb-8b1c-ddc4f2d56f14.jpg",
           "assetSha256": "f9a206e84ff3ea27c00a2c413a2239d6f820b789aeb82843a1d657901bf55170"

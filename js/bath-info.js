@@ -75,9 +75,17 @@ const bathInfo = (() => {
             || !Number.isFinite(feedback.averageOutOf5) || !feedback.ratedCount) return null;
         return feedback.averageOutOf5;
     }
-    function externalReviews(bath) {
-        return bath.feedbackLink?.url || 'https://www.google.com/maps/search/?api=1&query='
+    function mapSearch(bath) {
+        return 'https://www.google.com/maps/search/?api=1&query='
             + encodeURIComponent([bath.name, bath.settlement, bath.address].join(', '));
     }
-    return { date, recent, today, operation, current, load, dayTicketPrice, reviewScore, externalReviews };
+    function externalReviews(bath) {
+        return bath.feedbackLink?.url || mapSearch(bath);
+    }
+    function reviewLinkLabel(bath) {
+        const link = bath.feedbackLink;
+        if (!link) return 'A fürdő keresése a Google Térképen';
+        return (link.label || 'Vendégvélemények') + ' · ' + link.provider;
+    }
+    return { date, recent, today, operation, current, load, dayTicketPrice, reviewScore, externalReviews, reviewLinkLabel, mapSearch };
 })();

@@ -226,7 +226,7 @@ function createPopupContent(bath) {
             ${bath.distance ? `<div class="popup-row"><i class="fa-solid fa-route" aria-hidden="true"></i> ${bath.distance.toFixed(1)} km</div>` : ''}
             
             <div class="action-buttons">
-                <a href="${escapeHtml(bathInfo.externalReviews(bath))}" target="_blank" rel="noopener noreferrer" class="btn-action" title="${bath.feedbackLink ? 'Vendégvélemények megnyitása' : 'A fürdő keresése a Google Térképen'}">
+                <a href="${escapeHtml(bathInfo.externalReviews(bath))}" target="_blank" rel="noopener noreferrer" class="btn-action" title="${escapeHtml(bathInfo.reviewLinkLabel(bath))}">
                     <i class="fa-regular fa-comment" aria-hidden="true"></i>
                 </a>
                 <a href="https://www.google.com/maps/dir/?api=1&destination=${bath.lat},${bath.lon}" target="_blank" rel="noopener noreferrer" class="btn-action" title="Útvonaltervezés">

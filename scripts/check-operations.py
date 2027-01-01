@@ -129,8 +129,10 @@ def fetch(url, domains):
             media = resp.headers.get_content_type()
             if media not in ('text/html', 'application/xhtml+xml', 'application/pdf'):
                 raise ValueError('A hivatkozás nem tartalmaz feldolgozható szöveges adatlapot.')
-            data = resp.read(MAX_HTML + 1)
-            if len(data) > MAX_HTML:
+            # Illustrated tariff PDFs can be substantially larger than HTML pages.
+            limit = MAX_ASSET if media == 'application/pdf' else MAX_HTML
+            data = resp.read(limit + 1)
+            if len(data) > limit:
                 raise ValueError('A forrás meghaladja a méretkorlátot.')
             if media == 'application/pdf':
                 try:
